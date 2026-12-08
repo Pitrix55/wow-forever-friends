@@ -1,0 +1,15 @@
+{
+ "status": 200,
+ "body": {
+  "_links": {
+   "self": {
+    "href": "https://eu.api.blizzard.com/data/wow/region/?namespace=dynamic-forever-eu"
+   }
+  },
+  "regions": [
+   {
+    "href": "https://eu.api.blizzard.com/data/wow/region/93?namespace=dynamic-forever-eu"
+   }
+  ]
+ }
+}
