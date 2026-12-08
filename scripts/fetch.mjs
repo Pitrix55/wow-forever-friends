@@ -155,6 +155,36 @@ function dungeonKills(body) {
     .sort((a, b) => b.kills - a.kills);
 }
 
+// Character sheet (health, mana, attributes, melee, spell, defence) from /statistics.
+const eff = (x) => (x && typeof x === "object" ? x.effective ?? x.value ?? null : x ?? null);
+const r1 = (x) => (typeof x === "number" ? Math.round(x * 10) / 10 : null);
+function characterSheet(b) {
+  const attr = (k) => (b[k] ? { base: b[k].base ?? null, value: b[k].effective ?? null } : null);
+  return {
+    health: b.health ?? null, power: b.power ?? null, powerType: name(b.power_type),
+    strength: attr("strength"), agility: attr("agility"), stamina: attr("stamina"), intellect: attr("intellect"), spirit: attr("spirit"),
+    attackPower: b.attack_power ?? null, mhMin: r1(b.main_hand_damage_min), mhMax: r1(b.main_hand_damage_max),
+    mhSpeed: r1(b.main_hand_speed), mhDps: r1(b.main_hand_dps), meleeCrit: r1(eff(b.melee_crit)), meleeHit: r1(eff(b.melee_hit)),
+    rangedAttackPower: b.ranged_attack_power ?? null, rangedCrit: r1(eff(b.ranged_crit)),
+    spellPower: b.spell_power ?? null, healing: b.spell_healing ?? null, spellCrit: r1(eff(b.spell_crit)), spellHit: r1(eff(b.spell_hit)),
+    manaRegen: b.mana_regen ?? null,
+    armor: eff(b.armor), defense: eff(b.defense), dodge: r1(eff(b.dodge)), parry: r1(eff(b.parry)), block: r1(eff(b.block)),
+    res: { Fire: eff(b.fire_resistance), Frost: eff(b.frost_resistance), Nature: eff(b.nature_resistance), Shadow: eff(b.shadow_resistance), Arcane: eff(b.arcane_resistance) },
+  };
+}
+// The same numbers, as comparable statistics in an "Attributes" group.
+function sheetStats(sh) {
+  if (!sh) return {};
+  const out = {}, put = (label, v) => { if (typeof v === "number") out[label] = { v, g: "Attributes" }; };
+  put("Health", sh.health);
+  if (sh.powerType === "Mana") put("Mana", sh.power);
+  put("Strength", sh.strength?.value); put("Agility", sh.agility?.value); put("Stamina", sh.stamina?.value);
+  put("Intellect", sh.intellect?.value); put("Spirit", sh.spirit?.value);
+  put("Armor", sh.armor); put("Attack power", sh.attackPower);
+  if (sh.spellPower) put("Spell power", sh.spellPower);
+  return out;
+}
+
 function flattenStats(body) {
   const out = {};
   const walk = (cat, group) => {
@@ -192,7 +222,7 @@ async function fetchOne(full) {
       console.warn(`  ${full}: 404 from Blizzard, keeping last known data`);
       return { ...old, status: "not_found" };
     }
-    const [media, equip, specs, profs, stats, pvp, reps] = await Promise.all([
+    const [media, equip, specs, profs, stats, pvp, reps, sheetRaw] = await Promise.all([
       soft(api(`${base}/character-media`)),
       soft(api(`${base}/equipment`)),
       soft(api(`${base}/specializations`)),
@@ -200,7 +230,9 @@ async function fetchOne(full) {
       soft(api(`${base}/achievements/statistics`)),
       soft(api(`${base}/pvp-summary`)),
       soft(api(`${base}/reputations`)),
+      soft(api(`${base}/statistics`)),
     ]);
+    const sheet = sheetRaw.health != null ? characterSheet(sheetRaw) : old.sheet ?? null;
 
     // Average item level of equipped gear (shirt and tabard left out).
     let ilvl = old.ilvl ?? null, gear = old.gear ?? [];
@@ -271,7 +303,8 @@ async function fetchOne(full) {
         : old.reps ?? [],
       dungeons: stats.categories ? dungeonKills(stats) : old.dungeons ?? [],
       professions,
-      stats: stats.categories ? flattenStats(stats) : old.stats ?? {},
+      stats: { ...(stats.categories ? flattenStats(stats) : old.stats ?? {}), ...sheetStats(sheet) },
+      sheet,
       status: "ok",
       fetched: new Date().toISOString(),
       history: addHistory(old.history, level),
