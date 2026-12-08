@@ -80,16 +80,16 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 .lane i{position:absolute;inset:3px auto 3px 3px;border-radius:6px;background:linear-gradient(180deg,var(--xp2),var(--xp1));box-shadow:0 0 10px var(--xp1)}
 .tick{position:absolute;bottom:0;transform:translateX(-50%);font-size:13px;color:var(--muted)}
 .tick::before{content:"";position:absolute;left:50%;bottom:22px;width:1px;height:16px;background:var(--line)}
-.pin{position:absolute;bottom:42px;transform:translateX(-8px);display:flex;flex-direction:column;align-items:flex-start;transition:left 1s cubic-bezier(.2,.8,.2,1)}
-.pin .flag{display:flex;align-items:center;gap:6px;background:var(--flag);border:1px solid var(--c);color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px 3px 3px;border-radius:16px 16px 16px 0;margin-left:7px;white-space:nowrap;cursor:default;transition:box-shadow .15s,border-width .15s;box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
+.pin{pointer-events:none;position:absolute;bottom:42px;transform:translateX(-8px);display:flex;flex-direction:column;align-items:flex-start;transition:left 1s cubic-bezier(.2,.8,.2,1)}
+.pin .flag{pointer-events:auto;display:flex;align-items:center;gap:6px;background:var(--flag);border:1px solid var(--c);color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px 3px 3px;border-radius:16px 16px 16px 0;margin-left:7px;white-space:nowrap;cursor:default;transition:box-shadow .15s,border-width .15s;box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
 .pin .flag img,.pin .flag em{width:24px;height:24px;border-radius:50%;object-fit:cover;background:var(--c);font:700 12px/24px sans-serif;text-align:center;color:#111;font-style:normal}
 .pin .flag b{color:var(--c)}
 .pin .pole{width:2px;margin-left:7px;transition:width .15s,margin .15s;background:linear-gradient(var(--c),color-mix(in oklab,var(--c) 25%,transparent))}
 .pin .dot{width:12px;height:12px;margin-left:2px;border-radius:50%;background:var(--c);border:2px solid var(--rim);box-shadow:0 0 0 1px var(--c),0 0 8px var(--c);transition:transform .15s,box-shadow .15s}
-.pin:is(:hover,:focus-within){z-index:50!important}
-.pin:is(:hover,:focus-within) .flag{box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);outline:none}
-.pin:is(:hover,:focus-within) .pole{width:4px;margin-left:6px}
-.pin:is(:hover,:focus-within) .dot{transform:scale(1.35);box-shadow:0 0 0 3px var(--c),0 0 14px var(--c)}
+.pin:is(:has(.flag:hover),:focus-within){z-index:50!important}
+.pin:is(:has(.flag:hover),:focus-within) .flag{box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);outline:none}
+.pin:is(:has(.flag:hover),:focus-within) .pole{width:4px;margin-left:6px}
+.pin:is(:has(.flag:hover),:focus-within) .dot{transform:scale(1.35);box-shadow:0 0 0 3px var(--c),0 0 14px var(--c)}
 .cap{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:8px;flex-wrap:wrap;gap:6px}
 @media(max-width:600px){.track{height:280px}.pin .flag{font-size:13px}}
 </style>
