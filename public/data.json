@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:49:54.840Z",
+ "updated": "2026-12-08T14:10:55.718Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -688,7 +688,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:49:52.971Z",
+   "fetched": "2026-12-08T14:10:53.360Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1278,7 +1278,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:49:53.542Z",
+   "fetched": "2026-12-08T14:10:54.108Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1933,7 +1933,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:49:53.868Z",
+   "fetched": "2026-12-08T14:10:54.537Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2560,7 +2560,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:49:54.169Z",
+   "fetched": "2026-12-08T14:10:54.938Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3292,7 +3292,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:49:54.840Z",
+   "fetched": "2026-12-08T14:10:55.717Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3432,5 +3432,6 @@
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
- }
+ },
+ "chronicle": []
 }
