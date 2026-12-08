@@ -195,6 +195,41 @@ h2{font-size:30px}
 .empty{color:var(--muted)}
 @media(max-width:600px){.tile{padding:10px;gap:8px}.tile .ring{width:36px;height:36px}.fame{grid-template-columns:1fr 1fr}.b{grid-template-columns:5em minmax(0,1fr) 3.8em}.pr{grid-template-columns:6.5em minmax(0,1fr) 4.4em}}
 </style>
+<style>
+.lvc{padding:16px}
+.lvc .ctl{margin-bottom:8px}
+.lvfig{position:relative;height:360px}
+.lvfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.lvfig .lvgrid line{stroke:var(--line);stroke-width:1}
+.lvfig .ax text{fill:var(--muted);font:12px "Alegreya Sans",sans-serif}
+.lvfig .ln{fill:none;stroke:var(--c);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.lvfig .ln.est{stroke-dasharray:5 5;opacity:.75}
+.lvfig .ms{fill:var(--c);stroke:var(--stone);stroke-width:2}
+.lvfig .end{fill:var(--c);stroke:var(--stone);stroke-width:2}
+.lvfig .lvlab{font:800 13px "Alegreya Sans",sans-serif;fill:var(--c)}
+:root[data-theme=light] .lvfig .lvlab{fill:color-mix(in oklab,var(--c) 62%,#000)}
+.lvfig .xh{stroke:var(--gold);stroke-width:1;stroke-dasharray:3 3}
+.lvtip{position:absolute;z-index:5;pointer-events:none;min-width:150px;padding:8px 10px;border-radius:8px;border:1px solid var(--gold2);background:var(--stone2);box-shadow:0 8px 22px rgba(0,0,0,.35);font-size:13px;display:none}
+.lvtip b{display:block;font:800 13px Cinzel,serif;color:var(--gold);margin-bottom:3px}
+.lvtip div{display:flex;justify-content:space-between;gap:12px}
+.lvtip span{color:var(--c);font-weight:700}
+.lvtip em{font-style:normal;font-weight:700}
+:root[data-theme=light] .lvtip span{color:color-mix(in oklab,var(--c) 62%,#000)}
+.lvnote{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13px;color:var(--muted)}
+.lvnote i{display:inline-block;width:26px;height:0;border-top:2.5px solid var(--muted);vertical-align:middle;margin-right:6px}
+.lvnote i.d{border-top-style:dashed}
+.lvnote em{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:6px;font-style:normal}
+@media(max-width:600px){.lvfig{height:300px}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Leveling over time</h2>
+  <div class="frame lvc" style="margin-top:14px">
+    <div class="ctl"><div><span class="lab">Show</span><div class="seg who-t" id="lvT"></div></div></div>
+    <div class="lvfig" id="lvFig"><svg id="lvSvg" role="img" aria-label="Level of each friend over time"></svg><div class="lvtip" id="lvTip"></div></div>
+    <div class="lvnote"><span><i></i>tracked by this page</span><span><i class="d"></i>reconstructed (from launch day and achievements)</span><span><em></em>exact milestone (e.g. level 25)</span></div>
+  </div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2>Hall of fame &amp; shame</h2>
   <div class="fame" id="fame"></div>
@@ -498,7 +533,7 @@ function render(d){
   $("updated").textContent=(d.source==="blizzard"?"Blizzard API":d.source||"data")+" · updated "+(ago(t)||"–");
   $("updated").style.setProperty("--dot",Date.now()-t<2*36e5?"#5fd35f":"#d9a33a");
   CH=Array.isArray(d.chronicle)?d.chronicle:[];
-  drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();
+  drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();renderLevels();
   if(!render.done){render.done=1;fromHash()}else if(dlg.open)fromHash()
 }
 async function load(){
@@ -689,6 +724,69 @@ function renderChronicle(){
 }
 $("chT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;chHidden.has(s)?chHidden.delete(s):chHidden.add(s);store.set("ff-ch-hidden",[...chHidden]);renderChronicle()});
 $("chList").addEventListener("click",e=>{if(e.target.id==="chMore"){chShow+=30;renderChronicle()}});
+
+// ---------- leveling over time ----------
+const LAUNCH=Date.UTC(2026,10,4,0,0);  // WoW Forever launch day: everyone starts at level 1 here
+let lvHidden=new Set(store.get("ff-lv-hidden",[]));
+function lvSeries(f){
+  const pts=[{t:LAUNCH,lv:1,src:"est"}];
+  for(const m of f.milestones||[])pts.push({t:m.t,lv:m.level,src:"ms",name:m.name});
+  const tr=(f.track||[]).map(x=>({t:x.t,lv:x.lv,src:"tr"}));
+  pts.push(...tr);
+  if(!tr.length)pts.push({t:f.lastLogin||Date.now(),lv:f.level+prog(f),src:"now"});
+  pts.sort((a,b)=>a.t-b.t);
+  // the level does not change while offline: carry the line on to today
+  const last=pts[pts.length-1],now=Date.now();
+  if(now>last.t)pts.push({t:now,lv:last.lv,src:"flat"});
+  return pts;
+}
+function lvAt(pts,t){if(t<=pts[0].t)return pts[0].lv;for(let i=1;i<pts.length;i++)if(t<=pts[i].t){const a=pts[i-1],b=pts[i];return a.lv+(b.lv-a.lv)*((t-a.t)/(b.t-a.t||1))}return pts[pts.length-1].lv}
+const svgEl=$("lvSvg"),lvTip=$("lvTip");
+let LV={};
+function drawLevels(){
+  const W=svgEl.clientWidth,H=svgEl.clientHeight;if(!W||!H||!F.length)return;
+  const narrow=W<520,padL=34,padR=narrow?64:92,padT=12,padB=26;
+  const shown=F.filter(f=>!lvHidden.has(f.slug));
+  const ser=F.map(f=>({f,pts:lvSeries(f)}));
+  const t1=Math.max(Date.now(),...ser.flatMap(s=>s.pts.map(p=>p.t)));
+  const maxLv=Math.max(5,...ser.flatMap(s=>s.pts.map(p=>p.lv)));const top=Math.min(60,Math.ceil((maxLv+1)/5)*5);
+  const x=t=>padL+(t-LAUNCH)/(t1-LAUNCH)*(W-padL-padR),y=l=>padT+(1-(l-1)/(top-1))*(H-padT-padB);
+  let g="";
+  for(let l=5;l<=top;l+=5)g+=`<line x1="${padL}" x2="${W-padR}" y1="${y(l)}" y2="${y(l)}"/>`;
+  let ax="";for(let l=5;l<=top;l+=5)ax+=`<text x="${padL-8}" y="${y(l)+4}" text-anchor="end">${l}</text>`;
+  const days=(t1-LAUNCH)/DAY,step=days/(narrow?3:7);const stepD=step>10?14:step>5?7:step>2?3:1;
+  for(let t=LAUNCH;t<=t1;t+=stepD*DAY)ax+=`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</text>`;
+  let lines="",dots="",labs=[];
+  for(const {f,pts} of ser){if(lvHidden.has(f.slug))continue;const c=col(f);
+    for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];const est=!(b.src==="flat"||(a.src==="tr"&&b.src==="tr"));
+      lines+=`<path class="ln${est?" est":""}" style="--c:${c}" d="M${x(a.t).toFixed(1)},${y(a.lv).toFixed(1)}L${x(b.t).toFixed(1)},${y(b.lv).toFixed(1)}"/>`}
+    for(const p of pts)if(p.src==="ms")dots+=`<circle class="ms" style="--c:${c}" cx="${x(p.t)}" cy="${y(p.lv)}" r="5"><title>${esc(first(f))} reached level ${p.lv} · ${new Date(p.t).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</title></circle>`;
+    const e=pts[pts.length-1];dots+=`<circle class="end" style="--c:${c}" cx="${x(e.t)}" cy="${y(e.lv)}" r="4.5"/>`;
+    labs.push({c,yy:y(e.lv),x:x(e.t),txt:`${first(f)} ${Math.floor(e.lv)}`});
+  }
+  // end labels, nudged apart so they do not overlap
+  labs.sort((a,b)=>a.yy-b.yy);for(let i=1;i<labs.length;i++)if(labs[i].yy-labs[i-1].yy<15)labs[i].yy=labs[i-1].yy+15;
+  const lab=labs.map(l=>`<text class="lvlab" style="--c:${l.c}" x="${W-padR+8}" y="${l.yy+4}">${esc(l.txt)}</text><line x1="${l.x+5}" x2="${W-padR+4}" y1="${l.yy}" y2="${l.yy}" stroke="${l.c}" stroke-width="1" opacity=".35"/>`).join("");
+  svgEl.innerHTML=`<g class="lvgrid">${g}</g><g class="ax">${ax}</g>${lines}${dots}${lab}<line class="xh" id="lvX" x1="0" x2="0" y1="${padT}" y2="${H-padB}" style="display:none"/>`;
+  LV={x,y,padL,padR,W,H,ser,t1,padT,padB};
+}
+function lvMove(ev){
+  if(!LV.ser)return;const r=svgEl.getBoundingClientRect(),mx=ev.clientX-r.left;
+  if(mx<LV.padL||mx>LV.W-LV.padR){lvLeave();return}
+  const t=LAUNCH+(mx-LV.padL)/(LV.W-LV.padL-LV.padR)*(LV.t1-LAUNCH);
+  const xh=$("lvX");xh.setAttribute("x1",mx);xh.setAttribute("x2",mx);xh.style.display="";
+  const rows=LV.ser.filter(s=>!lvHidden.has(s.f.slug)).map(s=>({f:s.f,lv:lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>b.lv-a.lv);
+  lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${Math.floor(o.lv)}</em></div>`).join("");
+  lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=(mx+14+tw>r.width?mx-14-tw:mx+14)+"px";lvTip.style.top="10px";
+}
+function lvLeave(){lvTip.style.display="none";const xh=$("lvX");if(xh)xh.style.display="none"}
+svgEl.addEventListener("pointermove",lvMove);svgEl.addEventListener("pointerleave",lvLeave);
+const lvRO=new ResizeObserver(drawLevels);lvRO.observe(svgEl);
+function renderLevels(){
+  $("lvT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${!lvHidden.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  drawLevels();
+}
+$("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;lvHidden.has(s)?lvHidden.delete(s):lvHidden.add(s);store.set("ff-lv-hidden",[...lvHidden]);renderLevels()});
 $("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=t;store.set("ff-theme",t)});
 $("sort").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;key=b.dataset.k;store.set("ff-sort",key);renderCards()});
 $("catT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;store.set("ff-cat",cat);renderCompare()});
