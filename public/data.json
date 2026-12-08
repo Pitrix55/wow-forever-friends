@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:45:46.957Z",
+ "updated": "2026-12-08T21:45:36.549Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -737,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T18:45:44.696Z",
+   "fetched": "2026-12-08T21:45:34.271Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1365,7 +1365,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T18:45:45.423Z",
+   "fetched": "2026-12-08T21:45:34.923Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1391,7 +1391,7 @@
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
    "level": 32,
-   "xp": 47999,
+   "xp": 52591,
    "xpMax": 54500,
    "race": "Troll",
    "cls": "Warlock",
@@ -1405,10 +1405,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 30.3,
+   "ilvl": 30.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796737107000,
+   "lastLogin": 1796766222000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1473,20 +1473,22 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "name": "Warsong Sash",
+     "name": "Belt of Arugal",
      "quality": "RARE",
-     "ilvl": 27,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg",
-     "id": 16975,
+     "ilvl": 29,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
+     "id": 6392,
      "type": "Cloth · Waist",
-     "armor": "25 Armor",
+     "armor": "26 Armor",
      "stats": [
-      "+4 Stamina",
-      "+11 Spell Power"
+      "+3 Intellect",
+      "+2 Agility",
+      "+9 Spell Power",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 23
     },
     {
      "slot": "LEGS",
@@ -1634,9 +1636,7 @@
       "+45 Spell Healing"
      ],
      "spells": [],
-     "enchant": [
-      "Firestone 1"
-     ],
+     "enchant": [],
      "req": 25
     },
     {
@@ -1755,6 +1755,20 @@
      "max": 3000
     },
     {
+     "name": "Darkmoon Faire",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
+     "name": "Darkspear Raiders",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -1780,6 +1794,17 @@
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
+       "kills": 1
+      }
+     ],
+     "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Shadowfang Keep",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Archmage Arugal",
        "kills": 1
       }
      ],
@@ -1812,7 +1837,7 @@
    "spelunker": [
     {
      "name": "Novice Spelunker",
-     "done": 2,
+     "done": 3,
      "total": 6
     },
     {
@@ -1829,7 +1854,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 56,
+     "skill": 75,
      "max": 75,
      "primary": true
     },
@@ -1860,15 +1885,15 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 21,
+     "v": 22,
      "g": "Fun"
     },
     "Bandages used": {
-     "v": 68,
+     "v": 70,
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 16,
+     "v": 18,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -1876,15 +1901,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 45,
+     "v": 51,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 98,
+     "v": 102,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 40,
+     "v": 41,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -1896,19 +1921,19 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 7,
+     "v": 8,
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3202,
+     "v": 3385,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3170,
+     "v": 3347,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 30,
+     "v": 36,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -1916,11 +1941,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1636,
+     "v": 1717,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 64,
+     "v": 66,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -1940,7 +1965,7 @@
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 39,
+     "v": 52,
      "g": "Questing"
     },
     "Fish caught": {
@@ -1948,7 +1973,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 80,
+     "v": 81,
      "g": "Travel"
     },
     "Hearthstones used": {
@@ -1960,15 +1985,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 4,
+     "v": 5,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1428,
+     "v": 1368,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1825,
+     "v": 1870,
      "g": "Attributes"
     },
     "Strength": {
@@ -1976,23 +2001,23 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 41,
+     "v": 43,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 86,
+     "v": 82,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 94,
+     "v": 97,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 89,
+     "v": 94,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 432,
+     "v": 437,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2000,13 +2025,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 54,
+     "v": 52,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1428,
-    "power": 1825,
+    "health": 1368,
+    "power": 1870,
     "powerType": "Mana",
     "strength": {
      "base": 32,
@@ -2014,37 +2039,37 @@
     },
     "agility": {
      "base": 35,
-     "value": 41
+     "value": 43
     },
     "stamina": {
      "base": 41,
-     "value": 86
+     "value": 82
     },
     "intellect": {
      "base": 56,
-     "value": 94
+     "value": 97
     },
     "spirit": {
      "base": 63,
-     "value": 89
+     "value": 94
     },
     "attackPower": 22,
     "mhMin": 12.2,
     "mhMax": 21.2,
     "mhSpeed": 1.4,
     "mhDps": 11.9,
-    "meleeCrit": 4.6,
+    "meleeCrit": 4.9,
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 0,
-    "spellPower": 54,
-    "healing": 101,
-    "spellCrit": 5.8,
+    "spellPower": 52,
+    "healing": 99,
+    "spellCrit": 4.9,
     "spellHit": 0,
-    "manaRegen": 91,
-    "armor": 432,
-    "defense": 152,
-    "dodge": 5,
+    "manaRegen": 95,
+    "armor": 437,
+    "defense": 154,
+    "dodge": 5.2,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2056,7 +2081,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T18:45:45.815Z",
+   "fetched": "2026-12-08T21:45:35.657Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2075,6 +2100,10 @@
     {
      "t": 1796737107000,
      "lv": 32.881
+    },
+    {
+     "t": 1796766222000,
+     "lv": 32.965
     }
    ]
   },
@@ -2717,7 +2746,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T18:45:46.217Z",
+   "fetched": "2026-12-08T21:45:35.993Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3512,7 +3541,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T18:45:46.956Z",
+   "fetched": "2026-12-08T21:45:36.548Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3556,6 +3585,7 @@
   "5970": 23,
   "6096": 1,
   "6125": 1,
+  "6392": 29,
   "6394": 27,
   "6414": 29,
   "6505": 24,
@@ -3623,6 +3653,7 @@
   "5970": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
   "6096": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg",
   "6125": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
+  "6392": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
   "6394": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "6414": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
   "6505": "https://render.worldofwarcraft.com/forever-eu/icons/56/135141.jpg",
@@ -3681,6 +3712,34 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796766222000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Shadowfang Keep",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796766222000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Belt of Arugal",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
+   "slot": "Waist",
+   "ilvl": 29
+  },
+  {
+   "t": 1796766222000,
+   "slug": "rup-rechtik",
+   "type": "prof",
+   "name": "Skinning",
+   "skill": 75,
+   "max": 75,
+   "capped": true
+  },
   {
    "t": 1796755493000,
    "slug": "pitrix-ashmaker",
