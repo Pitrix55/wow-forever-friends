@@ -206,6 +206,76 @@ h2{font-size:30px}
 </div></section>
 
 <style>
+/* character detail (opens from a card) */
+:root{--q-POOR:#9d9d9d;--q-COMMON:#f0ece2;--q-UNCOMMON:#1eff00;--q-RARE:#3a9bff;--q-EPIC:#b56cff;--q-LEGENDARY:#ff8000}
+:root[data-theme=light]{--q-POOR:#7a7a7a;--q-COMMON:#2a1d0e;--q-UNCOMMON:#1f8a12;--q-RARE:#0057b8;--q-EPIC:#7a2fc0;--q-LEGENDARY:#c25e00}
+.card{cursor:pointer;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--rim) 60%,transparent),0 14px 34px rgba(0,0,0,.35),0 0 0 1px var(--c)}
+.name a{color:inherit;text-decoration:none;background:linear-gradient(var(--c),var(--c)) 0 100%/0 2px no-repeat;transition:background-size .2s,color .15s}
+.name a:hover,.name a:focus-visible,.card:hover .name a{background-size:100% 2px;color:color-mix(in oklab,var(--c) 35%,var(--ink));outline:none}
+.name a::after{content:" ›";color:var(--c);font-family:"Alegreya Sans",sans-serif}
+dialog.prof{width:min(1180px,96vw);max-height:94vh;padding:0;border:1px solid var(--gold2);border-radius:12px;background:linear-gradient(180deg,var(--stone2),var(--stone));color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+dialog.prof::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
+.ph{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--stone2);border-bottom:1px solid var(--gold2)}
+.ph .ava{width:56px;height:56px}.ph .ava .ring{width:56px;height:56px;font-size:22px}.ph .ava .lv{width:26px;height:26px;font-size:12px}
+.ph .name{font-size:24px}
+.x{margin-left:auto;width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font-size:22px;cursor:pointer}
+.pb2{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:20px;padding:18px;align-items:start}
+.doll{position:sticky;top:96px;display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:10px;padding:14px;border-radius:10px;border:1px solid var(--line);
+ background:radial-gradient(60% 55% at 50% 45%,color-mix(in oklab,var(--c) 32%,transparent),transparent 70%),linear-gradient(180deg,var(--chip),var(--well))}
+.col{display:flex;flex-direction:column;gap:7px}
+.fig{position:relative;height:430px;overflow:hidden}
+/* Blizzard renders the figure in the middle of a large transparent canvas: scale it up and centre it */
+.fig img{position:absolute;height:184%;width:auto;max-width:none;left:50%;top:-55%;transform:translateX(-49%);filter:drop-shadow(0 12px 18px rgba(0,0,0,.55))}
+.fig .none{position:absolute;inset:0;display:grid;place-items:center}
+.fig .none{align-self:center;color:var(--muted)}
+.weap{grid-column:1/-1;display:flex;justify-content:center;gap:7px}
+.slot{position:relative;display:flex;align-items:center;gap:8px;outline:none}
+.ico{width:46px;height:46px;flex:none;border-radius:6px;border:2px solid var(--qc,var(--line));background:var(--well) center/cover no-repeat;box-shadow:0 0 0 1px #000,0 0 10px color-mix(in oklab,var(--qc,transparent) 35%,transparent)}
+.slot.empty .ico{border-style:dashed;opacity:.5;box-shadow:none}
+.slot .nm{display:none}
+.tip{position:absolute;z-index:20;top:0;left:calc(100% + 10px);width:270px;padding:10px 12px;border-radius:8px;border:1px solid var(--gold2);background:#0e0c0a;color:#f0ece2;font-size:14px;line-height:1.35;box-shadow:0 10px 30px rgba(0,0,0,.6);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .12s,transform .12s;pointer-events:none}
+.col.r .tip{left:auto;right:calc(100% + 10px)}
+.weap .tip{top:auto;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,4px)}
+.slot:is(:hover,:focus) .tip{opacity:1;visibility:visible;transform:none}
+.weap .slot:is(:hover,:focus) .tip{transform:translate(-50%,0)}
+.tip b{display:block;font-size:15px;color:var(--qd)}
+.tip .ty{display:flex;justify-content:space-between;color:#cfc6b4}
+.tip .il{color:#f2c84b}
+.tip .st{color:#fff}
+.tip .gr{color:#1eff00}
+.tip .rq{color:#a8a294}
+.side{display:grid;gap:14px;align-content:start}
+.box{padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--chip)}
+.box h3{font:800 17px Cinzel,serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.box h3 small{font:500 13px "Alegreya Sans",sans-serif;color:var(--muted)}
+.tt{display:grid;grid-template-columns:7em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:15px;margin-bottom:6px}
+.tt .tb{height:10px;border-radius:5px;background:var(--well);overflow:hidden}.tt .tb i{display:block;height:100%;background:var(--c)}
+.rep{display:grid;grid-template-columns:minmax(0,1fr) 6.2em;gap:2px 10px;font-size:14px;margin-bottom:8px}
+.rep .rb{grid-column:1/-1;height:8px;border-radius:4px;background:var(--well);overflow:hidden}.rep .rb i{display:block;height:100%;background:var(--rc)}
+.rep .sd{text-align:right;color:var(--rc);font-weight:800}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
+.dn{padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--stone2)}
+.dn b{display:flex;justify-content:space-between;gap:8px;font-size:15px}.dn b span{color:var(--gold)}
+.dn div{font-size:13px;color:var(--muted)}
+.dn div em{font-style:normal;color:var(--ink)}
+.muted{color:var(--muted);font-size:14px}
+@media(max-width:900px){.pb2{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .pb2{padding:12px;gap:12px}
+ .doll{position:relative;top:auto}
+ .doll{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .fig{grid-column:1/-1;grid-row:1;height:330px}
+ .col{gap:6px}.weap{flex-direction:column;align-items:stretch}
+ .slot .nm{display:block;font-size:13px;line-height:1.2;color:var(--qd,var(--muted))}
+ .ico{width:38px;height:38px}
+ .tip{left:0;right:auto;top:calc(100% + 6px);width:min(270px,80vw)}.col.r .tip{right:0;left:auto}
+ .weap .tip{left:0;bottom:auto;top:calc(100% + 6px);transform:translateY(4px)}.weap .slot:is(:hover,:focus) .tip{transform:none}
+ dialog.prof{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
+}
+</style>
+<dialog class="prof" id="prof" aria-labelledby="profName"></dialog>
+<style>
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer p{margin:0 0 6px;max-width:75ch}
 </style>
@@ -261,10 +331,10 @@ function card(f,i){
   const tal=(f.talents||[]).filter(t=>t.points>0);
   const prof=(f.professions||[]).filter(x=>x.name);
   const wh=whUrl(f);
-  return `<article class="frame card" style="--c:${col(f)}">
+  return `<article class="frame card" style="--c:${col(f)}" data-slug="${esc(f.slug)}">
     <div class="who">
    <div class="ava"><div class="ring">${f.avatar?`<img src="${esc(f.avatar)}" alt="" loading="lazy">`:esc(f.name[0])}</div><div class="lv">${esc(f.level)}</div></div>
-   <div class="id"><div class="rank">#${i+1}${w?`<span class="up">+${w} this week</span>`:""}${wh?`<a class="wh" href="${esc(wh)}" target="_blank" rel="noopener" data-tip="Best talents for your specialization" aria-label="Best talents for your specialization (${esc(f.spec+" "+f.cls)}) on Wowhead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 16.8M12 11.5l5.5 5.3"/></svg></a>`:""}</div><div class="name">${esc(f.name)}</div>
+   <div class="id"><div class="rank">#${i+1}${w?`<span class="up">+${w} this week</span>`:""}${wh?`<a class="wh" href="${esc(wh)}" target="_blank" rel="noopener" data-tip="Best talents for your specialization" aria-label="Best talents for your specialization (${esc(f.spec+" "+f.cls)}) on Wowhead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 16.8M12 11.5l5.5 5.3"/></svg></a>`:""}</div><div class="name"><a href="#${esc(f.slug)}">${esc(f.name)}</a></div>
     <div class="cls">${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div>${f.guild?`<div class="guild">&lt;${esc(f.guild)}&gt;</div>`:""}</div>
   </div>
   ${f.level>=MAX?`<div class="xpt"><b>Max level</b></div>`:f.xpMax?`<div><div class="xp" title="${fmt(f.xp||0)} / ${fmt(f.xpMax)} XP"><i style="width:calc(${(p*100).toFixed(1)}% - 4px)"></i></div>
@@ -313,11 +383,64 @@ function render(d){
   $("updated").textContent=(d.source==="blizzard"?"Blizzard API":d.source||"data")+" · updated "+(ago(t)||"–");
   $("updated").style.setProperty("--dot",Date.now()-t<2*36e5?"#5fd35f":"#d9a33a");
   drawRoad(byLvl);renderCards();renderFame();renderCompare();
+  if(!render.done){render.done=1;fromHash()}else if(dlg.open){const h=decodeURIComponent(location.hash.slice(1));if(h)openProfile(h,false)}
 }
 async function load(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);render(await r.json())}
   catch(e){$("updated").textContent="couldn't load data.json"}
 }
+
+// ---------- character detail ----------
+const LEFT=["HEAD","NECK","SHOULDER","BACK","CHEST","SHIRT","TABARD","WRIST"],RIGHT=["HANDS","WAIST","LEGS","FEET","FINGER_1","FINGER_2","TRINKET_1","TRINKET_2"],WEAP=["MAIN_HAND","OFF_HAND","RANGED"];
+const SLOTNAME={HEAD:"Head",NECK:"Neck",SHOULDER:"Shoulder",BACK:"Back",CHEST:"Chest",SHIRT:"Shirt",TABARD:"Tabard",WRIST:"Wrist",HANDS:"Hands",WAIST:"Waist",LEGS:"Legs",FEET:"Feet",FINGER_1:"Finger",FINGER_2:"Finger",TRINKET_1:"Trinket",TRINKET_2:"Trinket",MAIN_HAND:"Main hand",OFF_HAND:"Off hand",RANGED:"Ranged / relic"};
+const REPC={Hated:"#c0392b",Hostile:"#e0482f",Unfriendly:"#e67e22",Neutral:"#e0b522",Friendly:"#3fbf5a",Honored:"#2ea84f",Revered:"#1bb39a",Exalted:"#12a5a0"};
+const QD={POOR:"#9d9d9d",COMMON:"#ffffff",UNCOMMON:"#1eff00",RARE:"#3a9bff",EPIC:"#b56cff",LEGENDARY:"#ff8000"};
+const dlg=$("prof");
+function slotHtml(g,slot){
+  if(!g)return `<div class="slot empty" title="${esc(SLOTNAME[slot])}: empty"><span class="ico"></span><span class="nm">${esc(SLOTNAME[slot])}</span></div>`;
+  const q=g.quality||"COMMON";
+  return `<div class="slot" tabindex="0" style="--qc:var(--q-${q});--qd:${QD[q]||"#fff"}" aria-label="${esc(SLOTNAME[slot]+": "+g.name)}">
+   <span class="ico" style="background-image:url('${esc(g.icon||"")}')"></span><span class="nm" style="color:var(--q-${q})">${esc(g.name)}</span>
+   <div class="tip" role="tooltip"><b>${esc(g.name)}</b><div class="ty"><span>${esc(SLOTNAME[slot])}</span><span>${esc(g.type||"")}</span></div>
+    ${g.ilvl?`<div class="il">Item level ${esc(g.ilvl)}</div>`:""}${g.armor?`<div class="st">${esc(g.armor)}</div>`:""}
+    ${(g.stats||[]).map(x=>`<div class="st">${esc(x)}</div>`).join("")}${(g.enchant||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}
+    ${(g.spells||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}${g.req?`<div class="rq">Requires level ${esc(g.req)}</div>`:""}</div></div>`;
+}
+function openProfile(slug,push=true){
+  const f=F.find(x=>x.slug===slug);if(!f)return;
+  const by={};for(const g of f.gear||[])by[g.slot]=g;
+  const tal=(f.talents||[]).filter(t=>t.points>0),prof=(f.professions||[]).filter(x=>x.name),reps=f.reps||[],dun=f.dungeons||[];
+  const wh=whUrl(f);
+  dlg.style.setProperty("--c",col(f));
+  dlg.innerHTML=`<div class="ph"><div class="ava"><div class="ring">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:esc(f.name[0])}</div><div class="lv">${esc(f.level)}</div></div>
+   <div><div class="name" id="profName">${esc(f.name)}</div><div class="cls">Level ${esc(f.level)} ${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i>${f.guild?` · <span class="guild">&lt;${esc(f.guild)}&gt;</span>`:""}${f.ilvl?` · item level ${esc(f.ilvl)}`:""}</div></div>
+   <button class="x" type="button" aria-label="Close">✕</button></div>
+  <div class="pb2">
+   <div class="doll">
+    <div class="col l">${LEFT.map(s=>slotHtml(by[s],s)).join("")}</div>
+    <div class="fig">${f.render?`<img src="${esc(f.render)}" alt="${esc(f.name)}">`:`<span class="none">No character picture yet</span>`}</div>
+    <div class="col r">${RIGHT.map(s=>slotHtml(by[s],s)).join("")}</div>
+    <div class="weap">${WEAP.map(s=>slotHtml(by[s],s)).join("")}</div>
+   </div>
+   <div class="side">
+    ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="tt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
+    ${prof.length?`<section class="box"><h3>Professions</h3><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></section>`:""}
+    ${reps.length?`<section class="box"><h3>Reputation <small>${reps.length} factions</small></h3>${reps.map(r=>`<div class="rep" style="--rc:${REPC[r.standing]||"var(--gold)"}"><span>${esc(r.name)}</span><span class="sd">${esc(r.standing||"")}</span><span class="rb" title="${fmt(r.value)} / ${fmt(r.max)}"><i style="width:${r.max?Math.min(100,r.value/r.max*100).toFixed(1):0}%"></i></span></div>`).join("")}</section>`:""}
+    <section class="box"><h3>Dungeons <small>${dun.length?`${dun.length} cleared · ${fmt(stat(f,"Dungeons entered"))} runs`:""}</small></h3>
+     ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn"><b>${esc(d.name)}<span class="num">×${d.kills}</span></b><div>${d.bosses.map(b=>`<em>${esc(b.boss)}</em> ${b.kills>1?`×${b.kills}`:""}`).join(" · ")}</div></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
+    </section>
+   </div>
+  </div>`;
+  if(!dlg.open)dlg.showModal();
+  dlg.scrollTop=0;
+  if(push&&location.hash!=="#"+slug)history.pushState(null,"","#"+slug);
+}
+function closeProfile(){if(dlg.open)dlg.close()}
+dlg.addEventListener("close",()=>{if(location.hash)history.pushState(null,"",location.pathname+location.search)});
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))closeProfile()});
+grid.addEventListener("click",e=>{const n=e.target.closest(".name a");if(n){e.preventDefault();openProfile(n.closest(".card").dataset.slug);return}if(e.target.closest("a"))return;const c=e.target.closest(".card");if(c)openProfile(c.dataset.slug)});
+const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&F.some(f=>f.slug===h))openProfile(h,false);else closeProfile()};
+window.addEventListener("hashchange",fromHash);
 $("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=t;store.set("ff-theme",t)});
 $("sort").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;key=b.dataset.k;store.set("ff-sort",key);renderCards()});
 $("catT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;store.set("ff-cat",cat);renderCompare()});

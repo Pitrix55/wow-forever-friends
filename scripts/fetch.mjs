@@ -77,6 +77,7 @@ let prev = { characters: [] };
 try { prev = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
 const prevBySlug = Object.fromEntries((prev.characters || []).map((c) => [c.slug, c]));
 const itemLevels = { ...(prev.itemLevels || {}) };
+const itemIcons = { ...(prev.itemIcons || {}) };
 
 async function getToken() {
   const { BLIZZARD_CLIENT_ID: id, BLIZZARD_CLIENT_SECRET: secret } = process.env;
@@ -121,6 +122,39 @@ async function itemLevel(entry) {
   return null;
 }
 
+// Item icons come from the media endpoint linked in the equipment response; cached by item id.
+async function itemIcon(entry) {
+  const id = entry.item?.id;
+  if (!id) return null;
+  if (itemIcons[id]) return itemIcons[id];
+  const urls = [];
+  if (entry.media?.key?.href) urls.push(`${entry.media.key.href}&locale=${locale}`);
+  urls.push(`${API}/data/wow/media/item/${id}?namespace=static-classic1x-${region}&locale=${locale}`);
+  for (const url of urls) {
+    try {
+      const m = await getUrl(url);
+      const icon = (m.assets || []).find((a) => a.key === "icon")?.value;
+      if (icon) return (itemIcons[id] = icon);
+    } catch {}
+  }
+  return null;
+}
+
+// Dungeon boss kills, grouped by dungeon, from the "Boss Kills" statistics ("Bazzalan kills (Ragefire Chasm)").
+function dungeonKills(body) {
+  const out = {};
+  for (const c of body.categories || []) for (const sub of c.sub_categories || []) {
+    if (!/boss kills/i.test(sub.name)) continue;
+    for (const st of sub.statistics || []) {
+      const m = /^(.*?) kills \((.*)\)$/.exec(st.name || "");
+      if (!m || !st.quantity) continue;
+      (out[m[2]] ??= []).push({ boss: m[1], kills: st.quantity });
+    }
+  }
+  return Object.entries(out).map(([name, bosses]) => ({ name, bosses, kills: bosses.reduce((a, b) => a + b.kills, 0) }))
+    .sort((a, b) => b.kills - a.kills);
+}
+
 function flattenStats(body) {
   const out = {};
   const walk = (cat, group) => {
@@ -158,20 +192,35 @@ async function fetchOne(full) {
       console.warn(`  ${full}: 404 from Blizzard, keeping last known data`);
       return { ...old, status: "not_found" };
     }
-    const [media, equip, specs, profs, stats, pvp] = await Promise.all([
+    const [media, equip, specs, profs, stats, pvp, reps] = await Promise.all([
       soft(api(`${base}/character-media`)),
       soft(api(`${base}/equipment`)),
       soft(api(`${base}/specializations`)),
       soft(api(`${base}/professions`)),
       soft(api(`${base}/achievements/statistics`)),
       soft(api(`${base}/pvp-summary`)),
+      soft(api(`${base}/reputations`)),
     ]);
 
     // Average item level of equipped gear (shirt and tabard left out).
-    let ilvl = old.ilvl ?? null;
+    let ilvl = old.ilvl ?? null, gear = old.gear ?? [];
     if (equip.equipped_items) {
       const lv = [];
-      for (const e of equip.equipped_items) if (!SKIP_SLOTS.has(e.slot?.type)) lv.push(await itemLevel(e));
+      gear = [];
+      for (const e of equip.equipped_items) {
+        const level = await itemLevel(e);
+        if (!SKIP_SLOTS.has(e.slot?.type)) lv.push(level);
+        gear.push({
+          slot: e.slot?.type, slotName: name(e.slot), name: e.name ?? name(e.item), quality: e.quality?.type ?? null,
+          ilvl: level, icon: await itemIcon(e), id: e.item?.id ?? null,
+          type: [name(e.item_subclass), name(e.inventory_type)].filter(Boolean).join(" · "),
+          armor: e.armor?.display?.display_string ?? (e.armor?.value ? `${e.armor.value} Armor` : null),
+          stats: (e.stats || []).map((x) => x.display?.display_string).filter(Boolean),
+          spells: (e.spells || []).map((x) => x.description).filter(Boolean),
+          enchant: (e.enchantments || []).map((x) => x.display_string).filter(Boolean),
+          req: e.requirements?.level?.value ?? null,
+        });
+      }
       const known = lv.filter((x) => typeof x === "number");
       if (known.length) ilvl = Math.round((known.reduce((a, b) => a + b, 0) / known.length) * 10) / 10;
     }
@@ -214,6 +263,13 @@ async function fetchOne(full) {
       achievements: p.achievement_points || null,
       lastLogin: p.last_login_timestamp ?? null,
       avatar: (media.assets || []).find((a) => a.key === "avatar")?.value || old.avatar || null,
+      render: (media.assets || []).find((a) => a.key === "main-raw")?.value || old.render || null,
+      gear,
+      reps: reps.reputations
+        ? reps.reputations.map((r) => ({ name: name(r.faction), standing: r.standing?.name ?? null, tier: r.standing?.tier ?? 0, value: r.standing?.value ?? 0, max: r.standing?.max ?? 0 }))
+            .sort((a, b) => b.tier - a.tier || b.value / (b.max || 1) - a.value / (a.max || 1))
+        : old.reps ?? [],
+      dungeons: stats.categories ? dungeonKills(stats) : old.dungeons ?? [],
       professions,
       stats: stats.categories ? flattenStats(stats) : old.stats ?? {},
       status: "ok",
@@ -258,6 +314,7 @@ const data = {
   region,
   characters,
   itemLevels,
+  itemIcons,
 };
 await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
 console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);
