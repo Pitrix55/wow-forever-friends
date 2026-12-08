@@ -1,15 +1,16 @@
 // Fetches WoW Forever characters from the Blizzard Profile API and writes public/data.json.
 // Usage:
 //   BLIZZARD_CLIENT_ID=... BLIZZARD_CLIENT_SECRET=... node scripts/fetch.mjs
-//   node scripts/fetch.mjs --mock      (fake level-ups, no API calls; for testing the page)
-// Optional: BLIZZARD_NAMESPACE (default profile-forever-{region}).
-// Note: Blizzard has not documented the Forever API yet; the namespace and paths below are
-// the ones players found at launch. If Blizzard changes them, edit NAMESPACE / paths here.
+//   node --env-file=.env scripts/fetch.mjs
+//   node scripts/fetch.mjs --mock        (fake level-ups, no API calls; for testing the page)
+// Optional env: BLIZZARD_NAMESPACE (default profile-forever-{region}), OUT (output file).
+// Blizzard has not documented the Forever API yet; namespace and paths are the ones players
+// found at launch. If Blizzard changes them, edit NAMESPACE / the paths below.
 
 import fs from "node:fs/promises";
 
 const ROOT = new URL("..", import.meta.url);
-const OUT = new URL("public/data.json", ROOT);
+const OUT = process.env.OUT ? new URL(process.env.OUT, `file://${process.cwd()}/`) : new URL("public/data.json", ROOT);
 const cfg = JSON.parse(await fs.readFile(new URL("characters.json", ROOT), "utf8"));
 const region = (cfg.region || "eu").toLowerCase();
 const locale = cfg.locale || "en_GB";
@@ -17,12 +18,65 @@ const NAMESPACE = process.env.BLIZZARD_NAMESPACE || `profile-forever-${region}`;
 const API = `https://${region}.api.blizzard.com`;
 const MOCK = process.argv.includes("--mock");
 
+// WoW Forever keeps the classic XP curve: XP needed to go from level N to N+1 (index = N).
+const XP_TO_NEXT = [0, 400, 900, 1400, 2100, 2800, 3600, 4500, 5400, 6500, 7600, 8800, 10100, 11400, 12900,
+  14400, 16000, 17700, 19400, 21300, 23200, 25200, 27300, 29400, 31700, 34000, 36400, 38900, 41400, 44300,
+  47400, 50800, 54500, 58600, 62800, 67100, 71600, 76100, 80800, 85700, 90700, 95800, 101000, 106300,
+  111800, 117500, 123200, 129100, 135100, 141200, 147500, 153900, 160400, 167100, 173900, 180800, 187900,
+  195000, 202300, 209800];
+
+// Statistics worth comparing (name as Blizzard sends it -> short label, group).
+// Anything not listed here is still kept under "Other" so it can be picked on the page.
+const STAT_PICK = {
+  "Total kills": ["Total kills", "Combat"],
+  "Creatures killed": ["Creatures killed", "Combat"],
+  "Total Killing Blows": ["Killing blows", "Combat"],
+  "Critters killed": ["Critters killed", "Combat"],
+  "Total deaths": ["Deaths", "Deaths"],
+  "Total raid and dungeon deaths": ["Dungeon deaths", "Deaths"],
+  "Deaths from falling": ["Deaths from falling", "Deaths"],
+  "Deaths from drowning": ["Deaths from drowning", "Deaths"],
+  "Deaths from fire and lava": ["Deaths from fire and lava", "Deaths"],
+  "Quests completed": ["Quests completed", "Questing"],
+  "Quests abandoned": ["Quests abandoned", "Questing"],
+  "Total 5-player dungeons entered": ["Dungeons entered", "Dungeons"],
+  "Flight paths taken": ["Flight paths taken", "Travel"],
+  "Number of times hearthed": ["Hearthstones used", "Travel"],
+  "Summons accepted": ["Summons accepted", "Travel"],
+  "Food eaten": ["Food eaten", "Consumables"],
+  "Beverages consumed": ["Drinks", "Consumables"],
+  "Health potions consumed": ["Health potions", "Consumables"],
+  "Bandages used": ["Bandages used", "Consumables"],
+  "Duels won": ["Duels won", "PvP"],
+  "Duels lost": ["Duels lost", "PvP"],
+  "Total Honorable Kills": ["Honorable kills", "PvP"],
+  "Fish caught": ["Fish caught", "Fun"],
+  "Total waves": ["Waves", "Fun"],
+  "Total times LOL'd": ["LOLs", "Fun"],
+  "Times camped": ["Times camped", "Fun"],
+  "Elixirs consumed": ["Elixirs", "Consumables"],
+  "Healthstones used": ["Healthstones", "Consumables"],
+  "Mana potions consumed": ["Mana potions", "Consumables"],
+  "Total deaths from other players": ["Killed by players", "Deaths"],
+  "Resurrected by priests": ["Resurrected by priests", "Deaths"],
+  "Resurrected by soulstones": ["Resurrected by soulstones", "Deaths"],
+};
+// Duplicates of counters above, left out.
+const STAT_DROP = new Set(["Total deaths in 5-player dungeons", "Fish and other things caught", "World Honorable Kills",
+  "World Killing Blows", "Total kills that grant experience or honor", "Total deaths from opposite faction",
+  "Different creature types killed"]);
+// Statistic names that are not counters (they name a "most" or an average) are skipped.
+const NOT_A_COUNT = /\bmost\b|average|highest|skill$|known$|learned$|at maximum|factions/i;
+const SKIP_SLOTS = new Set(["SHIRT", "TABARD"]);
+
 const slugOf = (full) => full.trim().toLowerCase().replace(/\s+/g, "-");
 const today = () => new Date().toISOString().slice(0, 10);
+const name = (v) => (v && typeof v === "object" ? v.name ?? v[locale] ?? Object.values(v)[0] : v) ?? null;
 
 let prev = { characters: [] };
 try { prev = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
 const prevBySlug = Object.fromEntries((prev.characters || []).map((c) => [c.slug, c]));
+const itemLevels = { ...(prev.itemLevels || {}) };
 
 async function getToken() {
   const { BLIZZARD_CLIENT_ID: id, BLIZZARD_CLIENT_SECRET: secret } = process.env;
@@ -39,15 +93,53 @@ async function getToken() {
   return (await res.json()).access_token;
 }
 
-async function api(token, path) {
-  const url = `${API}${path}${path.includes("?") ? "&" : "?"}namespace=${NAMESPACE}&locale=${locale}`;
+let token = null;
+async function getUrl(url) {
   const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
   if (res.status === 404) return { notFound: true };
-  if (!res.ok) throw new Error(`${res.status} on ${path}`);
+  if (!res.ok) throw new Error(`${res.status} on ${url.replace(API, "")}`);
   return res.json();
 }
+const api = (path, ns = NAMESPACE) =>
+  getUrl(`${API}${path}${path.includes("?") ? "&" : "?"}namespace=${ns}&locale=${locale}`);
+const soft = (p) => p.catch((e) => { console.warn(`    (skipped: ${e.message})`); return {}; });
 
-const name = (v) => (v && typeof v === "object" ? v.name ?? v[locale] ?? Object.values(v)[0] : v) ?? null;
+// Item level is not in the equipment response, so it is looked up once per item and cached.
+async function itemLevel(entry) {
+  const id = entry.item?.id;
+  if (!id) return null;
+  if (itemLevels[id] != null) return itemLevels[id];
+  const tries = [];
+  if (entry.item.key?.href) tries.push(`${entry.item.key.href}&locale=${locale}`);
+  tries.push(`${API}/data/wow/item/${id}?namespace=static-classic1x-${region}&locale=${locale}`);
+  for (const url of tries) {
+    try {
+      const it = await getUrl(url);
+      if (!it.notFound && typeof it.level === "number") return (itemLevels[id] = it.level);
+    } catch {}
+  }
+  return null;
+}
+
+function flattenStats(body) {
+  const out = {};
+  const walk = (cat, group) => {
+    for (const s of cat.statistics || []) {
+      if (typeof s.quantity !== "number" || NOT_A_COUNT.test(s.name) || STAT_DROP.has(s.name)) continue;
+      const [label, g] = STAT_PICK[s.name] || [s.name, group];
+      out[label] = { v: s.quantity, g };
+    }
+    for (const sub of cat.sub_categories || []) walk(sub, group);
+  };
+  for (const c of body.categories || []) walk(c, "Other");
+  // Boss kills are listed one per boss; add them up.
+  let bosses = 0;
+  for (const c of body.categories || []) for (const sub of c.sub_categories || [])
+    if (/boss kills/i.test(sub.name)) for (const s of sub.statistics || []) bosses += s.quantity || 0;
+  for (const k of Object.keys(out)) if (/ kills \(/.test(k)) delete out[k];
+  if (bosses) out["Dungeon bosses killed"] = { v: bosses, g: "Dungeons" };
+  return out;
+}
 
 function addHistory(history = [], level) {
   const h = history.slice();
@@ -56,40 +148,79 @@ function addHistory(history = [], level) {
   return h.slice(-120);
 }
 
-async function fetchOne(token, full) {
+async function fetchOne(full) {
   const slug = slugOf(full);
   const old = prevBySlug[slug] || { slug, name: full };
-  const base = encodeURIComponent(slug);
+  const base = `/profile/wow/character/${encodeURIComponent(slug)}`;
   try {
-    const [p, media] = await Promise.all([
-      api(token, `/profile/wow/character/${base}`),
-      api(token, `/profile/wow/character/${base}/character-media`).catch(() => ({})),
-    ]);
+    const p = await api(base);
     if (p.notFound) {
       console.warn(`  ${full}: 404 from Blizzard, keeping last known data`);
       return { ...old, status: "not_found" };
     }
-    const avatar = (media.assets || []).find((a) => a.key === "avatar")?.value || old.avatar || null;
+    const [media, equip, specs, profs, stats, pvp] = await Promise.all([
+      soft(api(`${base}/character-media`)),
+      soft(api(`${base}/equipment`)),
+      soft(api(`${base}/specializations`)),
+      soft(api(`${base}/professions`)),
+      soft(api(`${base}/achievements/statistics`)),
+      soft(api(`${base}/pvp-summary`)),
+    ]);
+
+    // Average item level of equipped gear (shirt and tabard left out).
+    let ilvl = old.ilvl ?? null;
+    if (equip.equipped_items) {
+      const lv = [];
+      for (const e of equip.equipped_items) if (!SKIP_SLOTS.has(e.slot?.type)) lv.push(await itemLevel(e));
+      const known = lv.filter((x) => typeof x === "number");
+      if (known.length) ilvl = Math.round((known.reduce((a, b) => a + b, 0) / known.length) * 10) / 10;
+    }
+
+    // Spec = the talent tree with the most points in the active group.
+    let spec = old.spec ?? null, talents = old.talents ?? null;
+    const group = (specs.specialization_groups || []).find((g) => g.is_active) || specs.specialization_groups?.[0];
+    if (group) {
+      talents = group.specializations
+        .map((s) => ({ name: name(s.specialization), points: (s.talents || []).reduce((a, t) => a + (t.talent_rank || 0), 0) }))
+        .filter((t) => t.points > 0)
+        .sort((a, b) => b.points - a.points);
+      spec = talents[0]?.name ?? null;
+    }
+
+    let professions = old.professions ?? [];
+    if (profs.primaries || profs.secondaries) {
+      const map = (list, primary) => (list || []).map((x) => {
+        const t = (x.tiers || []).slice(-1)[0] || x;
+        return { name: name(x.profession), skill: t.skill_points ?? null, max: t.max_skill_points ?? null, primary };
+      });
+      professions = [...map(profs.primaries, true), ...map(profs.secondaries, false)];
+    }
+
     const level = p.level ?? old.level;
     const rec = {
       slug,
       name: [p.name, p.surname].filter(Boolean).join(" ") || full,
       level,
+      xp: p.experience ?? null,
+      xpMax: XP_TO_NEXT[level] ?? null,
       race: name(p.race) ?? old.race,
       cls: name(p.character_class) ?? old.cls,
-      spec: name(p.active_spec) ?? null,
+      spec, talents,
       guild: name(p.guild) ?? null,
       faction: name(p.faction) ?? old.faction ?? null,
-      ilvl: p.equipped_item_level ?? p.average_item_level ?? null,
-      achievements: p.achievement_points ?? null,
-      lastLogin: p.last_login_timestamp ?? null,
       ruleset: name(p.ruleset) ?? null,
-      avatar,
+      ilvl,
+      hk: pvp.honorable_kills ?? old.hk ?? null,
+      achievements: p.achievement_points || null,
+      lastLogin: p.last_login_timestamp ?? null,
+      avatar: (media.assets || []).find((a) => a.key === "avatar")?.value || old.avatar || null,
+      professions,
+      stats: stats.categories ? flattenStats(stats) : old.stats ?? {},
       status: "ok",
       fetched: new Date().toISOString(),
       history: addHistory(old.history, level),
     };
-    console.log(`  ${rec.name}: level ${rec.level} ${rec.race ?? ""} ${rec.cls ?? ""}`);
+    console.log(`  ${rec.name}: level ${rec.level} ${rec.spec ?? ""} ${rec.cls ?? ""}, ilvl ${rec.ilvl ?? "?"}, ${Object.keys(rec.stats).length} stats`);
     return rec;
   } catch (e) {
     console.warn(`  ${full}: ${e.message}, keeping last known data`);
@@ -100,12 +231,14 @@ async function fetchOne(token, full) {
 function mockOne(full) {
   const slug = slugOf(full);
   const old = prevBySlug[slug] || { slug, name: full, level: 10 };
-  const level = Math.min(60, (old.level || 10) + (Math.random() < 0.4 ? 1 : 0));
-  return { ...old, level, status: "ok", fetched: new Date().toISOString(), history: addHistory(old.history, level) };
+  const up = Math.random() < 0.4;
+  const level = Math.min(60, (old.level || 10) + (up ? 1 : 0));
+  const xpMax = XP_TO_NEXT[level] ?? null;
+  return { ...old, level, xpMax, xp: xpMax ? Math.floor(Math.random() * xpMax) : null, status: "ok",
+    fetched: new Date().toISOString(), history: addHistory(old.history, level) };
 }
 
 let source = "blizzard";
-let token = null;
 if (!MOCK) {
   token = await getToken();
   if (!token) {
@@ -116,7 +249,7 @@ if (!MOCK) {
 
 console.log(`Fetching ${cfg.characters.length} characters (${NAMESPACE})`);
 const characters = [];
-for (const full of cfg.characters) characters.push(MOCK ? mockOne(full) : await fetchOne(token, full));
+for (const full of cfg.characters) characters.push(MOCK ? mockOne(full) : await fetchOne(full));
 
 const anyOk = characters.some((c) => c.status === "ok");
 const data = {
@@ -124,6 +257,7 @@ const data = {
   source: anyOk ? source : prev.source ?? "none",
   region,
   characters,
+  itemLevels,
 };
-await fs.writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
-console.log(`Wrote public/data.json (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);
+await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
+console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);
