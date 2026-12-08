@@ -283,6 +283,10 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .cwb[aria-pressed=true]:hover .unx{opacity:1}
 .cwb .ring,.vsh .ring{width:30px;height:30px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--c);font:800 13px Cinzel,serif;color:#111}
 .cwb img,.vsh .ring img{width:100%;height:100%;object-fit:cover}
+/* centre the score over the middle column: the close button is taken out of the flow */
+.vsph{position:sticky;justify-content:center}
+.vsph .vsh{padding:0 56px}
+.vsph .x{position:absolute;right:18px;top:50%;transform:translateY(-50%)}
 .vsh{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;flex:1}
 .vsh .pp{display:flex;align-items:center;gap:10px;min-width:0}
 .vsh .pp.a{flex-direction:row-reverse;text-align:right}
@@ -319,7 +323,7 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .r3 .gn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;color:var(--q)}
 .r3 .v.win .gn{font-weight:800}
 @media(max-width:600px){
- .vsh{gap:8px}.vsh .ring{width:38px;height:38px}.vsh .nm2{font-size:15px}.vsh .sub2{display:none}.score{font-size:22px;gap:6px}
+ .vsh{gap:8px}.vsph .vsh{padding:0 46px}.vsph .nm2{font-size:15px}.vsph .sn{display:none}.vsh .ring{width:34px;height:34px}.vsph .x{right:10px;width:38px;height:38px;font-size:18px}.vsh .ring{width:38px;height:38px}.vsh .nm2{font-size:15px}.vsh .sub2{display:none}.score{font-size:22px;gap:6px}
  .r3{grid-template-columns:minmax(0,1fr) minmax(5.8em,auto) minmax(0,1fr);gap:4px}.r3 .v{font-size:14px;padding:4px 5px}.r3 .l{font-size:12px}
  .r3 .gn{display:none}.h2h{padding:10px}.rows3{padding:2px 8px 8px}.cw{padding:8px 12px}
 }
@@ -400,7 +404,7 @@ const WH_ANCHOR={"Fire Mage":"specializations-deep-fire","Frost Mage":"talents-b
 const WH_ROLE={Protection:"tank",Holy:"healer",Discipline:"healer",Restoration:"healer"};
 const whUrl=f=>{if(!f.spec||!f.cls)return null;const sl=x=>x.toLowerCase().replace(/\s+/g,"-");const a=WH_ANCHOR[f.spec+" "+f.cls];
   return `https://www.wowhead.com/forever/guide/classes/${sl(f.cls)}/${sl(f.spec)}/talent-builds-pve-${WH_ROLE[f.spec]||"dps"}${a?"#"+a:""}`};
-const CATS=["Attributes","Combat","Deaths","Questing","Dungeons","Travel","Consumables","PvP","Fun"];
+const CATS=["Attributes","Professions","Combat","Deaths","Questing","Dungeons","Travel","Consumables","PvP","Fun"];
 const FAME=[["Deaths","Most deaths",1],["Deaths from falling","Gravity's victim",1],["Quests completed","Quest machine",0],["Total kills","Most kills",0],["Food eaten","Always hungry",1],["Dungeon bosses killed","Boss hunter",0]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>Number(n).toLocaleString("en-GB");
@@ -474,15 +478,18 @@ function renderCompare(){
   if(!cats.length){$("rows").innerHTML=`<p class="empty">No statistics yet.</p>`;return}
   if(!sel.length){$("rows").innerHTML=`<p class="empty">Pick at least one friend to compare.</p>`;return}
   const ATTR=["Health","Mana","Strength","Agility","Stamina","Intellect","Spirit","Armor","Attack power","Spell power"];
-  const ks=[...(keys[cat]||[])].sort(cat==="Attributes"?(a,b)=>(ATTR.indexOf(a)+1||99)-(ATTR.indexOf(b)+1||99):(a,b)=>Math.max(...F.map(f=>stat(f,b)))-Math.max(...F.map(f=>stat(f,a))));
+  const SEC=new Set(["Cooking","Fishing","First Aid"]),mx=k=>Math.max(...F.map(f=>stat(f,k)));
+  const ks=[...(keys[cat]||[])].sort(cat==="Professions"?(a,b)=>(SEC.has(a)-SEC.has(b))||mx(b)-mx(a):cat==="Attributes"?(a,b)=>(ATTR.indexOf(a)+1||99)-(ATTR.indexOf(b)+1||99):(a,b)=>Math.max(...F.map(f=>stat(f,b)))-Math.max(...F.map(f=>stat(f,a))));
   $("rows").innerHTML=ks.map(k=>{const mx=Math.max(1,...sel.map(f=>stat(f,k)));const top=Math.max(...sel.map(f=>stat(f,k)));
     const tot=sel.reduce((s,f)=>s+stat(f,k),0);
     return `<div class="row"><h3><span>${esc(k)}</span><small class="num">together ${fmt(tot)}</small></h3><div class="bars">${[...sel].sort((a,b)=>stat(b,k)-stat(a,k)).map(f=>{const v=stat(f,k);
-      return `<div class="b${v===top&&v>0&&sel.length>1?" win":""}" style="--c:${col(f)}"><span class="n">${esc(first(f))}</span><span class="t"><i style="width:${(v/mx*100).toFixed(1)}%"></i></span><span class="v num">${fmt(v)}</span></div>`}).join("")}</div></div>`}).join("");
+      return `<div class="b${v===top&&v>0&&sel.length>1?" win":""}" style="--c:${col(f)}"><span class="n">${esc(first(f))}</span><span class="t"><i style="width:${(v/mx*100).toFixed(1)}%"></i></span><span class="v num">${cat==="Professions"&&!f.stats?.[k]?"–":fmt(v)}</span></div>`}).join("")}</div></div>`}).join("");
 }
 
 function render(d){
   F=(d.characters||[]).filter(c=>c&&c.name&&c.level!=null);region=d.region||"eu";
+  // profession skill points as comparable statistics (Professions tab)
+  for(const f of F){f.stats=f.stats||{};for(const p of f.professions||[])if(p.name&&p.skill!=null)f.stats[p.name]={v:p.skill,g:"Professions",max:p.max}}
   if(!F.length){grid.innerHTML=`<p class="warn">No characters yet. Run the update once to fill data.json.</p>`;return}
   const byLvl=[...F].sort((a,b)=>(b.level+prog(b))-(a.level+prog(a)));const top=byLvl[0],low=byLvl[byLvl.length-1];
   $("region").textContent=region.toUpperCase();
@@ -623,7 +630,7 @@ function h2h(A,B){
   const da=Object.fromEntries((A.dungeons||[]).map(d=>[d.name,d.kills])),db=Object.fromEntries((B.dungeons||[]).map(d=>[d.name,d.kills]));
   const dg=[...new Set([...Object.keys(da),...Object.keys(db)])].map(n=>R(n,da[n]??0,db[n]??0));
   // statistics by category
-  const keys={};for(const f of [A,B])for(const [k,v] of Object.entries(f.stats||{}))if(v.g!=="Attributes")(keys[v.g]??=new Set()).add(k);
+  const keys={};for(const f of [A,B])for(const [k,v] of Object.entries(f.stats||{}))if(v.g!=="Attributes"&&v.g!=="Professions")(keys[v.g]??=new Set()).add(k);
   const stats=[];for(const c of CATS.filter(c=>keys[c]).concat(Object.keys(keys).filter(c=>!CATS.includes(c)))){stats.push({sub:c});
     for(const k of[...keys[c]].sort()){const mode=NEUTRAL.has(k)||(NEUTRAL_GROUPS.has(c)&&!HIGHER_FUN.has(k))?"none":LOWER.has(k)?"lo":"hi";stats.push(R(k,stat(A,k),stat(B,k),mode))}}
   const body=sec("Overview",ov)+sec("Character stats",st)+sec("Gear",gear)+sec("Professions",pr,false)+sec("Reputation",rp,false)+sec("Dungeons cleared",dg,false)+sec("Statistics",stats,false);
@@ -632,9 +639,9 @@ function h2h(A,B){
 function openCompare(a,b,push=true){
   const A=F.find(x=>x.slug===a),B=F.find(x=>x.slug===b);if(!A||!B||a===b){if(A)openProfile(a,push);return}
   const {body,tot}=h2h(A,B);
-  const pp=(f,cls)=>`<div class="pp ${cls}" style="--c:${col(f)}">${pic(f,"ring")}<div><div class="nm2"><a href="#${esc(f.slug)}">${esc(f.name)}</a></div><div class="sub2">Level ${esc(f.level)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div></div></div>`;
+  const pp=(f,cls)=>`<div class="pp ${cls}" style="--c:${col(f)}">${pic(f,"ring")}<div><div class="nm2"><a href="#${esc(f.slug)}">${esc(first(f))}<span class="sn"> ${esc(f.name.split(" ").slice(1).join(" "))}</span></a></div><div class="sub2">Level ${esc(f.level)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div></div></div>`;
   dlg.style.setProperty("--c",col(A));
-  dlg.innerHTML=`<div class="ph"><div class="vsh">${pp(A,"a")}<div class="score"><span class="${tot.a>tot.b?"lead":""}">${tot.a}</span><span class="vs">vs</span><span class="${tot.b>tot.a?"lead":""}">${tot.b}</span></div>${pp(B,"b")}</div>
+  dlg.innerHTML=`<div class="ph vsph"><div class="vsh">${pp(A,"a")}<div class="score"><span class="${tot.a>tot.b?"lead":""}">${tot.a}</span><span class="vs">vs</span><span class="${tot.b>tot.a?"lead":""}">${tot.b}</span></div>${pp(B,"b")}</div>
     <button class="x" type="button" aria-label="Close" autofocus>✕</button></div>${cwPicker(A,B.slug)}<div class="h2h">${body}</div>`;
   if(!dlg.open){dlg.showModal();document.documentElement.classList.add("lock")}
   dlg.scrollTop=0;
