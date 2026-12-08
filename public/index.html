@@ -223,7 +223,7 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .ph .name{font-size:24px}
 .x{margin-left:auto;width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font-size:22px;cursor:pointer}
 .pb2{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:20px;padding:18px;align-items:start}
-.doll{position:sticky;top:96px;display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:10px;padding:14px;border-radius:10px;border:1px solid var(--line);
+.doll{position:relative;display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:10px;padding:14px;border-radius:10px;border:1px solid var(--line);
  background:radial-gradient(60% 55% at 50% 45%,color-mix(in oklab,var(--c) 32%,transparent),transparent 70%),linear-gradient(180deg,var(--chip),var(--well))}
 .col{display:flex;flex-direction:column;gap:7px}
 .fig{position:relative;height:430px;overflow:hidden}
@@ -247,6 +247,25 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .tip .st{color:#fff}
 .tip .gr{color:#1eff00}
 .tip .rq{color:#a8a294}
+.lcol{display:grid;gap:14px;align-content:start}
+.sheet .bars2{display:grid;gap:6px;margin-bottom:12px}
+.hb{position:relative;height:24px;border-radius:5px;background:var(--well);box-shadow:inset 0 1px 3px rgba(0,0,0,.5),0 0 0 1px var(--line);overflow:hidden}
+.hb i{position:absolute;inset:0;background:var(--hc)}
+.hb span{position:relative;display:flex;justify-content:space-between;padding:0 10px;font:800 14px/24px "Alegreya Sans",sans-serif;color:#fff;text-shadow:0 1px 2px #000}
+.attrs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.at{padding:7px 6px;border-radius:7px;border:1px solid var(--line);background:var(--stone2);text-align:center}
+.at span{display:block;font-size:12px;color:var(--muted)}
+.at b{display:block;font:800 20px/1.1 Cinzel,serif}
+.at em{display:block;font-style:normal;font-size:12px;color:var(--good);min-height:1.2em}
+.blk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.blk>div{padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--stone2)}
+.blk h4{margin:0 0 5px;font:800 13px "Alegreya Sans",sans-serif;color:var(--gold)}
+.kv{display:flex;justify-content:space-between;gap:8px;font-size:14px;line-height:1.55}
+.kv span{color:var(--muted)}
+.res{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.res span{font-size:13px;padding:2px 9px;border-radius:12px;border:1px solid var(--line);background:var(--stone2)}
+.res b{color:var(--rc)}
+@media(max-width:600px){.attrs{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.at{padding:6px 2px}.at b{font-size:17px}.at span{font-size:11px}}
 .side{display:grid;gap:14px;align-content:start}
 .box{padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--chip)}
 .box h3{font:800 17px Cinzel,serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
@@ -258,14 +277,17 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .rep .sd{text-align:right;color:var(--rc);font-weight:800}
 .dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
 .dn{padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--stone2)}
-.dn b{display:flex;justify-content:space-between;gap:8px;font-size:15px}.dn b span{color:var(--gold)}
-.dn div{font-size:13px;color:var(--muted)}
+.dn{display:flex;align-items:center;gap:10px}
+.dn .dt{flex:1;min-width:0;color:var(--ink)}
+.dn .dt>div{font-size:13px;color:var(--muted)}
+.dn b{display:block;font-size:15px}
+.dn .cnt{flex:none;min-width:46px;height:40px;padding:0 8px;border-radius:8px;display:flex;align-items:baseline;justify-content:center;padding-top:10px;font:800 20px/1 Cinzel,serif;color:#1d1205;background:radial-gradient(circle at 35% 30%,#ffe7a0,#c08a26 60%,#7a5314);box-shadow:0 0 0 1px #000,0 2px 6px rgba(0,0,0,.35)}
+.dn .cnt small{font:800 12px "Alegreya Sans",sans-serif;margin-right:1px}
 .dn div em{font-style:normal;color:var(--ink)}
 .muted{color:var(--muted);font-size:14px}
 @media(max-width:900px){.pb2{grid-template-columns:1fr}}
 @media(max-width:600px){
  .pb2{padding:12px;gap:12px}
- .doll{position:relative;top:auto}
  .doll{grid-template-columns:1fr 1fr;grid-template-rows:auto}
  .fig{grid-column:1/-1;grid-row:1;height:330px}
  .col{gap:6px}.weap{flex-direction:column;align-items:stretch}
@@ -295,7 +317,7 @@ const WH_ANCHOR={"Fire Mage":"specializations-deep-fire","Frost Mage":"talents-b
 const WH_ROLE={Protection:"tank",Holy:"healer",Discipline:"healer",Restoration:"healer"};
 const whUrl=f=>{if(!f.spec||!f.cls)return null;const sl=x=>x.toLowerCase().replace(/\s+/g,"-");const a=WH_ANCHOR[f.spec+" "+f.cls];
   return `https://www.wowhead.com/forever/guide/classes/${sl(f.cls)}/${sl(f.spec)}/talent-builds-pve-${WH_ROLE[f.spec]||"dps"}${a?"#"+a:""}`};
-const CATS=["Combat","Deaths","Questing","Dungeons","Travel","Consumables","PvP","Fun"];
+const CATS=["Attributes","Combat","Deaths","Questing","Dungeons","Travel","Consumables","PvP","Fun"];
 const FAME=[["Deaths","Most deaths",1],["Deaths from falling","Gravity's victim",1],["Quests completed","Quest machine",0],["Total kills","Most kills",0],["Food eaten","Always hungry",1],["Dungeon bosses killed","Boss hunter",0]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>Number(n).toLocaleString("en-GB");
@@ -368,7 +390,8 @@ function renderCompare(){
   const sel=F.filter(f=>!hidden.has(f.slug));
   if(!cats.length){$("rows").innerHTML=`<p class="empty">No statistics yet.</p>`;return}
   if(!sel.length){$("rows").innerHTML=`<p class="empty">Pick at least one friend to compare.</p>`;return}
-  const ks=[...(keys[cat]||[])].sort((a,b)=>Math.max(...F.map(f=>stat(f,b)))-Math.max(...F.map(f=>stat(f,a))));
+  const ATTR=["Health","Mana","Strength","Agility","Stamina","Intellect","Spirit","Armor","Attack power","Spell power"];
+  const ks=[...(keys[cat]||[])].sort(cat==="Attributes"?(a,b)=>(ATTR.indexOf(a)+1||99)-(ATTR.indexOf(b)+1||99):(a,b)=>Math.max(...F.map(f=>stat(f,b)))-Math.max(...F.map(f=>stat(f,a))));
   $("rows").innerHTML=ks.map(k=>{const mx=Math.max(1,...sel.map(f=>stat(f,k)));const top=Math.max(...sel.map(f=>stat(f,k)));
     const tot=sel.reduce((s,f)=>s+stat(f,k),0);
     return `<div class="row"><h3><span>${esc(k)}</span><small class="num">together ${fmt(tot)}</small></h3><div class="bars">${[...sel].sort((a,b)=>stat(b,k)-stat(a,k)).map(f=>{const v=stat(f,k);
@@ -408,6 +431,28 @@ function slotHtml(g,slot){
     ${(g.stats||[]).map(x=>`<div class="st">${esc(x)}</div>`).join("")}${(g.enchant||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}
     ${(g.spells||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}${g.req?`<div class="rq">Requires level ${esc(g.req)}</div>`:""}</div></div>`;
 }
+const PCOL={Mana:"linear-gradient(180deg,#3d7bff,#1f3fb8)",Rage:"linear-gradient(180deg,#e0362c,#8e1610)",Energy:"linear-gradient(180deg,#f2d23a,#b8930e)"};
+const RESC={Fire:"#ff6a3d",Frost:"#6fc7ff",Nature:"#5fd35f",Shadow:"#b07cff",Arcane:"#ff9cf2"};
+function sheetHtml(f){
+  const h=f.sheet;if(!h)return"";
+  const kv=(k,v,u="")=>v==null||v===0?"":`<div class="kv"><span>${esc(k)}</span><b class="num">${typeof v==="number"?fmt(v):esc(v)}${u}</b></div>`;
+  const at=(k,o)=>o?`<div class="at"><span>${k}</span><b class="num">${fmt(o.value)}</b><em>${o.value>o.base?`+${fmt(o.value-o.base)} bonus`:""}</em></div>`:"";
+  const mana=h.powerType==="Mana",caster=["Mage","Warlock","Priest"].includes(f.cls)||["Elemental","Restoration","Balance","Holy"].includes(f.spec);
+  const melee=[kv("Attack power",h.attackPower),kv("Damage",h.mhMin!=null?`${Math.round(h.mhMin)}–${Math.round(h.mhMax)}`:null),kv("Speed",h.mhSpeed),kv("DPS",h.mhDps),kv("Crit",h.meleeCrit,"%"),kv("Hit",h.meleeHit,"%")].join("");
+  const spell=mana?[kv("Spell power",h.spellPower),kv("Healing",h.healing),kv("Crit",h.spellCrit,"%"),kv("Hit",h.spellHit,"%"),kv("Mana regen",h.manaRegen)].join(""):"";
+  const def=[kv("Armor",h.armor),kv("Defense",h.defense),kv("Dodge",h.dodge,"%"),kv("Parry",h.parry,"%"),kv("Block",h.block,"%")].join("");
+  const ranged=f.cls==="Hunter"?[kv("Attack power",h.rangedAttackPower),kv("Crit",h.rangedCrit,"%")].join(""):"";
+  const res=Object.entries(h.res||{}).filter(([,v])=>v>0);
+  const blocks=caster?[["Spell",spell],["Defense",def],["Melee",melee]]:[["Melee",melee],["Defense",def],["Spell",spell]];
+  if(ranged)blocks.splice(1,0,["Ranged",ranged]);
+  return `<section class="box sheet"><h3>Character stats</h3>
+   <div class="bars2"><div class="hb" style="--hc:linear-gradient(180deg,#3fcf3f,#1c7a1c)"><i></i><span><b>Health</b><b class="num">${fmt(h.health||0)}</b></span></div>
+   ${h.power?`<div class="hb" style="--hc:${PCOL[h.powerType]||PCOL.Mana}"><i></i><span><b>${esc(h.powerType||"Power")}</b><b class="num">${fmt(h.power)}</b></span></div>`:""}</div>
+   <div class="attrs">${at("Strength",h.strength)}${at("Agility",h.agility)}${at("Stamina",h.stamina)}${at("Intellect",h.intellect)}${at("Spirit",h.spirit)}</div>
+   <div class="blk">${blocks.filter(b=>b[1]).map(b=>`<div><h4>${b[0]}</h4>${b[1]}</div>`).join("")}</div>
+   ${res.length?`<div class="res">${res.map(([k,v])=>`<span style="--rc:${RESC[k]}">${k} resistance <b>${v}</b></span>`).join("")}</div>`:""}
+  </section>`;
+}
 function openProfile(slug,push=true){
   const f=F.find(x=>x.slug===slug);if(!f)return;
   const by={};for(const g of f.gear||[])by[g.slot]=g;
@@ -418,18 +463,18 @@ function openProfile(slug,push=true){
    <div><div class="name" id="profName">${esc(f.name)}</div><div class="cls">Level ${esc(f.level)} ${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i>${f.guild?` · <span class="guild">&lt;${esc(f.guild)}&gt;</span>`:""}${f.ilvl?` · item level ${esc(f.ilvl)}`:""}</div></div>
    <button class="x" type="button" aria-label="Close">✕</button></div>
   <div class="pb2">
-   <div class="doll">
+   <div class="lcol"><div class="doll">
     <div class="col l">${LEFT.map(s=>slotHtml(by[s],s)).join("")}</div>
     <div class="fig">${f.render?`<img src="${esc(f.render)}" alt="${esc(f.name)}">`:`<span class="none">No character picture yet</span>`}</div>
     <div class="col r">${RIGHT.map(s=>slotHtml(by[s],s)).join("")}</div>
     <div class="weap">${WEAP.map(s=>slotHtml(by[s],s)).join("")}</div>
-   </div>
+   </div>${sheetHtml(f)}</div>
    <div class="side">
     ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="tt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
     ${prof.length?`<section class="box"><h3>Professions</h3><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></section>`:""}
     ${reps.length?`<section class="box"><h3>Reputation <small>${reps.length} factions</small></h3>${reps.map(r=>`<div class="rep" style="--rc:${REPC[r.standing]||"var(--gold)"}"><span>${esc(r.name)}</span><span class="sd">${esc(r.standing||"")}</span><span class="rb" title="${fmt(r.value)} / ${fmt(r.max)}"><i style="width:${r.max?Math.min(100,r.value/r.max*100).toFixed(1):0}%"></i></span></div>`).join("")}</section>`:""}
-    <section class="box"><h3>Dungeons <small>${dun.length?`${dun.length} cleared · ${fmt(stat(f,"Dungeons entered"))} runs`:""}</small></h3>
-     ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn"><b>${esc(d.name)}<span class="num">×${d.kills}</span></b><div>${d.bosses.map(b=>`<em>${esc(b.boss)}</em> ${b.kills>1?`×${b.kills}`:""}`).join(" · ")}</div></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
+    <section class="box"><h3>Dungeons cleared <small>${dun.length?`${dun.length} dungeons · ${fmt(stat(f,"Dungeons entered"))} runs`:""}</small></h3>
+     ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn" title="${esc(d.name)}: ${d.kills}× cleared"><div class="dt"><b>${esc(d.name)}</b><div>${d.bosses.length>1?d.bosses.map(b=>`<em>${esc(b.boss)}</em> ×${b.kills}`).join(" · "):`<em>${esc(d.bosses[0]?.boss||"")}</em>`}</div></div><span class="cnt num"><small>×</small>${d.kills}</span></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
     </section>
    </div>
   </div>`;
