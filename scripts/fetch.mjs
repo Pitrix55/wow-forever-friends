@@ -79,6 +79,8 @@ try { prev = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
 const prevBySlug = Object.fromEntries((prev.characters || []).map((c) => [c.slug, c]));
 const itemLevels = { ...(prev.itemLevels || {}) };
 const itemIcons = { ...(prev.itemIcons || {}) };
+// achievement id -> level it stands for ("Reach level 25 for the first time on a Mage"), 0 when not a level one
+const achLevels = { ...(prev.achLevels || {}) };
 // Spelunker achievements list every dungeon (classic and new Forever ones) with a completion count.
 const SPELUNKER = [62031, 62032, 62033];
 let spelunker = prev.spelunker && Object.keys(prev.spelunker).length === SPELUNKER.length ? prev.spelunker : null;
@@ -226,6 +228,33 @@ function sheetStats(sh) {
   return out;
 }
 
+// Level milestones with exact times, from class achievements such as "Novice Mage" (reach level 25).
+async function levelMilestones(ach, cls) {
+  const out = [];
+  if (!ach?.achievements || !cls) return out;
+  for (const a of ach.achievements) {
+    const nm = a.achievement?.name || "";
+    if (!a.completed_timestamp || !nm.endsWith(" " + cls)) continue;
+    const id = a.achievement?.id ?? a.id;
+    if (achLevels[id] == null) {
+      try {
+        const def = await api(`/data/wow/achievement/${id}`, `static-forever-${region}`);
+        const m = /reach level (\d+)/i.exec(def.description || "");
+        achLevels[id] = m ? Number(m[1]) : 0;
+      } catch { continue; }
+    }
+    if (achLevels[id]) out.push({ t: a.completed_timestamp, level: achLevels[id], name: nm });
+  }
+  return out.sort((a, b) => a.t - b.t);
+}
+// Earliest "last updated" time among the statistics: the character was certainly playing by then.
+function firstSeen(stats) {
+  let min = null;
+  for (const c of stats.categories || []) for (const sc of [c, ...(c.sub_categories || [])])
+    for (const x of sc.statistics || []) if (x.last_updated_timestamp && (!min || x.last_updated_timestamp < min)) min = x.last_updated_timestamp;
+  return min;
+}
+
 function flattenStats(body) {
   const out = {};
   const walk = (cat, group) => {
@@ -244,6 +273,15 @@ function flattenStats(body) {
   for (const k of Object.keys(out)) if (/ kills \(/.test(k)) delete out[k];
   if (bosses) out["Dungeon bosses killed"] = { v: bosses, g: "Dungeons" };
   return out;
+}
+
+// Level + progress into the level, timed at the last logout; one point per change.
+function addTrack(track = [], rec) {
+  const lv = Math.round((rec.level + (rec.xpMax ? Math.min(1, (rec.xp || 0) / rec.xpMax) : 0)) * 1000) / 1000;
+  const t = rec.lastLogin || Date.now();
+  const last = track[track.length - 1];
+  if (last && (last.lv === lv || t <= last.t)) return track;
+  return [...track, { t, lv }].slice(-1500);
 }
 
 function addHistory(history = [], level) {
@@ -275,6 +313,7 @@ async function fetchOne(full) {
       soft(api(`${base}/achievements`)),
     ]);
     const bossDungeons = stats.categories ? dungeonKills(stats) : null;
+    const milestones = await levelMilestones(ach, name(p.character_class));
     const fromAch = dungeonsFromAchievements(ach, bossDungeons);
     const sheet = sheetRaw.health != null ? characterSheet(sheetRaw) : old.sheet ?? null;
 
@@ -354,7 +393,10 @@ async function fetchOne(full) {
       status: "ok",
       fetched: new Date().toISOString(),
       history: addHistory(old.history, level),
+      milestones: milestones.length ? milestones : old.milestones ?? [],
+      firstSeen: (stats.categories && firstSeen(stats)) || old.firstSeen || null,
     };
+    rec.track = addTrack(old.track, rec);
     console.log(`  ${rec.name}: level ${rec.level} ${rec.spec ?? ""} ${rec.cls ?? ""}, ilvl ${rec.ilvl ?? "?"}, ${Object.keys(rec.stats).length} stats`);
     return rec;
   } catch (e) {
@@ -399,6 +441,7 @@ const data = {
   itemIcons,
   chronicle: mergeChronicle(prev.chronicle, events),
   spelunker: spelunker ?? undefined,
+  achLevels,
 };
 await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
 console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);

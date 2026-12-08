@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:10:55.718Z",
+ "updated": "2026-12-08T14:50:09.402Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -401,53 +401,76 @@
    "dungeons": [
     {
      "name": "Ragefire Chasm",
+     "kills": 2,
      "bosses": [
       {
        "boss": "Bazzalan",
        "kills": 2
       }
      ],
-     "kills": 2
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Wailing Caverns",
+     "kills": 2,
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
        "kills": 2
       }
      ],
-     "kills": 2
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Shadowfang Keep",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Archmage Arugal",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Blackfathom Deeps",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Aku'mai",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Razorfen Kraul",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Charlga Razorflank",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Experienced Spelunker"
+    }
+   ],
+   "dungeonSrc": "ach",
+   "spelunker": [
+    {
+     "name": "Novice Spelunker",
+     "done": 3,
+     "total": 6
+    },
+    {
+     "name": "Experienced Spelunker",
+     "done": 2,
+     "total": 10
+    },
+    {
+     "name": "Master Spelunker",
+     "done": 0,
+     "total": 17
     }
    ],
    "professions": [
@@ -688,7 +711,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T14:10:53.360Z",
+   "fetched": "2026-12-08T14:50:07.185Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1073,23 +1096,43 @@
    "dungeons": [
     {
      "name": "Ragefire Chasm",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Bazzalan",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Wailing Caverns",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
+    }
+   ],
+   "dungeonSrc": "ach",
+   "spelunker": [
+    {
+     "name": "Novice Spelunker",
+     "done": 2,
+     "total": 6
+    },
+    {
+     "name": "Experienced Spelunker",
+     "done": 0,
+     "total": 10
+    },
+    {
+     "name": "Master Spelunker",
+     "done": 0,
+     "total": 17
     }
    ],
    "professions": [
@@ -1278,7 +1321,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T14:10:54.108Z",
+   "fetched": "2026-12-08T14:50:07.920Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1664,43 +1707,65 @@
    "dungeons": [
     {
      "name": "Ragefire Chasm",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Bazzalan",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Wailing Caverns",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Blackfathom Deeps",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Aku'mai",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Gnomeregan",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Mekgineer Thermaplugg",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Experienced Spelunker"
+    }
+   ],
+   "dungeonSrc": "ach",
+   "spelunker": [
+    {
+     "name": "Novice Spelunker",
+     "done": 2,
+     "total": 6
+    },
+    {
+     "name": "Experienced Spelunker",
+     "done": 2,
+     "total": 10
+    },
+    {
+     "name": "Master Spelunker",
+     "done": 0,
+     "total": 17
     }
    ],
    "professions": [
@@ -1933,7 +1998,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T14:10:54.537Z",
+   "fetched": "2026-12-08T14:50:08.314Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2319,23 +2384,43 @@
    "dungeons": [
     {
      "name": "Ragefire Chasm",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Bazzalan",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Wailing Caverns",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
+    }
+   ],
+   "dungeonSrc": "ach",
+   "spelunker": [
+    {
+     "name": "Novice Spelunker",
+     "done": 2,
+     "total": 6
+    },
+    {
+     "name": "Experienced Spelunker",
+     "done": 0,
+     "total": 10
+    },
+    {
+     "name": "Master Spelunker",
+     "done": 0,
+     "total": 17
     }
    ],
    "professions": [
@@ -2560,7 +2645,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T14:10:54.938Z",
+   "fetched": "2026-12-08T14:50:08.698Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2572,7 +2657,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 34,
-   "xp": 44742,
+   "xp": 45084,
    "xpMax": 62800,
    "race": "Orc",
    "cls": "Shaman",
@@ -2589,7 +2674,7 @@
    "ilvl": 31.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1796713561000,
+   "lastLogin": 1796739872000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3017,53 +3102,82 @@
    "dungeons": [
     {
      "name": "Ragefire Chasm",
+     "kills": 2,
      "bosses": [
       {
        "boss": "Bazzalan",
        "kills": 2
       }
      ],
-     "kills": 2
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Razorfen Kraul",
+     "kills": 2,
      "bosses": [
       {
        "boss": "Charlga Razorflank",
        "kills": 2
       }
      ],
-     "kills": 2
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Wailing Caverns",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Mutanus the Devourer",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Shadowfang Keep",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Archmage Arugal",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Excavation Site: Wetlands",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Novice Spelunker"
     },
     {
      "name": "Blackfathom Deeps",
+     "kills": 1,
      "bosses": [
       {
        "boss": "Aku'mai",
        "kills": 1
       }
      ],
-     "kills": 1
+     "tier": "Experienced Spelunker"
+    }
+   ],
+   "dungeonSrc": "ach",
+   "spelunker": [
+    {
+     "name": "Novice Spelunker",
+     "done": 4,
+     "total": 6
+    },
+    {
+     "name": "Experienced Spelunker",
+     "done": 2,
+     "total": 10
+    },
+    {
+     "name": "Master Spelunker",
+     "done": 0,
+     "total": 17
     }
    ],
    "professions": [
@@ -3132,11 +3246,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3701,
+     "v": 3702,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3644,
+     "v": 3645,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3148,7 +3262,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1805,
+     "v": 1806,
      "g": "Combat"
     },
     "Deaths": {
@@ -3292,7 +3406,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T14:10:55.717Z",
+   "fetched": "2026-12-08T14:50:09.401Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3433,5 +3547,154 @@
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
- "chronicle": []
+ "chronicle": [],
+ "spelunker": {
+  "62031": {
+   "name": "Novice Spelunker",
+   "criteria": [
+    {
+     "id": 230766,
+     "name": "Ragefire Chasm or Hall of Thanes"
+    },
+    {
+     "id": 230760,
+     "name": "Ruins of Lordaeron"
+    },
+    {
+     "id": 230763,
+     "name": "Wailing Caverns"
+    },
+    {
+     "id": 230762,
+     "name": "The Deadmines"
+    },
+    {
+     "id": 231426,
+     "name": "Shadowfang Keep"
+    },
+    {
+     "id": 230761,
+     "name": "Excavation Site: Wetlands"
+    }
+   ]
+  },
+  "62032": {
+   "name": "Experienced Spelunker",
+   "criteria": [
+    {
+     "id": 230769,
+     "name": "City of Dalaran"
+    },
+    {
+     "id": 230771,
+     "name": "Blackfathom Deeps"
+    },
+    {
+     "id": 230772,
+     "name": "Gnomeregan"
+    },
+    {
+     "id": 230770,
+     "name": "The Drowned City"
+    },
+    {
+     "id": 230774,
+     "name": "Scarlet Monastery: Graveyard"
+    },
+    {
+     "id": 230775,
+     "name": "Scarlet Monastery: Library"
+    },
+    {
+     "id": 230776,
+     "name": "Scarlet Monastery: Armory"
+    },
+    {
+     "id": 230777,
+     "name": "Scarlet Monastery: Cathedral"
+    },
+    {
+     "id": 230773,
+     "name": "Razorfen Kraul"
+    },
+    {
+     "id": 230778,
+     "name": "Krol'dok Stronghold"
+    }
+   ]
+  },
+  "62033": {
+   "name": "Master Spelunker",
+   "criteria": [
+    {
+     "id": 230780,
+     "name": "Razorfen Downs"
+    },
+    {
+     "id": 230781,
+     "name": "Uldaman"
+    },
+    {
+     "id": 230782,
+     "name": "Zul'Farrak"
+    },
+    {
+     "id": 230783,
+     "name": "Maraudon"
+    },
+    {
+     "id": 230784,
+     "name": "Alcaz Prison"
+    },
+    {
+     "id": 230785,
+     "name": "The Temple of Atal'Hakkar"
+    },
+    {
+     "id": 230786,
+     "name": "Blackrock Depths"
+    },
+    {
+     "id": 230796,
+     "name": "Blackmaw Hold"
+    },
+    {
+     "id": 230787,
+     "name": "Lower Blackrock Spire"
+    },
+    {
+     "id": 230788,
+     "name": "Upper Blackrock Spire"
+    },
+    {
+     "id": 230789,
+     "name": "Scholomance"
+    },
+    {
+     "id": 230790,
+     "name": "Stratholme: Live"
+    },
+    {
+     "id": 230791,
+     "name": "Stratholme: Dead"
+    },
+    {
+     "id": 230792,
+     "name": "Dire Maul: East"
+    },
+    {
+     "id": 230793,
+     "name": "Dire Maul: North"
+    },
+    {
+     "id": 230794,
+     "name": "Dire Maul: West"
+    },
+    {
+     "id": 230795,
+     "name": "The Shaper's Terrace"
+    }
+   ]
+  }
+ }
 }
