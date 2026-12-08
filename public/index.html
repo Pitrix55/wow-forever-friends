@@ -273,6 +273,56 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .res span{font-size:13px;padding:2px 9px;border-radius:12px;border:1px solid var(--line);background:var(--stone2)}
 .res b{color:var(--rc)}
 @media(max-width:600px){.attrs{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.at{padding:6px 2px}.at b{font-size:17px}.at span{font-size:11px}}
+/* compare-with picker and head-to-head view */
+.cw{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--stone)}
+.cw .lab{margin-right:4px}
+.cwb{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:3px 12px 3px 3px;border-radius:20px;border:1px solid var(--c);background:color-mix(in oklab,var(--c) 14%,var(--btn2));color:var(--ink);font-weight:700;cursor:pointer}
+.cwb:hover{background:color-mix(in oklab,var(--c) 26%,var(--btn2))}
+.cwb[aria-pressed=true]{background:color-mix(in oklab,var(--c) 40%,var(--btn2));border-width:2px;box-shadow:0 0 0 1px var(--c),0 0 14px color-mix(in oklab,var(--c) 55%,transparent)}
+.cwb .unx{margin-left:2px;font-size:12px;opacity:.75}
+.cwb[aria-pressed=true]:hover .unx{opacity:1}
+.cwb .ring,.vsh .ring{width:30px;height:30px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--c);font:800 13px Cinzel,serif;color:#111}
+.cwb img,.vsh .ring img{width:100%;height:100%;object-fit:cover}
+.vsh{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;flex:1}
+.vsh .pp{display:flex;align-items:center;gap:10px;min-width:0}
+.vsh .pp.a{flex-direction:row-reverse;text-align:right}
+.vsh .ring{width:50px;height:50px;flex:none;box-shadow:0 0 0 2px var(--c),0 0 14px color-mix(in oklab,var(--c) 45%,transparent)}
+.vsh .nm2{font:800 20px/1.1 Cinzel,serif}
+.vsh .nm2 a{color:inherit;text-decoration:none}.vsh .nm2 a:hover{text-decoration:underline}
+.vsh .sub2{font-size:14px;color:var(--muted)}
+.vsh .sub2 i{font-style:normal;color:var(--c);font-weight:700}
+.score{display:flex;align-items:center;gap:10px;font:800 30px/1 Cinzel,serif}
+.score .vs{font-size:14px;color:var(--muted)}
+.score .lead{color:var(--gold)}
+.h2h{padding:14px 18px 20px;display:grid;gap:12px}
+.h2h details{border:1px solid var(--line);border-radius:10px;background:var(--chip)}
+.h2h summary{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:10px 14px;cursor:pointer;list-style:none;font:800 16px Cinzel,serif}
+.h2h summary::-webkit-details-marker{display:none}
+.h2h summary .t{text-align:center}
+.h2h summary .sa{text-align:right;color:var(--muted);font:700 14px "Alegreya Sans",sans-serif}
+.h2h summary .sb{color:var(--muted);font:700 14px "Alegreya Sans",sans-serif}
+.h2h summary .won{color:var(--gold)}
+.h2h details[open] summary{border-bottom:1px solid var(--line)}
+.rows3{padding:4px 14px 10px}
+.sub3{text-align:center;font:800 12px "Alegreya Sans",sans-serif;color:var(--gold);letter-spacing:.02em;margin:10px 0 2px}
+.r3{display:grid;grid-template-columns:minmax(0,1fr) minmax(8.5em,auto) minmax(0,1fr);gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid color-mix(in oklab,var(--line) 55%,transparent)}
+.r3:last-child{border-bottom:0}
+.r3 .l{text-align:center;color:var(--muted);font-size:13px}
+.r3 .v{display:flex;align-items:center;gap:8px;padding:4px 8px;border-radius:6px;font-size:15px;font-variant-numeric:tabular-nums;min-height:32px}
+.r3 .va{justify-content:flex-end;text-align:right}
+.r3 .vb{justify-content:flex-start}
+.r3 .v.win{background:linear-gradient(var(--dir),color-mix(in oklab,var(--gold) 22%,transparent),transparent);color:var(--gold);font-weight:800}
+.r3 .va.win{--dir:to left}.r3 .vb.win{--dir:to right}
+.r3 .va.win::after,.r3 .vb.win::before{content:"▲";font-size:10px}
+.r3 .na{color:var(--muted);opacity:.6}
+.r3 .gi{width:28px;height:28px;flex:none;border-radius:4px;border:2px solid var(--qc);background:var(--well) center/cover no-repeat}
+.r3 .gn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;color:var(--q)}
+.r3 .v.win .gn{font-weight:800}
+@media(max-width:600px){
+ .vsh{gap:8px}.vsh .ring{width:38px;height:38px}.vsh .nm2{font-size:15px}.vsh .sub2{display:none}.score{font-size:22px;gap:6px}
+ .r3{grid-template-columns:minmax(0,1fr) minmax(5.8em,auto) minmax(0,1fr);gap:4px}.r3 .v{font-size:14px;padding:4px 5px}.r3 .l{font-size:12px}
+ .r3 .gn{display:none}.h2h{padding:10px}.rows3{padding:2px 8px 8px}.cw{padding:8px 12px}
+}
 .side{display:grid;gap:14px;align-content:start}
 .box{padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--chip)}
 .box h3{font:800 17px Cinzel,serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
@@ -442,7 +492,7 @@ function render(d){
   $("updated").style.setProperty("--dot",Date.now()-t<2*36e5?"#5fd35f":"#d9a33a");
   CH=Array.isArray(d.chronicle)?d.chronicle:[];
   drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();
-  if(!render.done){render.done=1;fromHash()}else if(dlg.open){const h=decodeURIComponent(location.hash.slice(1));if(h)openProfile(h,false)}
+  if(!render.done){render.done=1;fromHash()}else if(dlg.open)fromHash()
 }
 async function load(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);render(await r.json())}
@@ -496,7 +546,7 @@ function openProfile(slug,push=true){
   dlg.style.setProperty("--c",col(f));
   dlg.innerHTML=`<div class="ph"><div class="ava"><div class="ring">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:esc(f.name[0])}</div><div class="lv">${esc(f.level)}</div></div>
    <div><div class="name" id="profName">${esc(f.name)}</div><div class="cls">Level ${esc(f.level)} ${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i>${f.guild?` · <span class="guild">&lt;${esc(f.guild)}&gt;</span>`:""}${f.ilvl?` · item level ${esc(f.ilvl)}`:""}</div></div>
-   <button class="x" type="button" aria-label="Close">✕</button></div>
+   <button class="x" type="button" aria-label="Close" autofocus>✕</button></div>${cwPicker(f,null)}
   <div class="pb2">
    <div class="lcol"><div class="doll">
     <div class="col l">${LEFT.map(s=>slotHtml(by[s],s)).join("")}</div>
@@ -508,8 +558,8 @@ function openProfile(slug,push=true){
     ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="tt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
     ${prof.length?`<section class="box"><h3>Professions</h3><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></section>`:""}
     ${reps.length?`<section class="box"><h3>Reputation <small>${reps.length} factions</small></h3>${reps.map(r=>`<div class="rep" style="--rc:${REPC[r.standing]||"var(--gold)"}"><span>${esc(r.name)}</span><span class="sd">${esc(r.standing||"")}</span><span class="rb" title="${fmt(r.value)} / ${fmt(r.max)}"><i style="width:${r.max?Math.min(100,r.value/r.max*100).toFixed(1):0}%"></i></span></div>`).join("")}</section>`:""}
-    <section class="box"><h3>Dungeons cleared <small>${dun.length?`${dun.length} dungeons · ${fmt(stat(f,"Dungeons entered"))} runs`:""}</small></h3>
-     ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn" title="${esc(d.name)}: ${d.kills}× cleared"><div class="dt"><b>${esc(d.name)}</b><div>${d.bosses.length>1?d.bosses.map(b=>`<em>${esc(b.boss)}</em> ×${b.kills}`).join(" · "):`<em>${esc(d.bosses[0]?.boss||"")}</em>`}</div></div><span class="cnt num"><small>×</small>${d.kills}</span></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
+    <section class="box"><h3>Dungeons cleared <small>${dun.length?`${dun.length} dungeons · ${fmt(dun.reduce((t,d)=>t+d.kills,0))} clears`:""}</small></h3>
+     ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn" title="${esc(d.name)}: ${d.kills}× cleared"><div class="dt"><b>${esc(d.name)}</b><div>${d.bosses.length>1?d.bosses.map(b=>`<em>${esc(b.boss)}</em> ×${b.kills}`).join(" · "):(d.bosses[0]?`<em>${esc(d.bosses[0].boss)}</em>`:"")}</div></div><span class="cnt num"><small>×</small>${d.kills}</span></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
     </section>
    </div>
   </div>`;
@@ -521,7 +571,78 @@ function closeProfile(){if(dlg.open)dlg.close()}
 dlg.addEventListener("close",()=>{document.documentElement.classList.remove("lock");if(location.hash)history.pushState(null,"",location.pathname+location.search)});
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))closeProfile()});
 grid.addEventListener("click",e=>{const n=e.target.closest(".name a");if(n){e.preventDefault();openProfile(n.closest(".card").dataset.slug);return}if(e.target.closest("a"))return;const c=e.target.closest(".card");if(c)openProfile(c.dataset.slug)});
-const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&F.some(f=>f.slug===h))openProfile(h,false);else closeProfile()};
+
+// ---------- compare two characters ----------
+const LOWER=new Set(["Deaths","Dungeon deaths","Deaths from falling","Deaths from drowning","Deaths from fire and lava","Killed by players","Quests abandoned","Duels lost","Times camped"]);
+const NEUTRAL_GROUPS=new Set(["Consumables","Travel","Fun"]),NEUTRAL=new Set(["Resurrected by priests","Resurrected by soulstones"]),HIGHER_FUN=new Set(["Fish caught"]);
+const STAND=["Hated","Hostile","Unfriendly","Neutral","Friendly","Honored","Revered","Exalted"];
+function cwPicker(f,other){
+  return `<div class="cw"><span class="lab">Compare with</span>${F.filter(x=>x.slug!==f.slug).map(x=>`<button class="cwb" type="button" data-vs="${esc(x.slug)}" style="--c:${col(x)}" aria-pressed="${other===x.slug}" title="${other===x.slug?"Stop comparing":"Compare with "+esc(first(x))}">${pic(x,"ring")}${esc(first(x))}${other===x.slug?`<span class="unx" aria-hidden="true">✕</span>`:""}</button>`).join("")}
+</div>`;
+}
+function h2h(A,B){
+  let tot={a:0,b:0};
+  const win=(va,vb,mode)=>{if(mode==="none"||va==null||vb==null||va===vb)return 0;return (mode==="lo"?va<vb:va>vb)?-1:1};
+  const sec=(title,rows,open=true)=>{if(!rows.length)return"";const t={a:0,b:0};let html="";
+    for(const r of rows){if(r.sub){html+=`<div class="sub3">${esc(r.sub)}</div>`;continue}
+      const w=win(r.na,r.nb,r.mode);if(w<0)t.a++;if(w>0)t.b++;
+      html+=`<div class="r3"><div class="v va${w<0?" win":""}">${r.da}</div><div class="l">${esc(r.label)}</div><div class="v vb${w>0?" win":""}">${r.db}</div></div>`}
+    tot.a+=t.a;tot.b+=t.b;
+    return `<details${open?" open":""}><summary><span class="sa${t.a>t.b?" won":""}">${t.a}</span><span class="t">${esc(title)}</span><span class="sb${t.b>t.a?" won":""}">${t.b}</span></summary><div class="rows3">${html}</div></details>`};
+  const num=(x,u="")=>x==null?`<span class="na">–</span>`:`${fmt(x)}${u}`;
+  const R=(label,na,nb,mode="hi",u="")=>({label,na,nb,mode,da:num(na,u),db:num(nb,u)});
+  // overview
+  const ov=[{label:"Level",na:A.level+prog(A),nb:B.level+prog(B),mode:"hi",da:`${A.level} <span class="na">${Math.floor(prog(A)*100)}%</span>`,db:`${B.level} <span class="na">${Math.floor(prog(B)*100)}%</span>`},
+    R("Item level",A.ilvl,B.ilvl),
+    {label:"Last online",na:A.lastLogin,nb:B.lastLogin,mode:"none",da:esc(ago(A.lastLogin)||"–"),db:esc(ago(B.lastLogin)||"–")}];
+  // character stats
+  const sa=A.sheet||{},sb=B.sheet||{},av=(o,k)=>o[k]&&typeof o[k]==="object"?o[k].value:o[k];
+  const st=[R("Health",sa.health,sb.health)];
+  if(sa.powerType==="Mana"&&sb.powerType==="Mana")st.push(R("Mana",sa.power,sb.power));
+  for(const k of["strength","agility","stamina","intellect","spirit"])st.push(R(k[0].toUpperCase()+k.slice(1),av(sa,k),av(sb,k)));
+  st.push(R("Armor",sa.armor,sb.armor),R("Attack power",sa.attackPower,sb.attackPower),R("Melee crit",sa.meleeCrit,sb.meleeCrit,"hi","%"));
+  if(sa.spellPower||sb.spellPower)st.push(R("Spell power",sa.spellPower,sb.spellPower),R("Spell crit",sa.spellCrit,sb.spellCrit,"hi","%"));
+  st.push(R("Dodge",sa.dodge,sb.dodge,"hi","%"),R("Defense",sa.defense,sb.defense));
+  // gear slot by slot
+  const ga={},gb={};for(const g of A.gear||[])ga[g.slot]=g;for(const g of B.gear||[])gb[g.slot]=g;
+  const gcell=(g,side)=>{if(!g)return`<span class="na">empty</span>`;const q=g.quality||"COMMON";
+    const parts=[`<span class="gi" style="--qc:var(--q-${q});background-image:url('${esc(g.icon||"")}')"></span>`,`<span class="gn" style="--q:var(--q-${q})" title="${esc(g.name)}">${esc(g.name)}</span>`,`<b>${g.ilvl??"–"}</b>`];
+    return (side==="a"?parts.reverse():parts).join("")};
+  const gear=[...LEFT,...RIGHT,...WEAP].filter(sl=>ga[sl]||gb[sl]).map(sl=>({label:SLOTNAME[sl],na:ga[sl]?.ilvl??null,nb:gb[sl]?.ilvl??null,mode:sl==="SHIRT"||sl==="TABARD"?"none":"hi",da:gcell(ga[sl],"a"),db:gcell(gb[sl],"b")}));
+  // professions (compared only when both have it)
+  const pa=Object.fromEntries((A.professions||[]).map(p=>[p.name,p])),pb=Object.fromEntries((B.professions||[]).map(p=>[p.name,p]));
+  const pnames=[...new Set([...Object.keys(pa),...Object.keys(pb)])].sort((x,y)=>(pa[y]?.primary||pb[y]?.primary?1:0)-(pa[x]?.primary||pb[x]?.primary?1:0));
+  const pr=pnames.map(n=>({label:n,na:pa[n]?.skill??null,nb:pb[n]?.skill??null,mode:pa[n]&&pb[n]?"hi":"none",da:pa[n]?`${pa[n].skill} <span class="na">/ ${pa[n].max}</span>`:`<span class="na">–</span>`,db:pb[n]?`${pb[n].skill} <span class="na">/ ${pb[n].max}</span>`:`<span class="na">–</span>`}));
+  // reputation
+  const ra=Object.fromEntries((A.reps||[]).map(r=>[r.name,r])),rb=Object.fromEntries((B.reps||[]).map(r=>[r.name,r]));
+  const rscore=r=>r?STAND.indexOf(r.standing)*1e6+(r.value||0):null;
+  const rcell=r=>r?`<b style="color:${REPC[r.standing]||"inherit"}">${esc(r.standing)}</b>`:`<span class="na">–</span>`;
+  const rp=[...new Set([...Object.keys(ra),...Object.keys(rb)])].sort((x,y)=>Math.max(rscore(ra[y])||0,rscore(rb[y])||0)-Math.max(rscore(ra[x])||0,rscore(rb[x])||0))
+    .map(n=>({label:n,na:rscore(ra[n]),nb:rscore(rb[n]),mode:ra[n]&&rb[n]?"hi":"none",da:rcell(ra[n]),db:rcell(rb[n])}));
+  // dungeons
+  const da=Object.fromEntries((A.dungeons||[]).map(d=>[d.name,d.kills])),db=Object.fromEntries((B.dungeons||[]).map(d=>[d.name,d.kills]));
+  const dg=[...new Set([...Object.keys(da),...Object.keys(db)])].map(n=>R(n,da[n]??0,db[n]??0));
+  // statistics by category
+  const keys={};for(const f of [A,B])for(const [k,v] of Object.entries(f.stats||{}))if(v.g!=="Attributes")(keys[v.g]??=new Set()).add(k);
+  const stats=[];for(const c of CATS.filter(c=>keys[c]).concat(Object.keys(keys).filter(c=>!CATS.includes(c)))){stats.push({sub:c});
+    for(const k of[...keys[c]].sort()){const mode=NEUTRAL.has(k)||(NEUTRAL_GROUPS.has(c)&&!HIGHER_FUN.has(k))?"none":LOWER.has(k)?"lo":"hi";stats.push(R(k,stat(A,k),stat(B,k),mode))}}
+  const body=sec("Overview",ov)+sec("Character stats",st)+sec("Gear",gear)+sec("Professions",pr,false)+sec("Reputation",rp,false)+sec("Dungeons cleared",dg,false)+sec("Statistics",stats,false);
+  return {body,tot};
+}
+function openCompare(a,b,push=true){
+  const A=F.find(x=>x.slug===a),B=F.find(x=>x.slug===b);if(!A||!B||a===b){if(A)openProfile(a,push);return}
+  const {body,tot}=h2h(A,B);
+  const pp=(f,cls)=>`<div class="pp ${cls}" style="--c:${col(f)}">${pic(f,"ring")}<div><div class="nm2"><a href="#${esc(f.slug)}">${esc(f.name)}</a></div><div class="sub2">Level ${esc(f.level)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div></div></div>`;
+  dlg.style.setProperty("--c",col(A));
+  dlg.innerHTML=`<div class="ph"><div class="vsh">${pp(A,"a")}<div class="score"><span class="${tot.a>tot.b?"lead":""}">${tot.a}</span><span class="vs">vs</span><span class="${tot.b>tot.a?"lead":""}">${tot.b}</span></div>${pp(B,"b")}</div>
+    <button class="x" type="button" aria-label="Close" autofocus>✕</button></div>${cwPicker(A,B.slug)}<div class="h2h">${body}</div>`;
+  if(!dlg.open){dlg.showModal();document.documentElement.classList.add("lock")}
+  dlg.scrollTop=0;
+  const h=`#${a}-vs-${b}`;if(push&&location.hash!==h)history.pushState(null,"",h);
+}
+dlg.addEventListener("click",e=>{const v=e.target.closest("[data-vs]");if(v){const cur=decodeURIComponent(location.hash.slice(1)).split("-vs-")[0];if(v.getAttribute("aria-pressed")==="true")openProfile(cur);else openCompare(cur,v.dataset.vs);return}
+  const a=e.target.closest(".nm2 a");if(a){e.preventDefault();openProfile(a.getAttribute("href").slice(1))}});
+const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h.includes("-vs-")){const [x,y]=h.split("-vs-");if(F.some(f=>f.slug===x)&&F.some(f=>f.slug===y)){openCompare(x,y,false);return}}if(h&&F.some(f=>f.slug===h))openProfile(h,false);else closeProfile()};
 window.addEventListener("hashchange",fromHash);
 
 // ---------- chronicle ----------

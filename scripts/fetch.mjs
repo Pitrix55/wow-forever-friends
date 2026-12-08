@@ -79,6 +79,9 @@ try { prev = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
 const prevBySlug = Object.fromEntries((prev.characters || []).map((c) => [c.slug, c]));
 const itemLevels = { ...(prev.itemLevels || {}) };
 const itemIcons = { ...(prev.itemIcons || {}) };
+// Spelunker achievements list every dungeon (classic and new Forever ones) with a completion count.
+const SPELUNKER = [62031, 62032, 62033];
+let spelunker = prev.spelunker && Object.keys(prev.spelunker).length === SPELUNKER.length ? prev.spelunker : null;
 
 async function getToken() {
   const { BLIZZARD_CLIENT_ID: id, BLIZZARD_CLIENT_SECRET: secret } = process.env;
@@ -139,6 +142,43 @@ async function itemIcon(entry) {
     } catch {}
   }
   return null;
+}
+
+async function loadSpelunker() {
+  if (spelunker) return;
+  const out = {};
+  for (const id of SPELUNKER) {
+    try {
+      const a = await api(`/data/wow/achievement/${id}`, `static-forever-${region}`);
+      if (a.notFound) return;
+      out[id] = { name: a.name, criteria: (a.criteria?.child_criteria || []).map((c) => ({ id: c.id, name: c.description })) };
+    } catch { return; }
+  }
+  spelunker = out;
+}
+// Dungeons from the Spelunker achievements, with boss names from the kill statistics where they exist.
+function dungeonsFromAchievements(ach, bossList) {
+  if (!spelunker || !ach?.achievements) return null;
+  const prog = {};
+  for (const a of ach.achievements) for (const c of a.criteria?.child_criteria || []) prog[c.id] = c.amount || (c.is_completed ? 1 : 0);
+  const bosses = Object.fromEntries((bossList || []).map((d) => [d.name, d.bosses]));
+  const list = [], tiers = [];
+  for (const id of SPELUNKER) {
+    const t = spelunker[id]; if (!t) continue;
+    let done = 0;
+    for (const c of t.criteria) {
+      const n = prog[c.id] || 0;
+      if (!n) continue;
+      done++;
+      const names = c.name.split(/ or /);
+      const match = names.find((x) => bosses[x]);
+      list.push({ name: match || c.name, kills: n, bosses: match ? bosses[match] : [], tier: t.name });
+    }
+    tiers.push({ name: t.name, done, total: t.criteria.length });
+  }
+  // anything the kill statistics know that the achievements do not (should not happen, kept to be safe)
+  for (const d of bossList || []) if (!list.some((x) => x.name === d.name || x.name.split(/ or /).includes(d.name))) list.push(d);
+  return { list: list.sort((a, b) => b.kills - a.kills), tiers };
 }
 
 // Dungeon boss kills, grouped by dungeon, from the "Boss Kills" statistics ("Bazzalan kills (Ragefire Chasm)").
@@ -223,7 +263,7 @@ async function fetchOne(full) {
       console.warn(`  ${full}: 404 from Blizzard, keeping last known data`);
       return { ...old, status: "not_found" };
     }
-    const [media, equip, specs, profs, stats, pvp, reps, sheetRaw] = await Promise.all([
+    const [media, equip, specs, profs, stats, pvp, reps, sheetRaw, ach] = await Promise.all([
       soft(api(`${base}/character-media`)),
       soft(api(`${base}/equipment`)),
       soft(api(`${base}/specializations`)),
@@ -232,7 +272,10 @@ async function fetchOne(full) {
       soft(api(`${base}/pvp-summary`)),
       soft(api(`${base}/reputations`)),
       soft(api(`${base}/statistics`)),
+      soft(api(`${base}/achievements`)),
     ]);
+    const bossDungeons = stats.categories ? dungeonKills(stats) : null;
+    const fromAch = dungeonsFromAchievements(ach, bossDungeons);
     const sheet = sheetRaw.health != null ? characterSheet(sheetRaw) : old.sheet ?? null;
 
     // Average item level of equipped gear (shirt and tabard left out).
@@ -302,7 +345,9 @@ async function fetchOne(full) {
         ? reps.reputations.map((r) => ({ name: name(r.faction), standing: r.standing?.name ?? null, tier: r.standing?.tier ?? 0, value: r.standing?.value ?? 0, max: r.standing?.max ?? 0 }))
             .sort((a, b) => b.tier - a.tier || b.value / (b.max || 1) - a.value / (a.max || 1))
         : old.reps ?? [],
-      dungeons: stats.categories ? dungeonKills(stats) : old.dungeons ?? [],
+      dungeons: fromAch ? fromAch.list : bossDungeons ?? old.dungeons ?? [],
+      dungeonSrc: fromAch ? "ach" : old.dungeonSrc ?? "stats",
+      spelunker: fromAch ? fromAch.tiers : old.spelunker ?? [],
       professions,
       stats: { ...(stats.categories ? flattenStats(stats) : old.stats ?? {}), ...sheetStats(sheet) },
       sheet,
@@ -338,6 +383,7 @@ if (!MOCK) {
 } else source = "mock";
 
 console.log(`Fetching ${cfg.characters.length} characters (${NAMESPACE})`);
+if (!MOCK) await loadSpelunker();
 const characters = [];
 for (const full of cfg.characters) characters.push(MOCK ? mockOne(full) : await fetchOne(full));
 
@@ -352,6 +398,7 @@ const data = {
   itemLevels,
   itemIcons,
   chronicle: mergeChronicle(prev.chronicle, events),
+  spelunker: spelunker ?? undefined,
 };
 await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
 console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);

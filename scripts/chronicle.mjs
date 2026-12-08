@@ -16,7 +16,8 @@ export function chronicleEvents(old, rec, now = Date.now()) {
   if (rec.level > old.level) for (let l = old.level + 1; l <= rec.level; l++) add("level", { level: l });
 
   // Dungeons: final-boss kill counts went up.
-  if (Array.isArray(old.dungeons) && Array.isArray(rec.dungeons)) {
+  // (skipped once when the source of the list changes, so old dungeons do not show up as new)
+  if (Array.isArray(old.dungeons) && Array.isArray(rec.dungeons) && (old.dungeonSrc || "stats") === (rec.dungeonSrc || "stats")) {
     const before = Object.fromEntries(old.dungeons.map((d) => [d.name, d.kills]));
     for (const d of rec.dungeons) {
       const n = d.kills - (before[d.name] || 0);
