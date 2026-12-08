@@ -1,12 +1,122 @@
 {
-  "updated": "2026-12-08T08:20:00.000Z",
-  "source": "aotc.gg snapshot",
+  "updated": "2026-12-08T09:07:01.001Z",
+  "source": "blizzard",
   "region": "eu",
   "characters": [
-    { "slug": "pitrix-ashmaker", "name": "Pitrix Ashmaker", "level": 32, "race": "Orc", "cls": "Mage", "ilvl": 26, "status": "ok", "history": [{ "d": "2026-12-08", "level": 32 }] },
-    { "slug": "boozik-spitnecoze", "name": "Boozik Spitnecoze", "level": 28, "race": "Orc", "cls": "Warrior", "ilvl": 23, "status": "ok", "history": [{ "d": "2026-12-08", "level": 28 }] },
-    { "slug": "rup-rechtik", "name": "Rup Rechtik", "level": 32, "race": "Troll", "cls": "Warlock", "ilvl": 26, "status": "ok", "history": [{ "d": "2026-12-08", "level": 32 }] },
-    { "slug": "dadaron-khum", "name": "Dadaron Khum", "level": 30, "race": "Undead", "cls": "Mage", "ilvl": 21, "status": "ok", "history": [{ "d": "2026-12-08", "level": 30 }] },
-    { "slug": "happy-todothat", "name": "Happy Todothat", "level": 34, "race": "Orc", "cls": "Shaman", "ilvl": 32, "guild": "Wrathborn", "status": "ok", "history": [{ "d": "2026-12-08", "level": 34 }] }
+    {
+      "slug": "pitrix-ashmaker",
+      "name": "Pitrix Ashmaker",
+      "level": 32,
+      "race": "Orc",
+      "cls": "Mage",
+      "spec": null,
+      "guild": null,
+      "faction": "Horde",
+      "ilvl": null,
+      "achievements": 0,
+      "lastLogin": 1796680367000,
+      "ruleset": "Normal",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
+      "status": "ok",
+      "fetched": "2026-12-08T09:07:00.130Z",
+      "history": [
+        {
+          "d": "2026-12-08",
+          "level": 32
+        }
+      ]
+    },
+    {
+      "slug": "boozik-spitnecoze",
+      "name": "Boozik Spitnecoze",
+      "level": 28,
+      "race": "Orc",
+      "cls": "Warrior",
+      "spec": null,
+      "guild": null,
+      "faction": "Horde",
+      "ilvl": null,
+      "achievements": 0,
+      "lastLogin": 1796499681000,
+      "ruleset": "Normal",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/110/14122862-avatar.jpg",
+      "status": "ok",
+      "fetched": "2026-12-08T09:07:00.332Z",
+      "history": [
+        {
+          "d": "2026-12-08",
+          "level": 28
+        }
+      ]
+    },
+    {
+      "slug": "rup-rechtik",
+      "name": "Rup Rechtik",
+      "level": 32,
+      "race": "Troll",
+      "cls": "Warlock",
+      "spec": null,
+      "guild": null,
+      "faction": "Horde",
+      "ilvl": null,
+      "achievements": 0,
+      "lastLogin": 1796661773000,
+      "ruleset": "Normal",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
+      "status": "ok",
+      "fetched": "2026-12-08T09:07:00.557Z",
+      "history": [
+        {
+          "d": "2026-12-08",
+          "level": 32
+        }
+      ]
+    },
+    {
+      "slug": "dadaron-khum",
+      "name": "Dadaron Khum",
+      "level": 30,
+      "race": "Undead",
+      "cls": "Mage",
+      "spec": null,
+      "guild": null,
+      "faction": "Horde",
+      "ilvl": null,
+      "achievements": 0,
+      "lastLogin": 1796670649000,
+      "ruleset": "Normal",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
+      "status": "ok",
+      "fetched": "2026-12-08T09:07:00.765Z",
+      "history": [
+        {
+          "d": "2026-12-08",
+          "level": 30
+        }
+      ]
+    },
+    {
+      "slug": "happy-todothat",
+      "name": "Happy Todothat",
+      "level": 34,
+      "race": "Orc",
+      "cls": "Shaman",
+      "spec": null,
+      "guild": "Wrathborn",
+      "faction": "Horde",
+      "ilvl": null,
+      "achievements": 0,
+      "lastLogin": 1796713561000,
+      "ruleset": "Normal",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
+      "status": "ok",
+      "fetched": "2026-12-08T09:07:01.001Z",
+      "history": [
+        {
+          "d": "2026-12-08",
+          "level": 34
+        }
+      ]
+    }
   ]
 }
