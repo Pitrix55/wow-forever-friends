@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:23:06.289Z",
+ "updated": "2026-12-08T13:40:31.506Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -688,7 +688,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:23:04.774Z",
+   "fetched": "2026-12-08T13:40:29.831Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1278,7 +1278,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:23:05.245Z",
+   "fetched": "2026-12-08T13:40:30.414Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1307,7 +1307,7 @@
    "ilvl": 30.3,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796661773000,
+   "lastLogin": 1796737107000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1654,13 +1654,6 @@
      "max": 3000
     },
     {
-     "name": "Darkmoon Faire",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -1940,7 +1933,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:23:05.518Z",
+   "fetched": "2026-12-08T13:40:30.684Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2567,7 +2560,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:23:05.783Z",
+   "fetched": "2026-12-08T13:40:30.967Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3299,7 +3292,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:23:06.288Z",
+   "fetched": "2026-12-08T13:40:31.506Z",
    "history": [
     {
      "d": "2026-12-08",
