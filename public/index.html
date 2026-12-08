@@ -84,12 +84,14 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 .pin .flag{pointer-events:auto;display:flex;align-items:center;gap:6px;background:var(--flag);border:1px solid var(--c);color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px 3px 3px;border-radius:16px 16px 16px 0;margin-left:7px;white-space:nowrap;cursor:default;transition:box-shadow .15s,border-width .15s;box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
 .pin .flag img,.pin .flag em{width:24px;height:24px;border-radius:50%;object-fit:cover;background:var(--c);font:700 12px/24px sans-serif;text-align:center;color:#111;font-style:normal}
 .pin .flag b{color:var(--c)}
-.pin .pole{width:2px;margin-left:7px;transition:width .15s,margin .15s;background:linear-gradient(var(--c),color-mix(in oklab,var(--c) 25%,transparent))}
-.pin .dot{width:12px;height:12px;margin-left:2px;border-radius:50%;background:var(--c);border:2px solid var(--rim);box-shadow:0 0 0 1px var(--c),0 0 8px var(--c);transition:transform .15s,box-shadow .15s}
-.pin:is(:has(.flag:hover),:focus-within){z-index:50!important}
-.pin:is(:has(.flag:hover),:focus-within) .flag{box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);outline:none}
-.pin:is(:has(.flag:hover),:focus-within) .pole{width:4px;margin-left:6px}
-.pin:is(:has(.flag:hover),:focus-within) .dot{transform:scale(1.35);box-shadow:0 0 0 3px var(--c),0 0 14px var(--c)}
+/* the label, its line and its dot react to the mouse; the empty box around them does not */
+.pin .pole{pointer-events:auto;position:relative;width:2px;margin-left:7px;transition:width .15s,margin .15s;background:linear-gradient(var(--c),color-mix(in oklab,var(--c) 25%,transparent))}
+.pin .pole::before{content:"";position:absolute;top:0;bottom:0;left:-4px;right:-4px}
+.pin .dot{pointer-events:auto;width:12px;height:12px;margin-left:2px;border-radius:50%;background:var(--c);border:2px solid var(--rim);box-shadow:0 0 0 1px var(--c),0 0 8px var(--c);transition:transform .15s,box-shadow .15s}
+.pin:is(:hover,:focus-within){z-index:50!important}
+.pin:is(:hover,:focus-within) .flag{box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);outline:none}
+.pin:is(:hover,:focus-within) .pole{width:4px;margin-left:6px}
+.pin:is(:hover,:focus-within) .dot{transform:scale(1.35);box-shadow:0 0 0 3px var(--c),0 0 14px var(--c)}
 .cap{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:8px;flex-wrap:wrap;gap:6px}
 @media(max-width:600px){.track{height:280px}.pin .flag{font-size:13px}}
 </style>
@@ -248,7 +250,11 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .tip .gr{color:#1eff00}
 .tip .rq{color:#a8a294}
 .lcol{display:grid;gap:14px;align-content:start}
-.sheet .bars2{display:grid;gap:6px;margin-bottom:12px}
+.sheet .bars2{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}
+.at.res2{position:relative;overflow:hidden}
+.at.res2::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--ac)}
+.at.res2 b{font-size:22px}
+.at.res2 span{color:var(--ac);font-weight:700}
 .hb{position:relative;height:24px;border-radius:5px;background:var(--well);box-shadow:inset 0 1px 3px rgba(0,0,0,.5),0 0 0 1px var(--line);overflow:hidden}
 .hb i{position:absolute;inset:0;background:var(--hc)}
 .hb span{position:relative;display:flex;justify-content:space-between;padding:0 10px;font:800 14px/24px "Alegreya Sans",sans-serif;color:#fff;text-shadow:0 1px 2px #000}
@@ -256,7 +262,8 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .at{padding:7px 6px;border-radius:7px;border:1px solid var(--line);background:var(--stone2);text-align:center}
 .at span{display:block;font-size:12px;color:var(--muted)}
 .at b{display:block;font:800 20px/1.1 Cinzel,serif}
-.at em{display:block;font-style:normal;font-size:12px;color:var(--good);min-height:1.2em}
+.at em{display:block;font-style:normal;font-size:12px;color:var(--muted);min-height:1.2em}
+.at em i{font-style:normal;color:var(--good);font-weight:700}
 .blk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .blk>div{padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--stone2)}
 .blk h4{margin:0 0 5px;font:800 13px "Alegreya Sans",sans-serif;color:var(--gold)}
@@ -281,8 +288,8 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .dn .dt{flex:1;min-width:0;color:var(--ink)}
 .dn .dt>div{font-size:13px;color:var(--muted)}
 .dn b{display:block;font-size:15px}
-.dn .cnt{flex:none;min-width:46px;height:40px;padding:0 8px;border-radius:8px;display:flex;align-items:baseline;justify-content:center;padding-top:10px;font:800 20px/1 Cinzel,serif;color:#1d1205;background:radial-gradient(circle at 35% 30%,#ffe7a0,#c08a26 60%,#7a5314);box-shadow:0 0 0 1px #000,0 2px 6px rgba(0,0,0,.35)}
-.dn .cnt small{font:800 12px "Alegreya Sans",sans-serif;margin-right:1px}
+.dn .cnt{flex:none;min-width:46px;height:40px;padding:0 8px;border-radius:8px;display:flex;align-items:baseline;justify-content:center;padding-top:9px;font:800 20px/1 Cinzel,serif;color:#1d1205;background:radial-gradient(circle at 35% 30%,#ffe7a0,#c08a26 60%,#7a5314);box-shadow:0 0 0 1px #000,0 2px 6px rgba(0,0,0,.35)}
+.dn .cnt small{font:800 17px/1 "Alegreya Sans",sans-serif;margin-right:1px}
 .dn div em{font-style:normal;color:var(--ink)}
 .muted{color:var(--muted);font-size:14px}
 @media(max-width:900px){.pb2{grid-template-columns:1fr}}
@@ -431,12 +438,13 @@ function slotHtml(g,slot){
     ${(g.stats||[]).map(x=>`<div class="st">${esc(x)}</div>`).join("")}${(g.enchant||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}
     ${(g.spells||[]).map(x=>`<div class="gr">${esc(x)}</div>`).join("")}${g.req?`<div class="rq">Requires level ${esc(g.req)}</div>`:""}</div></div>`;
 }
-const PCOL={Mana:"linear-gradient(180deg,#3d7bff,#1f3fb8)",Rage:"linear-gradient(180deg,#e0362c,#8e1610)",Energy:"linear-gradient(180deg,#f2d23a,#b8930e)"};
+// muted resource colours (only a thin accent line and the label use them)
+const RCOL={Health:"#5f9e5f",Mana:"#5b82c9",Rage:"#b8574f",Energy:"#b89a45"};
 const RESC={Fire:"#ff6a3d",Frost:"#6fc7ff",Nature:"#5fd35f",Shadow:"#b07cff",Arcane:"#ff9cf2"};
 function sheetHtml(f){
   const h=f.sheet;if(!h)return"";
   const kv=(k,v,u="")=>v==null||v===0?"":`<div class="kv"><span>${esc(k)}</span><b class="num">${typeof v==="number"?fmt(v):esc(v)}${u}</b></div>`;
-  const at=(k,o)=>o?`<div class="at"><span>${k}</span><b class="num">${fmt(o.value)}</b><em>${o.value>o.base?`+${fmt(o.value-o.base)} bonus`:""}</em></div>`:"";
+  const at=(k,o)=>o?`<div class="at"><span>${k}</span><b class="num">${fmt(o.value)}</b><em>(${fmt(o.base)}${o.value>o.base?` + <i>${fmt(o.value-o.base)}</i>`:""})</em></div>`:"";
   const mana=h.powerType==="Mana",caster=["Mage","Warlock","Priest"].includes(f.cls)||["Elemental","Restoration","Balance","Holy"].includes(f.spec);
   const melee=[kv("Attack power",h.attackPower),kv("Damage",h.mhMin!=null?`${Math.round(h.mhMin)}–${Math.round(h.mhMax)}`:null),kv("Speed",h.mhSpeed),kv("DPS",h.mhDps),kv("Crit",h.meleeCrit,"%"),kv("Hit",h.meleeHit,"%")].join("");
   const spell=mana?[kv("Spell power",h.spellPower),kv("Healing",h.healing),kv("Crit",h.spellCrit,"%"),kv("Hit",h.spellHit,"%"),kv("Mana regen",h.manaRegen)].join(""):"";
@@ -446,8 +454,8 @@ function sheetHtml(f){
   const blocks=caster?[["Spell",spell],["Defense",def],["Melee",melee]]:[["Melee",melee],["Defense",def],["Spell",spell]];
   if(ranged)blocks.splice(1,0,["Ranged",ranged]);
   return `<section class="box sheet"><h3>Character stats</h3>
-   <div class="bars2"><div class="hb" style="--hc:linear-gradient(180deg,#3fcf3f,#1c7a1c)"><i></i><span><b>Health</b><b class="num">${fmt(h.health||0)}</b></span></div>
-   ${h.power?`<div class="hb" style="--hc:${PCOL[h.powerType]||PCOL.Mana}"><i></i><span><b>${esc(h.powerType||"Power")}</b><b class="num">${fmt(h.power)}</b></span></div>`:""}</div>
+   <div class="bars2"><div class="at res2" style="--ac:${RCOL.Health}"><span>Health</span><b class="num">${fmt(h.health||0)}</b></div>
+   ${h.power?`<div class="at res2" style="--ac:${RCOL[h.powerType]||RCOL.Mana}"><span>${esc(h.powerType||"Power")}</span><b class="num">${fmt(h.power)}</b></div>`:""}</div>
    <div class="attrs">${at("Strength",h.strength)}${at("Agility",h.agility)}${at("Stamina",h.stamina)}${at("Intellect",h.intellect)}${at("Spirit",h.spirit)}</div>
    <div class="blk">${blocks.filter(b=>b[1]).map(b=>`<div><h4>${b[0]}</h4>${b[1]}</div>`).join("")}</div>
    ${res.length?`<div class="res">${res.map(([k,v])=>`<span style="--rc:${RESC[k]}">${k} resistance <b>${v}</b></span>`).join("")}</div>`:""}
