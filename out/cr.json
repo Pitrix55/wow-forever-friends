@@ -1,0 +1,154 @@
+{
+ "static-forever-eu:Bazzalan": {
+  "status": 200,
+  "count": 0
+ },
+ "static-forever-eu:Relic Guardian": {
+  "status": 200,
+  "count": 2,
+  "name": {
+   "it_IT": "Guardiano Degenere",
+   "ru_RU": "Загадочный страж",
+   "en_GB": "Deviate Guardian",
+   "zh_TW": "變異守護者",
+   "ko_KR": "돌연변이 우두머리랩터",
+   "en_US": "Deviate Guardian",
+   "es_MX": "Guardián descarriado",
+   "pt_BR": "Guardião Anormal",
+   "es_ES": "Guardián descarriado",
+   "zh_CN": "变异守护者",
+   "fr_FR": "Gardien déviant",
+   "de_DE": "Deviatwächter"
+  },
+  "id": 3637,
+  "disp": 755,
+  "media": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/creature-display/755?namespace=static-1.60.1_70399-forever-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "zoom",
+     "value": "https://render.worldofwarcraft.com/forever-eu/npcs/zoom/creature-display-755.jpg"
+    }
+   ],
+   "id": 755
+  }
+ },
+ "static-forever-eu:Aku'mai": {
+  "status": 200,
+  "count": 3,
+  "name": {
+   "it_IT": "Tartaruga Pescatrice di Aku'mai",
+   "ru_RU": "Рыбоед Аку'мая",
+   "en_GB": "Aku'mai Fisher",
+   "zh_TW": "阿庫麥爾食魚龜",
+   "ko_KR": "아쿠마이 회색 거북",
+   "en_US": "Aku'mai Fisher",
+   "es_MX": "Pescador Aku'mai",
+   "pt_BR": "Aku'mai Pescadora",
+   "es_ES": "Pescador Aku'mai",
+   "zh_CN": "阿库麦尔食鱼龟",
+   "fr_FR": "Pêcheur Aku'mai",
+   "de_DE": "Fischschnapper von Aku'mai"
+  },
+  "id": 214612,
+  "disp": 5052,
+  "media": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/creature-display/5052?namespace=static-1.60.1_70399-forever-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "zoom",
+     "value": "https://render.worldofwarcraft.com/forever-eu/npcs/zoom/creature-display-5052.jpg"
+    }
+   ],
+   "id": 5052
+  }
+ },
+ "static-forever-eu:Mutanus the Devourer": {
+  "status": 200,
+  "count": 0
+ },
+ "static-classic1x-eu:Bazzalan": {
+  "status": 200,
+  "count": 0
+ },
+ "static-classic1x-eu:Relic Guardian": {
+  "status": 200,
+  "count": 1,
+  "name": {
+   "it_IT": "Guardiano Degenere",
+   "ru_RU": "Загадочный страж",
+   "en_GB": "Deviate Guardian",
+   "zh_TW": "變異守護者",
+   "ko_KR": "돌연변이 우두머리랩터",
+   "en_US": "Deviate Guardian",
+   "es_MX": "Guardián descarriado",
+   "pt_BR": "Guardião Anormal",
+   "es_ES": "Guardián descarriado",
+   "zh_CN": "变异守护者",
+   "fr_FR": "Gardien déviant",
+   "de_DE": "Deviatwächter"
+  },
+  "id": 3637,
+  "disp": 755,
+  "media": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/creature-display/755?namespace=static-1.15.9_68185-classic1x-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "zoom",
+     "value": "https://render.worldofwarcraft.com/classic1x-eu/npcs/zoom/creature-display-755.jpg"
+    }
+   ],
+   "id": 755
+  }
+ },
+ "static-classic1x-eu:Aku'mai": {
+  "status": 200,
+  "count": 3,
+  "name": {
+   "it_IT": "Tartaruga Pescatrice di Aku'mai",
+   "ru_RU": "Рыбоед Аку'май",
+   "en_GB": "Aku'mai Fisher",
+   "zh_TW": "阿庫麥爾食魚龜",
+   "ko_KR": "아쿠마이거북",
+   "en_US": "Aku'mai Fisher",
+   "es_MX": "Pescador Aku'mai",
+   "pt_BR": "Aku'mai Pescadora",
+   "es_ES": "Pescador Aku'mai",
+   "zh_CN": "阿库麦尔食鱼龟",
+   "fr_FR": "Pêcheur Aku'mai",
+   "de_DE": "Aku'mai-Angler"
+  },
+  "id": 4824,
+  "disp": 1244,
+  "media": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/creature-display/1244?namespace=static-1.15.9_68185-classic1x-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "zoom",
+     "value": "https://render.worldofwarcraft.com/classic1x-eu/npcs/zoom/creature-display-1244.jpg"
+    }
+   ],
+   "id": 1244
+  }
+ },
+ "static-classic1x-eu:Mutanus the Devourer": {
+  "status": 200,
+  "count": 0
+ }
+}
