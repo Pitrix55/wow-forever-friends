@@ -9,10 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* Game UI: dark stone, gold-trimmed frames, purple XP bar, class colours. */
-:root{color-scheme:dark;--bg:#0c0a08;--stone:#1a1611;--stone2:#231d16;--ink:#f1e5c8;--muted:#a8977a;--gold:#e8b84a;--gold2:#8a6a2a;--line:#3a2f22;--xp1:#6a2fb0;--xp2:#b06cff;--good:#5fd35f}
+:root{color-scheme:dark;--bg:#0c0a08;--stone:#1a1611;--stone2:#231d16;--ink:#f1e5c8;--muted:#a8977a;--gold:#e8b84a;--gold2:#8a6a2a;--line:#3a2f22;--xp1:#6a2fb0;--xp2:#b06cff;--good:#5fd35f;
+ --well:#0a0806;--chip:#0f0c09;--flag:#120f0b;--btn1:#3a2c18;--btn2:#1d160d;--rim:#000;--glow1:#3a2a12;--glow2:#1d1430;--title1:#fff3cf;--guild:#7fd67f}
+:root[data-theme=light]{color-scheme:light;--bg:#eadcb8;--stone:#f6ecd2;--stone2:#fffaf0;--ink:#2a1d0e;--muted:#6d5a3a;--gold:#9a6b12;--gold2:#c29a4b;--line:#d9c597;--xp1:#7a3fc8;--xp2:#b583ff;--good:#2f9a2f;
+ --well:#e3d3ac;--chip:#f3e7c9;--flag:#fffaf0;--btn1:#fff6df;--btn2:#ecdcb3;--rim:#7a5a22;--glow1:#fff6dc;--glow2:#e6d4f5;--title1:#7a4e08;--guild:#2c8a2c}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip;
- background:radial-gradient(1200px 600px at 50% -200px,#3a2a12 0,transparent 70%),radial-gradient(900px 500px at 100% 100%,#1d1430 0,transparent 70%),var(--bg);background-attachment:fixed;min-height:100vh}
+ background:radial-gradient(1200px 600px at 50% -200px,var(--glow1) 0,transparent 70%),radial-gradient(900px 500px at 100% 100%,var(--glow2) 0,transparent 70%),var(--bg);background-attachment:fixed;min-height:100vh}
 .band{padding:clamp(20px,3.5vw,48px) max(4vw,14px)}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;text-wrap:balance;margin:0;font-weight:800;color:var(--ink)}
@@ -20,45 +23,73 @@ a{color:var(--gold)}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .frame{background:linear-gradient(180deg,var(--stone2),var(--stone));border:1px solid var(--gold2);border-radius:10px;
- box-shadow:inset 0 0 0 1px #000,inset 0 1px 0 rgba(255,220,150,.08),0 10px 30px rgba(0,0,0,.45)}
+ box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--rim) 60%,transparent),inset 0 1px 0 rgba(255,220,150,.08),0 10px 30px rgba(0,0,0,.25)}
 .num{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>try{if(JSON.parse(localStorage.getItem("ff-theme"))==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 </head>
 <body>
 
 <style>
-.top{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid var(--gold2);position:relative}
+.top{display:flex;flex-wrap:nowrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid var(--gold2);position:relative}
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,#fff3cf,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--muted);margin:6px 0 0}
-.live{display:inline-flex;align-items:center;gap:6px}
+.live{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot,var(--good));box-shadow:0 0 8px var(--dot,var(--good))}
-.coin{width:92px;height:92px;flex:none;border-radius:50%;display:grid;place-content:center;text-align:center;
- background:radial-gradient(circle at 35% 30%,#ffe7a0,#c08a26 55%,#6b4a12);box-shadow:0 0 0 3px #2a2014,0 0 0 4px var(--gold2),0 6px 20px rgba(0,0,0,.6);color:#2a1a05}
-.coin b{font:800 30px/1 Cinzel,serif}.coin span{font-size:12px;font-weight:700}
+.theme{width:44px;height:44px;flex:none;align-self:flex-start;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));display:grid;place-items:center;cursor:pointer;color:var(--gold);box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.theme svg{width:24px;height:24px}.theme .sun{display:none}:root[data-theme=light] .theme .sun{display:block}:root[data-theme=light] .theme .moon{display:none}
+.brand{flex:1;display:flex;align-items:center;gap:clamp(12px,2vw,20px)}
+.crest{width:clamp(64px,9vw,88px);height:auto;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(200,40,30,.35))}
 </style>
 <header class="band" style="padding-bottom:8px"><div class="wrap top">
-  <div>
-    <h1 id="headline">Forever Friends</h1>
-    <p class="sub">WoW Forever · <span id="region">EU</span> · <span class="live" id="updated">loading…</span></p>
+  <div class="brand">
+    <svg class="crest" viewBox="0 0 100 116" role="img" aria-label="Group crest">
+      <defs>
+        <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a0"/><stop offset=".5" stop-color="#c08a26"/><stop offset="1" stop-color="#6b4a12"/></linearGradient>
+        <linearGradient id="cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8231a"/><stop offset="1" stop-color="#4a0806"/></linearGradient>
+        <linearGradient id="cs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset="1" stop-color="#8d8a85"/></linearGradient>
+      </defs>
+      <path d="M50 3 L94 16 V54 C94 82 74 101 50 113 C26 101 6 82 6 54 V16 Z" fill="url(#cg)"/>
+      <path d="M50 10 L87 21 V54 C87 78 70 95 50 105 C30 95 13 78 13 54 V21 Z" fill="url(#cr)"/>
+      <path d="M50 10 L87 21 V40 C70 34 30 34 13 40 V21 Z" fill="#fff" opacity=".07"/>
+      <g stroke="#3a2410" stroke-width="5" stroke-linecap="round"><path d="M30 88 L70 26"/><path d="M70 88 L30 26"/></g>
+      <g stroke="#a7783a" stroke-width="2.5" stroke-linecap="round"><path d="M30 88 L70 26"/><path d="M70 88 L30 26"/></g>
+      <path d="M63 22 C72 14 86 18 89 30 C91 40 85 49 77 52 C79 44 75 37 66 35 Z" fill="url(#cs)" stroke="#2a1a0a" stroke-width="1.5"/>
+      <path d="M37 22 C28 14 14 18 11 30 C9 40 15 49 23 52 C21 44 25 37 34 35 Z" fill="url(#cs)" stroke="#2a1a0a" stroke-width="1.5"/>
+      <path d="M80 23 C85 28 86 37 82 44" fill="none" stroke="#fff" stroke-width="1.2" opacity=".7"/>
+      <path d="M20 23 C15 28 14 37 18 44" fill="none" stroke="#fff" stroke-width="1.2" opacity=".7"/>
+      <circle cx="50" cy="58" r="6" fill="url(#cg)" stroke="#2a1a0a" stroke-width="1.5"/>
+    </svg>
+    <div>
+      <h1>Group Stats Tracker</h1>
+      <p class="sub">WoW Forever · <span id="region">EU</span> · <span class="live" id="updated">loading…</span></p>
+    </div>
   </div>
-  <div class="coin" title="Average level"><b id="avg">–</b><span>avg level</span></div>
+  <button class="theme" id="theme" type="button" aria-label="Switch light or dark mode" title="Light / dark mode">
+    <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+  </button>
 </div></header>
 
 <style>
 .road{margin-top:18px;padding:22px clamp(14px,3vw,30px) 16px}
 .track{position:relative;height:250px}
-.lane{position:absolute;left:0;right:0;bottom:34px;height:16px;border-radius:8px;background:linear-gradient(180deg,#0a0806,#2a2218);box-shadow:inset 0 2px 4px #000,0 0 0 1px var(--gold2)}
+.lane{position:absolute;left:0;right:0;bottom:34px;height:16px;border-radius:8px;background:var(--well);box-shadow:inset 0 2px 4px rgba(0,0,0,.6),0 0 0 1px var(--gold2)}
 .lane i{position:absolute;inset:3px auto 3px 3px;border-radius:6px;background:linear-gradient(180deg,var(--xp2),var(--xp1));box-shadow:0 0 10px var(--xp1)}
 .tick{position:absolute;bottom:0;transform:translateX(-50%);font-size:13px;color:var(--muted)}
 .tick::before{content:"";position:absolute;left:50%;bottom:22px;width:1px;height:16px;background:var(--line)}
-.pin{position:absolute;bottom:42px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;transition:left 1s cubic-bezier(.2,.8,.2,1)}
-.pin .flag{display:flex;align-items:center;gap:6px;background:#120f0b;border:1px solid var(--c);color:var(--ink);font-weight:700;font-size:14px;padding:3px 8px 3px 3px;border-radius:20px;white-space:nowrap;box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
+.pin{position:absolute;bottom:42px;transform:translateX(-8px);display:flex;flex-direction:column;align-items:flex-start;transition:left 1s cubic-bezier(.2,.8,.2,1)}
+.pin .flag{display:flex;align-items:center;gap:6px;background:var(--flag);border:1px solid var(--c);color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px 3px 3px;border-radius:16px 16px 16px 0;margin-left:7px;white-space:nowrap;cursor:default;transition:box-shadow .15s,border-width .15s;box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
 .pin .flag img,.pin .flag em{width:24px;height:24px;border-radius:50%;object-fit:cover;background:var(--c);font:700 12px/24px sans-serif;text-align:center;color:#111;font-style:normal}
 .pin .flag b{color:var(--c)}
-.pin .pole{width:2px;background:linear-gradient(var(--c),transparent)}
-.pin .dot{width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid #000;box-shadow:0 0 8px var(--c)}
+.pin .pole{width:2px;margin-left:7px;transition:width .15s,margin .15s;background:linear-gradient(var(--c),color-mix(in oklab,var(--c) 25%,transparent))}
+.pin .dot{width:12px;height:12px;margin-left:2px;border-radius:50%;background:var(--c);border:2px solid var(--rim);box-shadow:0 0 0 1px var(--c),0 0 8px var(--c);transition:transform .15s,box-shadow .15s}
+.pin:is(:hover,:focus-within){z-index:50!important}
+.pin:is(:hover,:focus-within) .flag{box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);outline:none}
+.pin:is(:hover,:focus-within) .pole{width:4px;margin-left:6px}
+.pin:is(:hover,:focus-within) .dot{transform:scale(1.35);box-shadow:0 0 0 3px var(--c),0 0 14px var(--c)}
 .cap{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:8px;flex-wrap:wrap;gap:6px}
 @media(max-width:600px){.track{height:280px}.pin .flag{font-size:13px}}
 </style>
@@ -73,7 +104,7 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,#fff3cf,var(
 .rhead{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:10px;margin-bottom:14px}
 h2{font-size:30px}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
-.seg button{font-size:15px;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--gold2);background:linear-gradient(180deg,#3a2c18,#1d160d);color:var(--ink);cursor:pointer}
+.seg button{font-size:15px;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--ink);cursor:pointer}
 .seg button[aria-pressed=true]{background:linear-gradient(180deg,#f3cf72,#b07d22);color:#1d1205;font-weight:800;border-color:#f3cf72}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
 .card{padding:16px;display:flex;flex-direction:column;gap:12px;position:relative;border-color:color-mix(in oklab,var(--c) 45%,var(--gold2))}
@@ -81,24 +112,25 @@ h2{font-size:30px}
 .who{display:flex;gap:14px;align-items:center}
 .ava{position:relative;width:76px;height:76px;flex:none}
 .ava .ring{width:76px;height:76px;border-radius:50%;overflow:hidden;background:color-mix(in oklab,var(--c) 30%,#000);
- box-shadow:0 0 0 3px #0b0907,0 0 0 5px var(--gold2),0 0 0 6px #000,0 0 16px color-mix(in oklab,var(--c) 50%,transparent);display:grid;place-items:center;font:800 28px Cinzel,serif}
+ box-shadow:0 0 0 3px var(--stone),0 0 0 5px var(--gold2),0 0 0 6px var(--rim),0 0 16px color-mix(in oklab,var(--c) 50%,transparent);display:grid;place-items:center;font:800 28px Cinzel,serif}
 .ava img{width:100%;height:100%;object-fit:cover}
 .ava .lv{position:absolute;left:-6px;bottom:-6px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
- background:radial-gradient(circle at 35% 30%,#ffe7a0,#b8801f 60%,#5a3d0c);color:#1d1205;font:800 14px Cinzel,serif;box-shadow:0 0 0 2px #000}
+ background:radial-gradient(circle at 35% 30%,#ffe7a0,#b8801f 60%,#5a3d0c);color:#1d1205;font:800 14px Cinzel,serif;box-shadow:0 0 0 2px var(--rim)}
 .id{flex:1}
 .rank{font:600 13px Cinzel,serif;color:var(--muted)}
 .name{font:800 21px/1.1 Cinzel,serif}
 .cls{font-size:15px;color:var(--muted)}
 .cls i{font-style:normal;color:var(--c);font-weight:800}
-.guild{font-size:14px;color:#7fd67f}
+.guild{font-size:14px;color:var(--guild)}
 .up{display:inline-block;font-weight:800;font-size:12px;color:#1d1205;background:var(--gold);border-radius:4px;padding:0 6px;margin-left:4px;vertical-align:2px}
-.xp{position:relative;height:16px;border-radius:4px;background:#0a0806;box-shadow:inset 0 1px 3px #000,0 0 0 1px #4a3a22}
+.xp{position:relative;height:16px;border-radius:4px;background:var(--well);box-shadow:inset 0 1px 3px rgba(0,0,0,.6),0 0 0 1px var(--gold2)}
 .xp i{position:absolute;inset:2px auto 2px 2px;border-radius:3px;background:linear-gradient(180deg,var(--xp2),var(--xp1))}
 .xp::after{content:"";position:absolute;inset:0;border-radius:4px;background:repeating-linear-gradient(90deg,transparent 0 calc(5% - 1px),rgba(0,0,0,.65) calc(5% - 1px) 5%)}
 .xpt{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:3px}
-.xpt b{color:#d4b0ff}
+.xpt b{color:var(--xp2)}
+:root[data-theme=light] :is(.cls i,.pin .flag b,.b .n,.tal span:first-child,.who-t button){color:color-mix(in oklab,var(--c) 62%,#000)}:root[data-theme=light] .xpt b{color:var(--xp1)}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(72px,1fr));gap:6px}
-.chip{background:#0f0c09;border:1px solid var(--line);border-radius:6px;padding:6px 9px}
+.chip{background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:6px 9px}
 .chip span{display:block;font-size:12px;color:var(--muted)}
 .chip b{font-size:17px}
 .sect{font:700 12px "Alegreya Sans",sans-serif;color:var(--gold);letter-spacing:.02em;margin-bottom:4px}
@@ -108,7 +140,7 @@ h2{font-size:30px}
 .prof{display:grid;gap:5px}
 .pr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.6em;gap:8px;align-items:center;font-size:14px}
 .pr.sec{opacity:.75;font-size:13px}
-.pb{height:8px;border-radius:4px;background:#0a0806;box-shadow:0 0 0 1px #3a2f22;overflow:hidden}
+.pb{height:8px;border-radius:4px;background:var(--well);box-shadow:0 0 0 1px var(--line);overflow:hidden}
 .pb i{display:block;height:100%;background:linear-gradient(90deg,#2f7d2f,#6fdc5a)}
 .pr .num{text-align:right;color:var(--muted)}
 .links{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto}
@@ -121,8 +153,6 @@ h2{font-size:30px}
     <h2>The party</h2>
     <div class="seg" id="sort" role="group" aria-label="Sort by">
       <button data-k="level" aria-pressed="true">Level</button>
-      <button data-k="week" aria-pressed="false">Levels this week</button>
-      <button data-k="ilvl" aria-pressed="false">Item level</button>
       <button data-k="name" aria-pressed="false">Name</button>
     </div>
   </div>
@@ -142,7 +172,7 @@ h2{font-size:30px}
 .ctl>div{display:flex;flex-direction:column;gap:6px}
 .lab{font-size:13px;color:var(--muted)}
 .who-t button{display:inline-flex;align-items:center;gap:6px;border-color:var(--c)}
-.who-t button[aria-pressed=true]{background:color-mix(in oklab,var(--c) 30%,#1d160d);color:var(--ink);border-color:var(--c);box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
+.who-t button[aria-pressed=true]{background:color-mix(in oklab,var(--c) 30%,var(--btn2));color:var(--ink);border-color:var(--c);box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
 .who-t button[aria-pressed=false]{opacity:.55}
 .who-t i{width:10px;height:10px;border-radius:50%;background:var(--c)}
 .rows{display:grid;gap:14px}
@@ -150,7 +180,7 @@ h2{font-size:30px}
 .row h3 small{color:var(--muted);font-weight:500}
 .bars{display:grid;gap:4px}
 .b{display:grid;grid-template-columns:6.5em minmax(0,1fr) 4.2em;gap:8px;align-items:center;font-size:14px}
-.b .t{height:14px;border-radius:3px;background:#0a0806;overflow:hidden}
+.b .t{height:14px;border-radius:3px;background:var(--well);overflow:hidden}
 .b .t i{display:block;height:100%;background:var(--c);border-radius:3px;transition:width .5s}
 .b .n{color:var(--c);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .b .v{text-align:right}
@@ -196,15 +226,18 @@ const stat=(f,k)=>f.stats?.[k]?.v??0;
 const pic=(f,cls)=>`<div class="${cls}" style="--c:${col(f)}">${f.avatar?`<img src="${esc(f.avatar)}" alt="" loading="lazy">`:esc(f.name[0])}</div>`;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
-let F=[],region="eu",key=store.get("ff-sort","level"),cat=store.get("ff-cat","Combat"),hidden=new Set(store.get("ff-hidden",[]));
+let F=[],region="eu",key=store.get("ff-sort","level")==="name"?"name":"level",cat=store.get("ff-cat","Combat"),hidden=new Set(store.get("ff-hidden",[]));
 const $=id=>document.getElementById(id);
 const track=$("track"),grid=$("grid");
+let STEP=40;
 const pct=l=>((Math.max(1,l)-1)/(MAX-1))*100;
 
 function drawRoad(byLvl){
   track.querySelectorAll(".tick,.pin").forEach(n=>n.remove());
+  // spread the labels over the whole height of the box (about half a label of space between them)
+  const LH=32,n=byLvl.length;STEP=n>1?Math.max(LH+4,Math.floor((track.clientHeight-42-20-LH-6)/(n-1))):0;
   let html="";for(const t of [1,10,20,30,40,50,60])html+=`<span class="tick" style="left:${pct(t)}%">${t}</span>`;
-  html+=byLvl.map((f,i)=>`<div class="pin" style="--c:${col(f)};left:0%;z-index:${20-i}" data-l="${pct(f.level+prog(f))}"><span class="flag">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`}${esc(first(f))} <b>${f.level}</b></span><span class="pole" style="height:${20+i*32}px"></span><span class="dot"></span></div>`).join("");
+  html+=byLvl.map((f,i)=>`<div class="pin" style="--c:${col(f)};left:0%;z-index:${20-i}" data-l="${pct(f.level+prog(f))}"><span class="flag" tabindex="0">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`}${esc(first(f))} <b>${f.level}</b></span><span class="pole" style="height:${20+i*STEP}px"></span><span class="dot"></span></div>`).join("");
   track.insertAdjacentHTML("beforeend",html);
   setTimeout(()=>{track.querySelectorAll(".pin").forEach(p=>p.style.left=p.dataset.l+"%");$("lanefill").style.width=`calc(${pct(byLvl[0].level+prog(byLvl[0]))}% - 3px)`},60);
   setTimeout(clampFlags,1100);
@@ -264,8 +297,6 @@ function render(d){
   F=(d.characters||[]).filter(c=>c&&c.name&&c.level!=null);region=d.region||"eu";
   if(!F.length){grid.innerHTML=`<p class="warn">No characters yet. Run the update once to fill data.json.</p>`;return}
   const byLvl=[...F].sort((a,b)=>(b.level+prog(b))-(a.level+prog(a)));const top=byLvl[0],low=byLvl[byLvl.length-1];
-  $("headline").textContent=first(top)+" leads the party at level "+top.level;
-  $("avg").textContent=(F.reduce((s,f)=>s+f.level,0)/F.length).toFixed(1);
   $("region").textContent=region.toUpperCase();
   $("gap").textContent=(top.level-low.level)+" levels between first and last · "+(MAX-top.level)+" to go for the leader";
   const t=d.updated?Date.parse(d.updated):0;
@@ -277,6 +308,7 @@ async function load(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);render(await r.json())}
   catch(e){$("updated").textContent="couldn't load data.json"}
 }
+$("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=t;store.set("ff-theme",t)});
 $("sort").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;key=b.dataset.k;store.set("ff-sort",key);renderCards()});
 $("catT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;store.set("ff-cat",cat);renderCompare()});
 $("whoT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;hidden.has(s)?hidden.delete(s):hidden.add(s);store.set("ff-hidden",[...hidden]);renderCompare()});
