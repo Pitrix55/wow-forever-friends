@@ -1,0 +1,780 @@
+{
+ "/character-media": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/character-media?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/character-media?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   },
+   "assets": [
+    {
+     "key": "main-raw",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png"
+    },
+    {
+     "key": "main-sd-raw",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-sd-raw.png"
+    },
+    {
+     "key": "avatar",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg"
+    },
+    {
+     "key": "avatar-sd",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar-sd.jpg"
+    }
+   ]
+  }
+ },
+ "/reputations": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/reputations?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/reputations?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   },
+   "reputations": [
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/577?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Everlook",
+      "id": 577
+     },
+     "standing": {
+      "raw": 2282,
+      "value": 2282,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/81?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Thunder Bluff",
+      "id": 81
+     },
+     "standing": {
+      "raw": 8987,
+      "value": 5987,
+      "max": 6000,
+      "tier": 4,
+      "name": "Friendly"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/92?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Gelkis Clan Centaur",
+      "id": 92
+     },
+     "standing": {
+      "raw": -24675,
+      "value": 17325,
+      "max": 36000,
+      "tier": 0,
+      "name": "Hated"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/87?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Bloodsail Buccaneers",
+      "id": 87
+     },
+     "standing": {
+      "raw": -7875,
+      "value": 34125,
+      "max": 36000,
+      "tier": 0,
+      "name": "Hated"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/470?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Ratchet",
+      "id": 470
+     },
+     "standing": {
+      "raw": 4327,
+      "value": 1327,
+      "max": 6000,
+      "tier": 4,
+      "name": "Friendly"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/76?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Orgrimmar",
+      "id": 76
+     },
+     "standing": {
+      "raw": 13270,
+      "value": 4270,
+      "max": 12000,
+      "tier": 5,
+      "name": "Honored"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/530?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Darkspear Trolls",
+      "id": 530
+     },
+     "standing": {
+      "raw": 9657,
+      "value": 657,
+      "max": 12000,
+      "tier": 5,
+      "name": "Honored"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/21?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Booty Bay",
+      "id": 21
+     },
+     "standing": {
+      "raw": 2420,
+      "value": 2420,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/2587?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Durotar Supply and Logistics",
+      "id": 2587
+     },
+     "standing": {
+      "raw": 2000,
+      "value": 2000,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/529?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Argent Dawn",
+      "id": 529
+     },
+     "standing": {
+      "raw": 400,
+      "value": 400,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/369?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Gadgetzan",
+      "id": 369
+     },
+     "standing": {
+      "raw": 2282,
+      "value": 2282,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/93?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Magram Clan Centaur",
+      "id": 93
+     },
+     "standing": {
+      "raw": 7335,
+      "value": 4335,
+      "max": 6000,
+      "tier": 4,
+      "name": "Friendly"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/68?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Undercity",
+      "id": 68
+     },
+     "standing": {
+      "raw": 3906,
+      "value": 906,
+      "max": 6000,
+      "tier": 4,
+      "name": "Friendly"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/2787?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Earthen Ring",
+      "id": 2787
+     },
+     "standing": {
+      "raw": 700,
+      "value": 700,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    },
+    {
+     "faction": {
+      "key": {
+       "href": "https://eu.api.blizzard.com/data/wow/reputation-faction/2827?namespace=static-1.60.1_70399-forever-eu"
+      },
+      "name": "Powderfuse",
+      "id": 2827
+     },
+     "standing": {
+      "raw": 2282,
+      "value": 2282,
+      "max": 3000,
+      "tier": 3,
+      "name": "Neutral"
+     }
+    }
+   ]
+  }
+ },
+ "/encounters": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   },
+   "dungeons": {
+    "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/dungeons?namespace=profile-forever-eu"
+   },
+   "raids": {
+    "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/raids?namespace=profile-forever-eu"
+   }
+  }
+ },
+ "/encounters/dungeons": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/dungeons?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/dungeons?namespace=profile-forever-eu"
+    }
+   }
+  }
+ },
+ "/encounters/raids": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/raids?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/encounters/raids?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   }
+  }
+ },
+ "/titles": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/titles?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/titles?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   }
+  }
+ },
+ "equipSample": [
+  {
+   "item": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item/10406?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 10406
+   },
+   "slot": {
+    "type": "HEAD",
+    "name": "Head"
+   },
+   "quantity": 1,
+   "context": 0,
+   "bonus_list": [
+    12729
+   ],
+   "quality": {
+    "type": "UNCOMMON",
+    "name": "Uncommon"
+   },
+   "name": "Scaled Leather Headband of Intellect",
+   "media": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/item/10406?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 10406
+   },
+   "item_class": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Armor",
+    "id": 4
+   },
+   "item_subclass": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Leather",
+    "id": 2
+   },
+   "inventory_type": {
+    "type": "HEAD",
+    "name": "Head"
+   },
+   "binding": {
+    "type": "ON_EQUIP",
+    "name": "Binds when equipped"
+   },
+   "armor": {
+    "value": 79,
+    "display": {
+     "display_string": "79 Armor",
+     "color": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 1
+     }
+    }
+   },
+   "stats": [
+    {
+     "type": {
+      "type": "INTELLECT",
+      "name": "Intellect"
+     },
+     "value": 12,
+     "display": {
+      "display_string": "+12 Intellect",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1
+      }
+     }
+    }
+   ],
+   "sell_price": {
+    "value": 1976,
+    "display_strings": {
+     "header": "Sell Price:",
+     "gold": "0",
+     "silver": "19",
+     "copper": "76"
+    }
+   },
+   "requirements": {
+    "level": {
+     "value": 27,
+     "display_string": "Requires Level 27"
+    }
+   },
+   "durability": {
+    "value": 41,
+    "display_string": "Durability 41 / 50"
+   }
+  },
+  {
+   "item": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item/15690?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 15690
+   },
+   "slot": {
+    "type": "NECK",
+    "name": "Neck"
+   },
+   "quantity": 1,
+   "context": 11,
+   "quality": {
+    "type": "UNCOMMON",
+    "name": "Uncommon"
+   },
+   "name": "Kodobone Necklace",
+   "media": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/item/15690?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 15690
+   },
+   "item_class": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Armor",
+    "id": 4
+   },
+   "item_subclass": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Miscellaneous",
+    "id": 0
+   },
+   "inventory_type": {
+    "type": "NECK",
+    "name": "Neck"
+   },
+   "binding": {
+    "type": "ON_ACQUIRE",
+    "name": "Binds when picked up"
+   },
+   "stats": [
+    {
+     "type": {
+      "type": "STAMINA",
+      "name": "Stamina"
+     },
+     "value": 7,
+     "display": {
+      "display_string": "+7 Stamina",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1
+      }
+     }
+    },
+    {
+     "type": {
+      "type": "SPIRIT",
+      "name": "Spirit"
+     },
+     "value": 4,
+     "is_equip_bonus": true,
+     "display": {
+      "display_string": "+4 Spirit",
+      "color": {
+       "r": 0,
+       "g": 255,
+       "b": 0,
+       "a": 1
+      }
+     }
+    }
+   ],
+   "sell_price": {
+    "value": 4912,
+    "display_strings": {
+     "header": "Sell Price:",
+     "gold": "0",
+     "silver": "49",
+     "copper": "12"
+    }
+   },
+   "is_subclass_hidden": true
+  },
+  {
+   "item": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item/4197?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 4197
+   },
+   "slot": {
+    "type": "SHOULDER",
+    "name": "Shoulders"
+   },
+   "quantity": 1,
+   "context": 11,
+   "quality": {
+    "type": "RARE",
+    "name": "Rare"
+   },
+   "name": "Berylline Pads",
+   "media": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/item/4197?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "id": 4197
+   },
+   "item_class": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Armor",
+    "id": 4
+   },
+   "item_subclass": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Cloth",
+    "id": 1
+   },
+   "inventory_type": {
+    "type": "SHOULDER",
+    "name": "Shoulder"
+   },
+   "binding": {
+    "type": "ON_ACQUIRE",
+    "name": "Binds when picked up"
+   },
+   "armor": {
+    "value": 39,
+    "display": {
+     "display_string": "39 Armor",
+     "color": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 1
+     }
+    }
+   },
+   "stats": [
+    {
+     "type": {
+      "type": "INTELLECT",
+      "name": "Intellect"
+     },
+     "value": 10,
+     "display": {
+      "display_string": "+10 Intellect",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1
+      }
+     }
+    },
+    {
+     "type": {
+      "type": "STAMINA",
+      "name": "Stamina"
+     },
+     "value": 5,
+     "display": {
+      "display_string": "+5 Stamina",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1
+      }
+     }
+    },
+    {
+     "type": {
+      "type": "SPELL_POWER",
+      "name": "Spell Power"
+     },
+     "value": 7,
+     "is_equip_bonus": true,
+     "display": {
+      "display_string": "+7 Spell Power",
+      "color": {
+       "r": 0,
+       "g": 255,
+       "b": 0,
+       "a": 1
+      }
+     }
+    }
+   ],
+   "sell_price": {
+    "value": 2864,
+    "display_strings": {
+     "header": "Sell Price:",
+     "gold": "0",
+     "silver": "28",
+     "copper": "64"
+    }
+   },
+   "durability": {
+    "value": 38,
+    "display_string": "Durability 38 / 50"
+   }
+  }
+ ],
+ "itemViaHref": {
+  "status": 404,
+  "url": "https://eu.api.blizzard.com/data/wow/item/10406?namespace=static-1.60.1_70399-forever-eu&locale=en_GB",
+  "body": {
+   "code": 404,
+   "type": "BLZWEBAPI00000404",
+   "detail": "Not Found"
+  }
+ },
+ "mediaViaHref": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/data/wow/media/item/10406?namespace=static-1.60.1_70399-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/item/10406?namespace=static-1.60.1_70399-forever-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "icon",
+     "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
+     "file_data_id": 133681
+    }
+   ],
+   "id": 10406
+  }
+ },
+ "mediaClassic": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/data/wow/media/item/10406?namespace=static-classic1x-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/data/wow/media/item/10406?namespace=static-1.15.9_68185-classic1x-eu"
+    }
+   },
+   "assets": [
+    {
+     "key": "icon",
+     "value": "https://render.worldofwarcraft.com/classic1x-eu/icons/56/inv_misc_bandage_11.jpg",
+     "file_data_id": 133681
+    }
+   ],
+   "id": 10406
+  }
+ },
+ "pitrixMedia": {
+  "status": 200,
+  "url": "https://eu.api.blizzard.com/profile/wow/character/pitrix-ashmaker/character-media?namespace=profile-forever-eu&locale=en_GB",
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/pitrix-ashmaker/character-media?namespace=profile-forever-eu"
+    }
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/pitrix-ashmaker?namespace=profile-forever-eu"
+    },
+    "name": "Pitrix",
+    "id": 14698413,
+    "surname": "Ashmaker",
+    "slug": "pitrix-ashmaker"
+   },
+   "assets": [
+    {
+     "key": "main-raw",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png"
+    },
+    {
+     "key": "main-sd-raw",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-sd-raw.png"
+    },
+    {
+     "key": "avatar",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg"
+    },
+    {
+     "key": "avatar-sd",
+     "value": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar-sd.jpg"
+    }
+   ]
+  }
+ }
+}
