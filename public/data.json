@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:07:01.001Z",
+  "updated": "2026-12-08T09:50:25.801Z",
   "source": "blizzard",
   "region": "eu",
   "characters": [
@@ -18,7 +18,7 @@
       "ruleset": "Normal",
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
       "status": "ok",
-      "fetched": "2026-12-08T09:07:00.130Z",
+      "fetched": "2026-12-08T09:50:24.876Z",
       "history": [
         {
           "d": "2026-12-08",
@@ -41,7 +41,7 @@
       "ruleset": "Normal",
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/110/14122862-avatar.jpg",
       "status": "ok",
-      "fetched": "2026-12-08T09:07:00.332Z",
+      "fetched": "2026-12-08T09:50:25.098Z",
       "history": [
         {
           "d": "2026-12-08",
@@ -64,7 +64,7 @@
       "ruleset": "Normal",
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
       "status": "ok",
-      "fetched": "2026-12-08T09:07:00.557Z",
+      "fetched": "2026-12-08T09:50:25.391Z",
       "history": [
         {
           "d": "2026-12-08",
@@ -87,7 +87,7 @@
       "ruleset": "Normal",
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
       "status": "ok",
-      "fetched": "2026-12-08T09:07:00.765Z",
+      "fetched": "2026-12-08T09:50:25.593Z",
       "history": [
         {
           "d": "2026-12-08",
@@ -110,7 +110,7 @@
       "ruleset": "Normal",
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
       "status": "ok",
-      "fetched": "2026-12-08T09:07:01.001Z",
+      "fetched": "2026-12-08T09:50:25.801Z",
       "history": [
         {
           "d": "2026-12-08",
