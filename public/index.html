@@ -214,8 +214,10 @@ h2{font-size:30px}
 .name a{color:inherit;text-decoration:none;background:linear-gradient(var(--c),var(--c)) 0 100%/0 2px no-repeat;transition:background-size .2s,color .15s}
 .name a:hover,.name a:focus-visible,.card:hover .name a{background-size:100% 2px;color:color-mix(in oklab,var(--c) 35%,var(--ink));outline:none}
 .name a::after{content:" ›";color:var(--c);font-family:"Alegreya Sans",sans-serif}
-dialog.prof{width:min(1180px,96vw);max-height:94vh;padding:0;border:1px solid var(--gold2);border-radius:12px;background:linear-gradient(180deg,var(--stone2),var(--stone));color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
-dialog.prof::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
+dialog.cdlg{width:min(1180px,96vw);max-height:94vh;overscroll-behavior:contain;padding:0;border:1px solid var(--gold2);border-radius:12px;background:linear-gradient(180deg,var(--stone2),var(--stone));color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+html.lock{overflow:hidden}
+dialog.cdlg:not([open]){display:none}
+dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .ph{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--stone2);border-bottom:1px solid var(--gold2)}
 .ph .ava{width:56px;height:56px}.ph .ava .ring{width:56px;height:56px;font-size:22px}.ph .ava .lv{width:26px;height:26px;font-size:12px}
 .ph .name{font-size:24px}
@@ -237,8 +239,8 @@ dialog.prof::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .tip{position:absolute;z-index:20;top:0;left:calc(100% + 10px);width:270px;padding:10px 12px;border-radius:8px;border:1px solid var(--gold2);background:#0e0c0a;color:#f0ece2;font-size:14px;line-height:1.35;box-shadow:0 10px 30px rgba(0,0,0,.6);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .12s,transform .12s;pointer-events:none}
 .col.r .tip{left:auto;right:calc(100% + 10px)}
 .weap .tip{top:auto;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,4px)}
-.slot:is(:hover,:focus) .tip{opacity:1;visibility:visible;transform:none}
-.weap .slot:is(:hover,:focus) .tip{transform:translate(-50%,0)}
+.slot:is(:hover,:focus-visible) .tip{opacity:1;visibility:visible;transform:none}
+.weap .slot:is(:hover,:focus-visible) .tip{transform:translate(-50%,0)}
 .tip b{display:block;font-size:15px;color:var(--qd)}
 .tip .ty{display:flex;justify-content:space-between;color:#cfc6b4}
 .tip .il{color:#f2c84b}
@@ -270,11 +272,11 @@ dialog.prof::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
  .slot .nm{display:block;font-size:13px;line-height:1.2;color:var(--qd,var(--muted))}
  .ico{width:38px;height:38px}
  .tip{left:0;right:auto;top:calc(100% + 6px);width:min(270px,80vw)}.col.r .tip{right:0;left:auto}
- .weap .tip{left:0;bottom:auto;top:calc(100% + 6px);transform:translateY(4px)}.weap .slot:is(:hover,:focus) .tip{transform:none}
- dialog.prof{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
+ .weap .tip{left:0;bottom:auto;top:calc(100% + 6px);transform:translateY(4px)}.weap .slot:is(:hover,:focus-visible) .tip{transform:none}
+ dialog.cdlg{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
 }
 </style>
-<dialog class="prof" id="prof" aria-labelledby="profName"></dialog>
+<dialog class="cdlg" id="prof" aria-labelledby="profName"></dialog>
 <style>
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer p{margin:0 0 6px;max-width:75ch}
@@ -431,12 +433,12 @@ function openProfile(slug,push=true){
     </section>
    </div>
   </div>`;
-  if(!dlg.open)dlg.showModal();
+  if(!dlg.open){dlg.showModal();document.documentElement.classList.add("lock")}
   dlg.scrollTop=0;
   if(push&&location.hash!=="#"+slug)history.pushState(null,"","#"+slug);
 }
 function closeProfile(){if(dlg.open)dlg.close()}
-dlg.addEventListener("close",()=>{if(location.hash)history.pushState(null,"",location.pathname+location.search)});
+dlg.addEventListener("close",()=>{document.documentElement.classList.remove("lock");if(location.hash)history.pushState(null,"",location.pathname+location.search)});
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))closeProfile()});
 grid.addEventListener("click",e=>{const n=e.target.closest(".name a");if(n){e.preventDefault();openProfile(n.closest(".card").dataset.slug);return}if(e.target.closest("a"))return;const c=e.target.closest(".card");if(c)openProfile(c.dataset.slug)});
 const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&F.some(f=>f.slug===h))openProfile(h,false);else closeProfile()};
