@@ -564,10 +564,10 @@ function openProfile(slug,push=true){
    <div class="side">
     ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="tt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
     ${prof.length?`<section class="box"><h3>Professions</h3><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></section>`:""}
-    ${reps.length?`<section class="box"><h3>Reputation <small>${reps.length} factions</small></h3>${reps.map(r=>`<div class="rep" style="--rc:${REPC[r.standing]||"var(--gold)"}"><span>${esc(r.name)}</span><span class="sd">${esc(r.standing||"")}</span><span class="rb" title="${fmt(r.value)} / ${fmt(r.max)}"><i style="width:${r.max?Math.min(100,r.value/r.max*100).toFixed(1):0}%"></i></span></div>`).join("")}</section>`:""}
     <section class="box"><h3>Dungeons cleared <small>${dun.length?`${dun.length} dungeons · ${fmt(dun.reduce((t,d)=>t+d.kills,0))} clears`:""}</small></h3>
      ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn" title="${esc(d.name)}: ${d.kills}× cleared"><div class="dt"><b>${esc(d.name)}</b><div>${d.bosses.length>1?d.bosses.map(b=>`<em>${esc(b.boss)}</em> ×${b.kills}`).join(" · "):(d.bosses[0]?`<em>${esc(d.bosses[0].boss)}</em>`:"")}</div></div><span class="cnt num"><small>×</small>${d.kills}</span></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
     </section>
+    ${reps.length?`<section class="box"><h3>Reputation <small>${reps.length} factions</small></h3>${reps.map(r=>`<div class="rep" style="--rc:${REPC[r.standing]||"var(--gold)"}"><span>${esc(r.name)}</span><span class="sd">${esc(r.standing||"")}</span><span class="rb" title="${fmt(r.value)} / ${fmt(r.max)}"><i style="width:${r.max?Math.min(100,r.value/r.max*100).toFixed(1):0}%"></i></span></div>`).join("")}</section>`:""}
    </div>
   </div>`;
   if(!dlg.open){dlg.showModal();document.documentElement.classList.add("lock")}
