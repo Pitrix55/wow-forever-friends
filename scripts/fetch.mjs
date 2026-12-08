@@ -444,4 +444,10 @@ const data = {
   achLevels,
 };
 await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
+
+// Did anything real change? (the refresh time and per-character fetch times do not count)
+const strip = (d) => JSON.stringify({ ...d, updated: null, characters: (d.characters || []).map(({ fetched, ...c }) => c) });
+const changed = strip(prev) !== strip(data);
+console.log(changed ? "Data changed: will be saved to the repository." : "No change since the last saved data.");
+if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
 console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);

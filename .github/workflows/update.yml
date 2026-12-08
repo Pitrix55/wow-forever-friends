@@ -27,12 +27,15 @@ jobs:
           node-version: 22
 
       - name: Fetch characters from Blizzard API
+        id: fetch
         run: node scripts/fetch.mjs
         env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
 
+      # Only commit when the data really changed (the site is deployed with the fresh check time either way)
       - name: Save data.json to the repo
+        if: steps.fetch.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
