@@ -110,6 +110,12 @@ h2{font-size:30px}
 .card{padding:16px;display:flex;flex-direction:column;gap:12px;position:relative;border-color:color-mix(in oklab,var(--c) 45%,var(--gold2))}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:3px;border-radius:10px 10px 0 0;background:linear-gradient(90deg,transparent,var(--c),transparent)}
 .who{display:flex;gap:14px;align-items:center}
+.wh{margin-left:auto;position:relative;flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);text-decoration:none;transition:box-shadow .15s,border-color .15s}
+.wh:hover,.wh:focus-visible{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 12px color-mix(in oklab,var(--c) 50%,transparent);outline:none}
+.wh svg{width:17px;height:17px}
+.wh::after{content:attr(data-tip);position:absolute;top:calc(100% + 8px);right:0;z-index:30;white-space:nowrap;padding:6px 10px;border-radius:6px;border:1px solid var(--gold2);background:var(--stone2);color:var(--ink);font:600 13px "Alegreya Sans",sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .15s,transform .15s}
+.wh:hover::after,.wh:focus-visible::after{opacity:1;transform:none}
+.rank{display:flex;align-items:center;gap:6px;min-height:28px}
 .ava{position:relative;width:76px;height:76px;flex:none}
 .ava .ring{width:76px;height:76px;border-radius:50%;overflow:hidden;background:color-mix(in oklab,var(--c) 30%,#000);
  box-shadow:0 0 0 3px var(--stone),0 0 0 5px var(--gold2),0 0 0 6px var(--rim),0 0 16px color-mix(in oklab,var(--c) 50%,transparent);display:grid;place-items:center;font:800 28px Cinzel,serif}
@@ -143,9 +149,6 @@ h2{font-size:30px}
 .pb{height:8px;border-radius:4px;background:var(--well);box-shadow:0 0 0 1px var(--line);overflow:hidden}
 .pb i{display:block;height:100%;background:linear-gradient(90deg,#2f7d2f,#6fdc5a)}
 .pr .num{text-align:right;color:var(--muted)}
-.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto}
-.links a{font-weight:700;text-decoration:none;min-height:40px;display:flex;align-items:center;font-size:15px}
-.links a:hover{text-decoration:underline}
 .warn{font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding-left:8px}
 </style>
 <main class="band" style="padding-top:0"><div class="wrap">
@@ -175,12 +178,14 @@ h2{font-size:30px}
 .who-t button[aria-pressed=true]{background:color-mix(in oklab,var(--c) 30%,var(--btn2));color:var(--ink);border-color:var(--c);box-shadow:0 0 10px color-mix(in oklab,var(--c) 40%,transparent)}
 .who-t button[aria-pressed=false]{opacity:.55}
 .who-t i{width:10px;height:10px;border-radius:50%;background:var(--c)}
-.rows{display:grid;gap:14px}
-.row h3{font:700 16px "Alegreya Sans",sans-serif;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.row{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:12px 14px 14px;position:relative;box-shadow:inset 0 1px 0 rgba(255,220,150,.05)}
+.row::before{content:"";position:absolute;left:14px;right:14px;top:0;height:2px;background:linear-gradient(90deg,var(--gold2),transparent)}
+.row h3{font:800 16px "Alegreya Sans",sans-serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .row h3 small{color:var(--muted);font-weight:500}
 .bars{display:grid;gap:4px}
 .b{display:grid;grid-template-columns:6.5em minmax(0,1fr) 4.2em;gap:8px;align-items:center;font-size:14px}
-.b .t{height:14px;border-radius:3px;background:var(--well);overflow:hidden}
+.b .t{height:12px;border-radius:3px;background:var(--well);box-shadow:inset 0 1px 2px rgba(0,0,0,.4);overflow:hidden}
 .b .t i{display:block;height:100%;background:var(--c);border-radius:3px;transition:width .5s}
 .b .n{color:var(--c);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .b .v{text-align:right}
@@ -213,6 +218,11 @@ footer p{margin:0 0 6px;max-width:75ch}
 {
 const CLASS={Mage:"#3FC7EB",Warrior:"#C69B6D",Warlock:"#8788EE",Shaman:"#2a8cff",Priest:"#E8E8E8",Rogue:"#FFF468",Hunter:"#AAD372",Druid:"#FF7C0A",Paladin:"#F48CBA"};
 const MAX=60,DAY=864e5;
+// Wowhead WoW Forever talent guides; the anchor opens the recommended build on that page.
+const WH_ANCHOR={"Fire Mage":"specializations-deep-fire","Frost Mage":"talents-best-raid-boss-build","Destruction Warlock":"destructionraidbuilds-sayaad-build","Protection Warrior":"standard-build","Enhancement Shaman":"pve-raid-build"};
+const WH_ROLE={Protection:"tank",Holy:"healer",Discipline:"healer",Restoration:"healer"};
+const whUrl=f=>{if(!f.spec||!f.cls)return null;const sl=x=>x.toLowerCase().replace(/\s+/g,"-");const a=WH_ANCHOR[f.spec+" "+f.cls];
+  return `https://www.wowhead.com/forever/guide/classes/${sl(f.cls)}/${sl(f.spec)}/talent-builds-pve-${WH_ROLE[f.spec]||"dps"}${a?"#"+a:""}`};
 const CATS=["Combat","Deaths","Questing","Dungeons","Travel","Consumables","PvP","Fun"];
 const FAME=[["Deaths","Most deaths",1],["Deaths from falling","Gravity's victim",1],["Quests completed","Quest machine",0],["Total kills","Most kills",0],["Food eaten","Always hungry",1],["Dungeon bosses killed","Boss hunter",0]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -246,14 +256,15 @@ function clampFlags(){track.querySelectorAll(".pin .flag").forEach(fl=>{fl.style
 const ro=new ResizeObserver(clampFlags);ro.observe(track);
 
 function card(f,i){
-  const w=week(f),p=prog(f),loc=region==="eu"?"en-gb":"en-us",seen=ago(f.lastLogin);
+  const w=week(f),p=prog(f),seen=ago(f.lastLogin);
   const chips=[["Item level",f.ilvl],["Quests",f.stats?stat(f,"Quests completed"):null],["Deaths",f.stats?stat(f,"Deaths"):null],["Achievements",f.achievements||null],["Last online",seen]].filter(c=>c[1]!=null&&c[1]!=="");
   const tal=(f.talents||[]).filter(t=>t.points>0);
   const prof=(f.professions||[]).filter(x=>x.name);
+  const wh=whUrl(f);
   return `<article class="frame card" style="--c:${col(f)}">
-  <div class="who">
+    <div class="who">
    <div class="ava"><div class="ring">${f.avatar?`<img src="${esc(f.avatar)}" alt="" loading="lazy">`:esc(f.name[0])}</div><div class="lv">${esc(f.level)}</div></div>
-   <div class="id"><div class="rank">#${i+1}${w?`<span class="up">+${w} this week</span>`:""}</div><div class="name">${esc(f.name)}</div>
+   <div class="id"><div class="rank">#${i+1}${w?`<span class="up">+${w} this week</span>`:""}${wh?`<a class="wh" href="${esc(wh)}" target="_blank" rel="noopener" data-tip="Best talents for your specialization" aria-label="Best talents for your specialization (${esc(f.spec+" "+f.cls)}) on Wowhead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 16.8M12 11.5l5.5 5.3"/></svg></a>`:""}</div><div class="name">${esc(f.name)}</div>
     <div class="cls">${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div>${f.guild?`<div class="guild">&lt;${esc(f.guild)}&gt;</div>`:""}</div>
   </div>
   ${f.level>=MAX?`<div class="xpt"><b>Max level</b></div>`:f.xpMax?`<div><div class="xp" title="${fmt(f.xp||0)} / ${fmt(f.xpMax)} XP"><i style="width:calc(${(p*100).toFixed(1)}% - 4px)"></i></div>
@@ -262,7 +273,6 @@ function card(f,i){
   ${tal.length?`<div><div class="sect">Talents</div><div class="tal">${tal.map(t=>`<span>${esc(t.name)} <b class="num">${t.points}</b></span>`).join("")}</div></div>`:""}
   ${prof.length?`<div><div class="sect">Professions</div><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></div>`:""}
   ${f.status&&f.status!=="ok"?`<div class="warn">Blizzard didn't return this character on the last refresh, so these are the last known numbers.</div>`:""}
-  <div class="links"><a href="https://worldofwarcraft.blizzard.com/${loc}/forever/${esc(region)}/armory/character/${esc(f.slug)}" target="_blank" rel="noopener">Blizzard Armory →</a><a href="https://www.aotc.gg/forever/character/${esc(region)}/${esc(f.slug)}" target="_blank" rel="noopener">aotc.gg →</a></div>
  </article>`;
 }
 function renderCards(){
