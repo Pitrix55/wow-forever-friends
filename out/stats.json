@@ -1,0 +1,563 @@
+{
+ "happy-todothat": {
+  "status": 200,
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat/statistics?namespace=profile-forever-eu"
+    }
+   },
+   "health": 1849,
+   "power": 2381,
+   "power_type": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Mana",
+    "id": 0
+   },
+   "speed": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "strength": {
+    "base": 55,
+    "effective": 85
+   },
+   "agility": {
+    "base": 32,
+    "effective": 32
+   },
+   "intellect": {
+    "base": 49,
+    "effective": 125
+   },
+   "stamina": {
+    "base": 57,
+    "effective": 114
+   },
+   "melee_crit": {
+    "rating_bonus": 0,
+    "value": 9.26,
+    "rating_normalized": 0
+   },
+   "melee_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "mastery": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "bonus_armor": 64,
+   "lifesteal": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "versatility": 0,
+   "versatility_damage_done_bonus": 0,
+   "versatility_healing_done_bonus": 0,
+   "versatility_damage_taken_bonus": 0,
+   "avoidance": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "attack_power": 375,
+   "main_hand_damage_min": 189.78572,
+   "main_hand_damage_max": 233.78572,
+   "main_hand_speed": 3.8,
+   "main_hand_dps": 55.733086,
+   "off_hand_damage_min": 27.285717,
+   "off_hand_damage_max": 27.285717,
+   "off_hand_speed": 2,
+   "off_hand_dps": 13.6428585,
+   "spell_power": 50,
+   "spell_penetration": 0,
+   "spell_crit": {
+    "rating_bonus": 0,
+    "value": 11.225,
+    "rating_normalized": 0
+   },
+   "mana_regen": 87,
+   "mana_regen_combat": 0,
+   "armor": {
+    "base": 64,
+    "effective": 638
+   },
+   "dodge": {
+    "rating_bonus": 0,
+    "value": 4.18,
+    "rating_normalized": 0
+   },
+   "parry": {
+    "rating_bonus": 0,
+    "value": 4.84,
+    "rating_normalized": 0
+   },
+   "block": {
+    "rating_bonus": 0,
+    "value": 4.84,
+    "rating_normalized": 0
+   },
+   "ranged_crit": {
+    "rating_bonus": 0,
+    "value": 4.9999995,
+    "rating_normalized": 0
+   },
+   "ranged_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/happy-todothat?namespace=profile-forever-eu"
+    },
+    "name": "Happy",
+    "id": 14389725,
+    "surname": "Todothat",
+    "slug": "happy-todothat"
+   },
+   "spirit": {
+    "base": 61,
+    "effective": 90
+   },
+   "defense": {
+    "base": 166,
+    "effective": 166
+   },
+   "fire_resistance": {
+    "base": 0,
+    "effective": 0
+   },
+   "shadow_resistance": {
+    "base": 0,
+    "effective": 0
+   },
+   "nature_resistance": {
+    "base": 0,
+    "effective": 0
+   },
+   "arcane_resistance": {
+    "base": 0,
+    "effective": 0
+   },
+   "frost_resistance": {
+    "base": 0,
+    "effective": 0
+   },
+   "movement_speed": 100,
+   "ranged_attack_power": 32,
+   "ranged_damage_min": 9.685715,
+   "ranged_damage_max": 9.685715,
+   "expertise": 0,
+   "off_hand_expertise": 0,
+   "armor_penetration": 0,
+   "spell_healing": 50,
+   "melee_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "off_hand_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "ranged_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   }
+  }
+ },
+ "pitrix-ashmaker": {
+  "status": 200,
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/pitrix-ashmaker/statistics?namespace=profile-forever-eu"
+    }
+   },
+   "health": 1157,
+   "power": 2550,
+   "power_type": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Mana",
+    "id": 0
+   },
+   "speed": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "strength": {
+    "base": 27,
+    "effective": 28
+   },
+   "agility": {
+    "base": 23,
+    "effective": 33
+   },
+   "intellect": {
+    "base": 64,
+    "effective": 144
+   },
+   "stamina": {
+    "base": 33,
+    "effective": 67
+   },
+   "melee_crit": {
+    "rating_bonus": 0,
+    "value": 2.1236002,
+    "rating_normalized": 0
+   },
+   "melee_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "mastery": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "bonus_armor": 48,
+   "lifesteal": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "versatility": 0,
+   "versatility_damage_done_bonus": 0,
+   "versatility_healing_done_bonus": 0,
+   "versatility_damage_taken_bonus": 0,
+   "avoidance": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "attack_power": 24,
+   "main_hand_damage_min": 39.971428,
+   "main_hand_damage_max": 57.971428,
+   "main_hand_speed": 2.9,
+   "main_hand_dps": 16.8867,
+   "off_hand_damage_min": 2.2142859,
+   "off_hand_damage_max": 2.2142859,
+   "off_hand_speed": 2,
+   "off_hand_dps": 1.1071429,
+   "spell_power": 63,
+   "spell_penetration": 0,
+   "spell_crit": {
+    "rating_bonus": 0,
+    "value": 5.168,
+    "rating_normalized": 0
+   },
+   "mana_regen": 82,
+   "mana_regen_combat": 0,
+   "armor": {
+    "base": 48,
+    "effective": 392
+   },
+   "dodge": {
+    "rating_bonus": 0,
+    "value": 5.0836,
+    "rating_normalized": 0
+   },
+   "parry": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "block": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "ranged_crit": {
+    "rating_bonus": 0,
+    "value": 5.2836,
+    "rating_normalized": 0
+   },
+   "ranged_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/pitrix-ashmaker?namespace=profile-forever-eu"
+    },
+    "name": "Pitrix",
+    "id": 14698413,
+    "surname": "Ashmaker",
+    "slug": "pitrix-ashmaker"
+   },
+   "spirit": {
+    "base": 67,
+    "effective": 82
+   },
+   "defense": {
+    "base": 150,
+    "effective": 150
+   },
+   "fire_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "shadow_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "nature_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "arcane_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "frost_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "movement_speed": 100,
+   "ranged_attack_power": 6,
+   "ranged_damage_min": 30,
+   "ranged_damage_max": 57,
+   "expertise": 0,
+   "off_hand_expertise": 0,
+   "armor_penetration": 0,
+   "spell_healing": 63,
+   "melee_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "off_hand_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "ranged_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   }
+  }
+ },
+ "boozik-spitnecoze": {
+  "status": 200,
+  "body": {
+   "_links": {
+    "self": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/boozik-spitnecoze/statistics?namespace=profile-forever-eu"
+    }
+   },
+   "health": 1388,
+   "power": 100,
+   "power_type": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/data/wow/power-type/1?namespace=static-1.60.1_70399-forever-eu"
+    },
+    "name": "Rage",
+    "id": 1
+   },
+   "speed": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "strength": {
+    "base": 61,
+    "effective": 116
+   },
+   "agility": {
+    "base": 39,
+    "effective": 58
+   },
+   "intellect": {
+    "base": 21,
+    "effective": 22
+   },
+   "stamina": {
+    "base": 56,
+    "effective": 89
+   },
+   "melee_crit": {
+    "rating_bonus": 0,
+    "value": 5.876,
+    "rating_normalized": 0
+   },
+   "melee_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "mastery": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "bonus_armor": 0,
+   "lifesteal": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "versatility": 0,
+   "versatility_damage_done_bonus": 0,
+   "versatility_healing_done_bonus": 0,
+   "versatility_damage_taken_bonus": 0,
+   "avoidance": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "attack_power": 296,
+   "main_hand_damage_min": 84.85715,
+   "main_hand_damage_max": 112.85715,
+   "main_hand_speed": 2.5,
+   "main_hand_dps": 39.54286,
+   "off_hand_damage_min": 0,
+   "off_hand_damage_max": 0,
+   "off_hand_speed": 2,
+   "off_hand_dps": 0,
+   "spell_power": 0,
+   "spell_penetration": 0,
+   "spell_crit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "mana_regen": 0,
+   "mana_regen_combat": 0,
+   "armor": {
+    "base": 0,
+    "effective": 1677
+   },
+   "dodge": {
+    "rating_bonus": 0,
+    "value": 5.8760004,
+    "rating_normalized": 0
+   },
+   "parry": {
+    "rating_bonus": 0,
+    "value": 4.96,
+    "rating_normalized": 0
+   },
+   "block": {
+    "rating_bonus": 0,
+    "value": 9.96,
+    "rating_normalized": 0
+   },
+   "ranged_crit": {
+    "rating_bonus": 0,
+    "value": 1.5159999,
+    "rating_normalized": 0
+   },
+   "ranged_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "character": {
+    "key": {
+     "href": "https://eu.api.blizzard.com/profile/wow/character/boozik-spitnecoze?namespace=profile-forever-eu"
+    },
+    "name": "Boozik",
+    "id": 14122862,
+    "surname": "Spitnecoze",
+    "slug": "boozik-spitnecoze"
+   },
+   "spirit": {
+    "base": 32,
+    "effective": 41
+   },
+   "defense": {
+    "base": 138,
+    "effective": 139
+   },
+   "fire_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "shadow_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "nature_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "arcane_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "frost_resistance": {
+    "base": 1,
+    "effective": 1
+   },
+   "movement_speed": 100,
+   "ranged_attack_power": 124,
+   "ranged_damage_min": 23.14286,
+   "ranged_damage_max": 23.14286,
+   "expertise": 0,
+   "off_hand_expertise": 0,
+   "armor_penetration": 0,
+   "spell_healing": 0,
+   "melee_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "off_hand_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "ranged_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   },
+   "spell_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+   }
+  }
+ }
+}
