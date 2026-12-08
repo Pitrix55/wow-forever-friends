@@ -8,6 +8,7 @@
 // found at launch. If Blizzard changes them, edit NAMESPACE / the paths below.
 
 import fs from "node:fs/promises";
+import { chronicleEvents, mergeChronicle } from "./chronicle.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const OUT = process.env.OUT ? new URL(process.env.OUT, `file://${process.cwd()}/`) : new URL("public/data.json", ROOT);
@@ -340,6 +341,8 @@ console.log(`Fetching ${cfg.characters.length} characters (${NAMESPACE})`);
 const characters = [];
 for (const full of cfg.characters) characters.push(MOCK ? mockOne(full) : await fetchOne(full));
 
+const events = characters.flatMap((c) => chronicleEvents(prevBySlug[c.slug], c));
+if (events.length) console.log(`Chronicle: ${events.length} new event(s)`);
 const anyOk = characters.some((c) => c.status === "ok");
 const data = {
   updated: anyOk ? new Date().toISOString() : prev.updated ?? null,
@@ -348,6 +351,7 @@ const data = {
   characters,
   itemLevels,
   itemIcons,
+  chronicle: mergeChronicle(prev.chronicle, events),
 };
 await fs.writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
 console.log(`Wrote ${OUT.pathname.split("/").slice(-2).join("/")} (${characters.filter((c) => c.status === "ok").length}/${characters.length} ok)`);
