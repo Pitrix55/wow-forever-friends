@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:10:21.272Z",
+ "updated": "2026-12-08T14:10:55.718Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -594,10 +594,101 @@
     "Dungeon bosses killed": {
      "v": 7,
      "g": "Dungeons"
+    },
+    "Health": {
+     "v": 1157,
+     "g": "Attributes"
+    },
+    "Mana": {
+     "v": 2550,
+     "g": "Attributes"
+    },
+    "Strength": {
+     "v": 28,
+     "g": "Attributes"
+    },
+    "Agility": {
+     "v": 33,
+     "g": "Attributes"
+    },
+    "Stamina": {
+     "v": 67,
+     "g": "Attributes"
+    },
+    "Intellect": {
+     "v": 144,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 82,
+     "g": "Attributes"
+    },
+    "Armor": {
+     "v": 392,
+     "g": "Attributes"
+    },
+    "Attack power": {
+     "v": 24,
+     "g": "Attributes"
+    },
+    "Spell power": {
+     "v": 63,
+     "g": "Attributes"
+    }
+   },
+   "sheet": {
+    "health": 1157,
+    "power": 2550,
+    "powerType": "Mana",
+    "strength": {
+     "base": 27,
+     "value": 28
+    },
+    "agility": {
+     "base": 23,
+     "value": 33
+    },
+    "stamina": {
+     "base": 33,
+     "value": 67
+    },
+    "intellect": {
+     "base": 64,
+     "value": 144
+    },
+    "spirit": {
+     "base": 67,
+     "value": 82
+    },
+    "attackPower": 24,
+    "mhMin": 40,
+    "mhMax": 58,
+    "mhSpeed": 2.9,
+    "mhDps": 16.9,
+    "meleeCrit": 2.1,
+    "meleeHit": 0,
+    "rangedAttackPower": 6,
+    "rangedCrit": 5.3,
+    "spellPower": 63,
+    "healing": 63,
+    "spellCrit": 5.2,
+    "spellHit": 0,
+    "manaRegen": 82,
+    "armor": 392,
+    "defense": 150,
+    "dodge": 5.1,
+    "parry": 0,
+    "block": 0,
+    "res": {
+     "Fire": 1,
+     "Frost": 1,
+     "Nature": 1,
+     "Shadow": 1,
+     "Arcane": 1
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:10:19.480Z",
+   "fetched": "2026-12-08T14:10:53.360Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1101,10 +1192,93 @@
     "Dungeon bosses killed": {
      "v": 2,
      "g": "Dungeons"
+    },
+    "Health": {
+     "v": 1388,
+     "g": "Attributes"
+    },
+    "Strength": {
+     "v": 116,
+     "g": "Attributes"
+    },
+    "Agility": {
+     "v": 58,
+     "g": "Attributes"
+    },
+    "Stamina": {
+     "v": 89,
+     "g": "Attributes"
+    },
+    "Intellect": {
+     "v": 22,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 41,
+     "g": "Attributes"
+    },
+    "Armor": {
+     "v": 1677,
+     "g": "Attributes"
+    },
+    "Attack power": {
+     "v": 296,
+     "g": "Attributes"
+    }
+   },
+   "sheet": {
+    "health": 1388,
+    "power": 100,
+    "powerType": "Rage",
+    "strength": {
+     "base": 61,
+     "value": 116
+    },
+    "agility": {
+     "base": 39,
+     "value": 58
+    },
+    "stamina": {
+     "base": 56,
+     "value": 89
+    },
+    "intellect": {
+     "base": 21,
+     "value": 22
+    },
+    "spirit": {
+     "base": 32,
+     "value": 41
+    },
+    "attackPower": 296,
+    "mhMin": 84.9,
+    "mhMax": 112.9,
+    "mhSpeed": 2.5,
+    "mhDps": 39.5,
+    "meleeCrit": 5.9,
+    "meleeHit": 0,
+    "rangedAttackPower": 124,
+    "rangedCrit": 1.5,
+    "spellPower": 0,
+    "healing": 0,
+    "spellCrit": 0,
+    "spellHit": 0,
+    "manaRegen": 0,
+    "armor": 1677,
+    "defense": 139,
+    "dodge": 5.9,
+    "parry": 5,
+    "block": 10,
+    "res": {
+     "Fire": 1,
+     "Frost": 1,
+     "Nature": 1,
+     "Shadow": 1,
+     "Arcane": 1
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:10:20.114Z",
+   "fetched": "2026-12-08T14:10:54.108Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1133,7 +1307,7 @@
    "ilvl": 30.3,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796661773000,
+   "lastLogin": 1796737107000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1480,13 +1654,6 @@
      "max": 3000
     },
     {
-     "name": "Darkmoon Faire",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -1672,10 +1839,101 @@
     "Dungeon bosses killed": {
      "v": 4,
      "g": "Dungeons"
+    },
+    "Health": {
+     "v": 1428,
+     "g": "Attributes"
+    },
+    "Mana": {
+     "v": 1825,
+     "g": "Attributes"
+    },
+    "Strength": {
+     "v": 32,
+     "g": "Attributes"
+    },
+    "Agility": {
+     "v": 41,
+     "g": "Attributes"
+    },
+    "Stamina": {
+     "v": 86,
+     "g": "Attributes"
+    },
+    "Intellect": {
+     "v": 94,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 89,
+     "g": "Attributes"
+    },
+    "Armor": {
+     "v": 432,
+     "g": "Attributes"
+    },
+    "Attack power": {
+     "v": 22,
+     "g": "Attributes"
+    },
+    "Spell power": {
+     "v": 54,
+     "g": "Attributes"
+    }
+   },
+   "sheet": {
+    "health": 1428,
+    "power": 1825,
+    "powerType": "Mana",
+    "strength": {
+     "base": 32,
+     "value": 32
+    },
+    "agility": {
+     "base": 35,
+     "value": 41
+    },
+    "stamina": {
+     "base": 41,
+     "value": 86
+    },
+    "intellect": {
+     "base": 56,
+     "value": 94
+    },
+    "spirit": {
+     "base": 63,
+     "value": 89
+    },
+    "attackPower": 22,
+    "mhMin": 12.2,
+    "mhMax": 21.2,
+    "mhSpeed": 1.4,
+    "mhDps": 11.9,
+    "meleeCrit": 4.6,
+    "meleeHit": 0,
+    "rangedAttackPower": 0,
+    "rangedCrit": 0,
+    "spellPower": 54,
+    "healing": 101,
+    "spellCrit": 5.8,
+    "spellHit": 0,
+    "manaRegen": 91,
+    "armor": 432,
+    "defense": 152,
+    "dodge": 5,
+    "parry": 0,
+    "block": 0,
+    "res": {
+     "Fire": 0,
+     "Frost": 0,
+     "Nature": 0,
+     "Shadow": 0,
+     "Arcane": 0
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:10:20.427Z",
+   "fetched": "2026-12-08T14:10:54.537Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2208,10 +2466,101 @@
     "Dungeon bosses killed": {
      "v": 2,
      "g": "Dungeons"
+    },
+    "Health": {
+     "v": 1240,
+     "g": "Attributes"
+    },
+    "Mana": {
+     "v": 2013,
+     "g": "Attributes"
+    },
+    "Strength": {
+     "v": 23,
+     "g": "Attributes"
+    },
+    "Agility": {
+     "v": 24,
+     "g": "Attributes"
+    },
+    "Stamina": {
+     "v": 75,
+     "g": "Attributes"
+    },
+    "Intellect": {
+     "v": 112,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 83,
+     "g": "Attributes"
+    },
+    "Armor": {
+     "v": 396,
+     "g": "Attributes"
+    },
+    "Attack power": {
+     "v": 13,
+     "g": "Attributes"
+    },
+    "Spell power": {
+     "v": 20,
+     "g": "Attributes"
+    }
+   },
+   "sheet": {
+    "health": 1240,
+    "power": 2013,
+    "powerType": "Mana",
+    "strength": {
+     "base": 23,
+     "value": 23
+    },
+    "agility": {
+     "base": 24,
+     "value": 24
+    },
+    "stamina": {
+     "base": 31,
+     "value": 75
+    },
+    "intellect": {
+     "base": 62,
+     "value": 112
+    },
+    "spirit": {
+     "base": 66,
+     "value": 83
+    },
+    "attackPower": 13,
+    "mhMin": 27.9,
+    "mhMax": 40.9,
+    "mhSpeed": 3.1,
+    "mhDps": 11.1,
+    "meleeCrit": 1.6,
+    "meleeHit": 0,
+    "rangedAttackPower": 0,
+    "rangedCrit": 4.6,
+    "spellPower": 20,
+    "healing": 23,
+    "spellCrit": 4.3,
+    "spellHit": 2,
+    "manaRegen": 83,
+    "armor": 396,
+    "defense": 145,
+    "dodge": 4.7,
+    "parry": 0,
+    "block": 0,
+    "res": {
+     "Fire": 0,
+     "Frost": 0,
+     "Nature": 0,
+     "Shadow": 0,
+     "Arcane": 0
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:10:20.739Z",
+   "fetched": "2026-12-08T14:10:54.938Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2849,10 +3198,101 @@
     "Dungeon bosses killed": {
      "v": 7,
      "g": "Dungeons"
+    },
+    "Health": {
+     "v": 1849,
+     "g": "Attributes"
+    },
+    "Mana": {
+     "v": 2381,
+     "g": "Attributes"
+    },
+    "Strength": {
+     "v": 85,
+     "g": "Attributes"
+    },
+    "Agility": {
+     "v": 32,
+     "g": "Attributes"
+    },
+    "Stamina": {
+     "v": 114,
+     "g": "Attributes"
+    },
+    "Intellect": {
+     "v": 125,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 90,
+     "g": "Attributes"
+    },
+    "Armor": {
+     "v": 638,
+     "g": "Attributes"
+    },
+    "Attack power": {
+     "v": 375,
+     "g": "Attributes"
+    },
+    "Spell power": {
+     "v": 50,
+     "g": "Attributes"
+    }
+   },
+   "sheet": {
+    "health": 1849,
+    "power": 2381,
+    "powerType": "Mana",
+    "strength": {
+     "base": 55,
+     "value": 85
+    },
+    "agility": {
+     "base": 32,
+     "value": 32
+    },
+    "stamina": {
+     "base": 57,
+     "value": 114
+    },
+    "intellect": {
+     "base": 49,
+     "value": 125
+    },
+    "spirit": {
+     "base": 61,
+     "value": 90
+    },
+    "attackPower": 375,
+    "mhMin": 189.8,
+    "mhMax": 233.8,
+    "mhSpeed": 3.8,
+    "mhDps": 55.7,
+    "meleeCrit": 9.3,
+    "meleeHit": 0,
+    "rangedAttackPower": 32,
+    "rangedCrit": 5,
+    "spellPower": 50,
+    "healing": 50,
+    "spellCrit": 11.2,
+    "spellHit": 0,
+    "manaRegen": 87,
+    "armor": 638,
+    "defense": 166,
+    "dodge": 4.2,
+    "parry": 4.8,
+    "block": 4.8,
+    "res": {
+     "Fire": 0,
+     "Frost": 0,
+     "Nature": 0,
+     "Shadow": 0,
+     "Arcane": 0
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T13:10:21.272Z",
+   "fetched": "2026-12-08T14:10:55.717Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2992,5 +3432,6 @@
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
- }
+ },
+ "chronicle": []
 }
