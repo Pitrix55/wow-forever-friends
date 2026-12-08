@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-08T08:20:00.000Z",
+  "source": "aotc.gg snapshot",
+  "region": "eu",
+  "characters": [
+    { "slug": "pitrix-ashmaker", "name": "Pitrix Ashmaker", "level": 32, "race": "Orc", "cls": "Mage", "ilvl": 26, "status": "ok", "history": [{ "d": "2026-12-08", "level": 32 }] },
+    { "slug": "boozik-spitnecoze", "name": "Boozik Spitnecoze", "level": 28, "race": "Orc", "cls": "Warrior", "ilvl": 23, "status": "ok", "history": [{ "d": "2026-12-08", "level": 28 }] },
+    { "slug": "rup-rechtik", "name": "Rup Rechtik", "level": 32, "race": "Troll", "cls": "Warlock", "ilvl": 26, "status": "ok", "history": [{ "d": "2026-12-08", "level": 32 }] },
+    { "slug": "dadaron-khum", "name": "Dadaron Khum", "level": 30, "race": "Undead", "cls": "Mage", "ilvl": 21, "status": "ok", "history": [{ "d": "2026-12-08", "level": 30 }] },
+    { "slug": "happy-todothat", "name": "Happy Todothat", "level": 34, "race": "Orc", "cls": "Shaman", "ilvl": 32, "guild": "Wrathborn", "status": "ok", "history": [{ "d": "2026-12-08", "level": 34 }] }
+  ]
+}

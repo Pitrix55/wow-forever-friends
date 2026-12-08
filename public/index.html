@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever Friends Tracker</title>
+<meta name="description" content="Live levels of our WoW Forever characters, updated from the Blizzard API.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe6d2,#14161b);--panel:light-dark(#fbf6ea,#1d2027);--ink:light-dark(#231c12,#ece4d2);--muted:light-dark(#6d604b,#a39a88);--gold:light-dark(#9a6b12,#e2b54a);--line:light-dark(#d8c9a8,#2f333d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;border-bottom:3px solid var(--gold);padding-bottom:16px}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+.sub{color:var(--muted);margin:6px 0 0}
+.live{display:inline-flex;align-items:center;gap:6px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot,#6c6)}
+.lead{text-align:right}
+.lead b{display:block;font-family:Cinzel,serif;font-size:clamp(28px,4vw,40px);color:var(--gold);line-height:1}
+.lead span{color:var(--muted);font-size:14px}
+
+.road{position:relative;margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px clamp(14px,3vw,32px) 18px}
+.track{position:relative;height:260px}
+.lane{position:absolute;left:0;right:0;bottom:34px;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--line),color-mix(in oklab,var(--gold) 40%,var(--line)))}
+.tick{position:absolute;bottom:0;transform:translateX(-50%);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tick::before{content:"";position:absolute;left:50%;bottom:22px;width:1px;height:20px;background:var(--line)}
+.pin{position:absolute;bottom:41px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;transition:left .9s cubic-bezier(.2,.8,.2,1)}
+.pin .flag{background:var(--c);color:#111;font-weight:700;font-size:14px;padding:4px 9px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.pin .pole{width:2px;background:var(--c)}
+.pin .dot{width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid var(--panel);box-shadow:0 0 0 2px var(--c)}
+.cap{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:8px;flex-wrap:wrap;gap:6px}
+@media(max-width:600px){.lead{text-align:left}.track{height:300px}.pin .flag{font-size:13px;padding:3px 7px}}
+
+.rhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+h2{font-size:32px;font-weight:600}
+.sort{display:flex;gap:6px;flex-wrap:wrap}
+.sort button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.sort button[aria-pressed=true]{background:var(--gold);color:#111;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px;border-top:5px solid var(--c)}
+.who{display:flex;gap:12px;align-items:start}
+.ava{width:56px;height:56px;border-radius:10px;flex:none;background:color-mix(in oklab,var(--c) 30%,var(--bg));border:2px solid var(--c);display:grid;place-items:center;font:800 22px Cinzel,serif;color:var(--ink);overflow:hidden}
+.ava img{width:100%;height:100%;object-fit:cover}
+.id{flex:1}
+.rank{font-family:Cinzel,serif;color:var(--muted);font-size:14px}
+.name{font-family:Cinzel,serif;font-size:21px;font-weight:600;line-height:1.1}
+.cls{color:var(--muted);font-size:15px}
+.cls i{font-style:normal;color:var(--c);font-weight:700}
+.guild{font-size:14px;color:var(--gold)}
+.lvl{text-align:right;font-family:Cinzel,serif;font-size:44px;font-weight:800;line-height:.9;color:var(--c);white-space:nowrap}
+.lvl small{display:block;font:500 13px "Alegreya Sans",sans-serif;color:var(--muted)}
+.up{display:inline-block;margin-top:4px;font:700 13px "Alegreya Sans",sans-serif;color:#111;background:var(--gold);border-radius:5px;padding:1px 6px}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar span{display:block;height:100%;background:var(--c)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}
+.stats div{background:var(--bg);border-radius:8px;padding:8px 10px}
+.stats dt{font-size:13px;color:var(--muted)}
+.stats dd{margin:0;font-weight:700;font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:16px;flex-wrap:wrap}
+.links a{font-size:15px;font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.warn{font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding-left:8px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 6px;max-width:75ch}
+</style>
+</head>
+<body>
+
+<header class="band" style="padding-bottom:0"><div class="wrap top">
+  <div>
+    <h1 id="headline">Forever Friends</h1>
+    <p class="sub">WoW Forever · <span id="region">EU</span> · <span class="live" id="updated">loading…</span></p>
+  </div>
+  <div class="lead"><b id="avg">–</b><span>average level</span></div>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="road">
+    <div class="track" id="track"><div class="lane"></div></div>
+    <div class="cap"><span>The leveling road · 1 to 60</span><span id="gap"></span></div>
+  </div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="rhead">
+    <h2>The roster</h2>
+    <div class="sort" role="group" aria-label="Sort by">
+      <button data-k="level" aria-pressed="true">Level</button>
+      <button data-k="week" aria-pressed="false">Levels this week</button>
+      <button data-k="ilvl" aria-pressed="false">Item level</button>
+      <button data-k="name" aria-pressed="false">Name</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <p id="srcline">Data from the Blizzard World of Warcraft Profile API, refreshed every 30 minutes. Blizzard only updates a character after it logs out.</p>
+  <p>Fan-made, not affiliated with Blizzard.</p>
+</div></footer>
+
+<script>
+{
+const CLASS={Mage:"#3FC7EB",Warrior:"#C69B6D",Warlock:"#8788EE",Shaman:"#0070DD",Priest:"#E8E8E8",Rogue:"#FFF468",Hunter:"#AAD372",Druid:"#FF7C0A",Paladin:"#F48CBA"};
+const MAX=60, DAY=864e5;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const col=f=>CLASS[f.cls]||"#999";
+const ago=t=>{if(!t)return"–";const m=Math.round((Date.now()-t)/6e4);if(m<1)return"now";if(m<60)return m+"m ago";const h=Math.round(m/60);if(h<48)return h+"h ago";return Math.round(h/24)+"d ago"};
+const week=f=>{const h=f.history||[];if(!h.length)return 0;const cut=new Date(Date.now()-7*DAY).toISOString().slice(0,10);
+  let base=h[0].level;for(const p of h){if(p.d<=cut)base=p.level}return Math.max(0,(f.level||0)-base)};
+let F=[], region="eu";
+let key="level";try{key=localStorage.getItem("ff-sort")||"level"}catch(e){}
+
+const track=document.getElementById("track"), grid=document.getElementById("grid");
+const pct=l=>((Math.max(1,l)-1)/(MAX-1))*100;
+
+function drawRoad(byLvl){
+  track.querySelectorAll(".tick,.pin").forEach(n=>n.remove());
+  let html="";for(const t of [1,10,20,30,40,50,60])html+=`<span class="tick" style="left:${pct(t)}%">${t}</span>`;
+  html+=byLvl.map((f,i)=>`<div class="pin" style="--c:${col(f)};left:${pct(1)}%;z-index:${20-i}" data-l="${pct(f.level)}"><span class="flag">${esc(f.name.split(" ")[0])} ${f.level}</span><span class="pole" style="height:${24+i*34}px"></span><span class="dot"></span></div>`).join("");
+  track.insertAdjacentHTML("beforeend",html);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>track.querySelectorAll(".pin").forEach(p=>p.style.left=p.dataset.l+"%")));
+  setTimeout(clampFlags,1000);
+}
+function clampFlags(){track.querySelectorAll(".pin .flag").forEach(fl=>{fl.style.transform="";const r=fl.getBoundingClientRect(),t=track.getBoundingClientRect();let dx=0;if(r.left<t.left)dx=t.left-r.left;if(r.right>t.right)dx=t.right-r.right;fl.style.transform=`translateX(${dx}px)`})}
+const ro=new ResizeObserver(clampFlags);ro.observe(track);
+
+function renderCards(){
+  const val=f=>key==="week"?week(f):(f[key]??-1);
+  const list=[...F].sort((a,b)=>key==="name"?a.name.localeCompare(b.name):(val(b)-val(a))||(b.level-a.level));
+  grid.innerHTML=list.map((f,i)=>{const w=week(f);const loc=region==="eu"?"en-gb":"en-us";
+   return `<article class="card" style="--c:${col(f)}">
+  <div class="who">
+   <div class="ava">${f.avatar?`<img src="${esc(f.avatar)}" alt="" loading="lazy">`:esc(f.name[0])}</div>
+   <div class="id"><div class="rank">#${i+1}</div><div class="name">${esc(f.name)}</div>
+    <div class="cls">${esc(f.race)} <i>${esc([f.spec,f.cls].filter(Boolean).join(" "))}</i></div>${f.guild?`<div class="guild">&lt;${esc(f.guild)}&gt;</div>`:""}</div>
+   <div class="lvl">${esc(f.level)}<small>level</small>${w?`<span class="up">+${w} this week</span>`:""}</div>
+  </div>
+  <div class="bar" title="${esc(f.level)} of ${MAX}"><span style="width:${(f.level/MAX*100).toFixed(1)}%"></span></div>
+  <dl class="stats"><div><dt>Item level</dt><dd>${esc(f.ilvl??"–")}</dd></div><div><dt>Achievements</dt><dd>${esc(f.achievements??"–")}</dd></div><div><dt>Last online</dt><dd>${ago(f.lastLogin)}</dd></div></dl>
+  ${f.status&&f.status!=="ok"?`<div class="warn">Blizzard didn't return this character on the last refresh, so these are the last known numbers.</div>`:""}
+  <div class="links"><a href="https://worldofwarcraft.blizzard.com/${loc}/forever/${esc(region)}/armory/character/${esc(f.slug)}" target="_blank" rel="noopener">Blizzard Armory →</a><a href="https://www.aotc.gg/forever/character/${esc(region)}/${esc(f.slug)}" target="_blank" rel="noopener">aotc.gg →</a></div>
+ </article>`}).join("");
+  document.querySelectorAll(".sort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===key));
+}
+
+function render(d){
+  F=(d.characters||[]).filter(c=>c&&c.name&&c.level!=null);region=d.region||"eu";
+  if(!F.length){grid.innerHTML=`<p class="warn">No characters yet. Run the update once to fill data.json.</p>`;return}
+  const byLvl=[...F].sort((a,b)=>b.level-a.level);const top=byLvl[0],low=byLvl[byLvl.length-1];
+  document.getElementById("headline").textContent=top.name.split(" ")[0]+" leads the pack at level "+top.level;
+  document.getElementById("avg").textContent=(F.reduce((s,f)=>s+f.level,0)/F.length).toFixed(1);
+  document.getElementById("region").textContent=region.toUpperCase();
+  document.getElementById("gap").textContent=(top.level-low.level)+" levels between first and last · "+(MAX-top.level)+" to go for the leader";
+  const u=document.getElementById("updated");const t=d.updated?Date.parse(d.updated):0;
+  u.textContent=(d.source==="blizzard"?"Blizzard API":d.source||"data")+" · updated "+ago(t);
+  u.style.setProperty("--dot",Date.now()-t<2*36e5?"#5c5":"#c93");
+  drawRoad(byLvl);renderCards();
+}
+
+async function load(){
+  try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);render(await r.json())}
+  catch(e){document.getElementById("updated").textContent="couldn't load data.json";}
+}
+document.querySelectorAll(".sort button").forEach(b=>b.addEventListener("click",()=>{key=b.dataset.k;try{localStorage.setItem("ff-sort",key)}catch(e){}renderCards()}));
+load();setInterval(load,5*60*1000);
+}
+</script>
+</body>
+</html>
