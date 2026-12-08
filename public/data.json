@@ -1,122 +1,887 @@
 {
-  "updated": "2026-12-08T09:50:25.801Z",
-  "source": "blizzard",
-  "region": "eu",
-  "characters": [
+ "updated": "2026-12-08T12:19:44.612Z",
+ "source": "blizzard",
+ "region": "eu",
+ "characters": [
+  {
+   "slug": "pitrix-ashmaker",
+   "name": "Pitrix Ashmaker",
+   "level": 32,
+   "xp": 4224,
+   "xpMax": 54500,
+   "race": "Orc",
+   "cls": "Mage",
+   "spec": "Fire",
+   "talents": [
     {
-      "slug": "pitrix-ashmaker",
-      "name": "Pitrix Ashmaker",
-      "level": 32,
-      "race": "Orc",
-      "cls": "Mage",
-      "spec": null,
-      "guild": null,
-      "faction": "Horde",
-      "ilvl": null,
-      "achievements": 0,
-      "lastLogin": 1796680367000,
-      "ruleset": "Normal",
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
-      "status": "ok",
-      "fetched": "2026-12-08T09:50:24.876Z",
-      "history": [
-        {
-          "d": "2026-12-08",
-          "level": 32
-        }
-      ]
+     "name": "Fire",
+     "points": 22
     },
     {
-      "slug": "boozik-spitnecoze",
-      "name": "Boozik Spitnecoze",
-      "level": 28,
-      "race": "Orc",
-      "cls": "Warrior",
-      "spec": null,
-      "guild": null,
-      "faction": "Horde",
-      "ilvl": null,
-      "achievements": 0,
-      "lastLogin": 1796499681000,
-      "ruleset": "Normal",
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/110/14122862-avatar.jpg",
-      "status": "ok",
-      "fetched": "2026-12-08T09:50:25.098Z",
-      "history": [
-        {
-          "d": "2026-12-08",
-          "level": 28
-        }
-      ]
-    },
-    {
-      "slug": "rup-rechtik",
-      "name": "Rup Rechtik",
-      "level": 32,
-      "race": "Troll",
-      "cls": "Warlock",
-      "spec": null,
-      "guild": null,
-      "faction": "Horde",
-      "ilvl": null,
-      "achievements": 0,
-      "lastLogin": 1796661773000,
-      "ruleset": "Normal",
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
-      "status": "ok",
-      "fetched": "2026-12-08T09:50:25.391Z",
-      "history": [
-        {
-          "d": "2026-12-08",
-          "level": 32
-        }
-      ]
-    },
-    {
-      "slug": "dadaron-khum",
-      "name": "Dadaron Khum",
-      "level": 30,
-      "race": "Undead",
-      "cls": "Mage",
-      "spec": null,
-      "guild": null,
-      "faction": "Horde",
-      "ilvl": null,
-      "achievements": 0,
-      "lastLogin": 1796670649000,
-      "ruleset": "Normal",
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
-      "status": "ok",
-      "fetched": "2026-12-08T09:50:25.593Z",
-      "history": [
-        {
-          "d": "2026-12-08",
-          "level": 30
-        }
-      ]
-    },
-    {
-      "slug": "happy-todothat",
-      "name": "Happy Todothat",
-      "level": 34,
-      "race": "Orc",
-      "cls": "Shaman",
-      "spec": null,
-      "guild": "Wrathborn",
-      "faction": "Horde",
-      "ilvl": null,
-      "achievements": 0,
-      "lastLogin": 1796713561000,
-      "ruleset": "Normal",
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
-      "status": "ok",
-      "fetched": "2026-12-08T09:50:25.801Z",
-      "history": [
-        {
-          "d": "2026-12-08",
-          "level": 34
-        }
-      ]
+     "name": "Arcane",
+     "points": 1
     }
-  ]
+   ],
+   "guild": null,
+   "faction": "Horde",
+   "ruleset": "Normal",
+   "ilvl": 30.2,
+   "hk": 1,
+   "achievements": null,
+   "lastLogin": 1796680367000,
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
+   "professions": [
+    {
+     "name": "Skinning",
+     "skill": 209,
+     "max": 225,
+     "primary": true
+    },
+    {
+     "name": "Herbalism",
+     "skill": 32,
+     "max": 75,
+     "primary": true
+    },
+    {
+     "name": "Cooking",
+     "skill": 11,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "Fishing",
+     "skill": 1,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "First Aid",
+     "skill": 43,
+     "max": 75,
+     "primary": false
+    }
+   ],
+   "stats": {
+    "Times camped": {
+     "v": 12,
+     "g": "Fun"
+    },
+    "Bandages used": {
+     "v": 32,
+     "g": "Consumables"
+    },
+    "Health potions": {
+     "v": 25,
+     "g": "Consumables"
+    },
+    "Mana potions": {
+     "v": 3,
+     "g": "Consumables"
+    },
+    "Elixirs": {
+     "v": 4,
+     "g": "Consumables"
+    },
+    "Drinks": {
+     "v": 397,
+     "g": "Consumables"
+    },
+    "Food eaten": {
+     "v": 230,
+     "g": "Consumables"
+    },
+    "Healthstones": {
+     "v": 1,
+     "g": "Consumables"
+    },
+    "Killed by players": {
+     "v": 1,
+     "g": "Deaths"
+    },
+    "Duels won": {
+     "v": 1,
+     "g": "PvP"
+    },
+    "Dungeons entered": {
+     "v": 12,
+     "g": "Dungeons"
+    },
+    "Total kills": {
+     "v": 3280,
+     "g": "Combat"
+    },
+    "Creatures killed": {
+     "v": 3196,
+     "g": "Combat"
+    },
+    "Critters killed": {
+     "v": 83,
+     "g": "Combat"
+    },
+    "Honorable kills": {
+     "v": 1,
+     "g": "PvP"
+    },
+    "Killing blows": {
+     "v": 1576,
+     "g": "Combat"
+    },
+    "Deaths": {
+     "v": 35,
+     "g": "Deaths"
+    },
+    "Dungeon deaths": {
+     "v": 6,
+     "g": "Deaths"
+    },
+    "Deaths from drowning": {
+     "v": 2,
+     "g": "Deaths"
+    },
+    "Deaths from falling": {
+     "v": 1,
+     "g": "Deaths"
+    },
+    "Resurrected by priests": {
+     "v": 1,
+     "g": "Deaths"
+    },
+    "Quests completed": {
+     "v": 212,
+     "g": "Questing"
+    },
+    "Quests abandoned": {
+     "v": 58,
+     "g": "Questing"
+    },
+    "Flight paths taken": {
+     "v": 47,
+     "g": "Travel"
+    },
+    "Hearthstones used": {
+     "v": 22,
+     "g": "Travel"
+    },
+    "LOLs": {
+     "v": 4,
+     "g": "Fun"
+    },
+    "Waves": {
+     "v": 7,
+     "g": "Fun"
+    },
+    "Dungeon bosses killed": {
+     "v": 7,
+     "g": "Dungeons"
+    }
+   },
+   "status": "ok",
+   "fetched": "2026-12-08T12:19:42.719Z",
+   "history": [
+    {
+     "d": "2026-12-08",
+     "level": 32
+    }
+   ]
+  },
+  {
+   "slug": "boozik-spitnecoze",
+   "name": "Boozik Spitnecoze",
+   "level": 28,
+   "xp": 38761,
+   "xpMax": 41400,
+   "race": "Orc",
+   "cls": "Warrior",
+   "spec": "Protection",
+   "talents": [
+    {
+     "name": "Protection",
+     "points": 19
+    }
+   ],
+   "guild": null,
+   "faction": "Horde",
+   "ruleset": "Normal",
+   "ilvl": 27,
+   "hk": 0,
+   "achievements": null,
+   "lastLogin": 1796499681000,
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/110/14122862-avatar.jpg",
+   "professions": [
+    {
+     "name": "Mining",
+     "skill": 106,
+     "max": 150,
+     "primary": true
+    },
+    {
+     "name": "Blacksmithing",
+     "skill": 67,
+     "max": 150,
+     "primary": true
+    },
+    {
+     "name": "Cooking",
+     "skill": 1,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "Fishing",
+     "skill": 1,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "First Aid",
+     "skill": 75,
+     "max": 75,
+     "primary": false
+    }
+   ],
+   "stats": {
+    "Times camped": {
+     "v": 1,
+     "g": "Fun"
+    },
+    "Bandages used": {
+     "v": 9,
+     "g": "Consumables"
+    },
+    "Health potions": {
+     "v": 17,
+     "g": "Consumables"
+    },
+    "Food eaten": {
+     "v": 16,
+     "g": "Consumables"
+    },
+    "Dungeons entered": {
+     "v": 5,
+     "g": "Dungeons"
+    },
+    "Total kills": {
+     "v": 2808,
+     "g": "Combat"
+    },
+    "Creatures killed": {
+     "v": 2776,
+     "g": "Combat"
+    },
+    "Critters killed": {
+     "v": 32,
+     "g": "Combat"
+    },
+    "Killing blows": {
+     "v": 1858,
+     "g": "Combat"
+    },
+    "Deaths": {
+     "v": 68,
+     "g": "Deaths"
+    },
+    "Dungeon deaths": {
+     "v": 4,
+     "g": "Deaths"
+    },
+    "Deaths from falling": {
+     "v": 4,
+     "g": "Deaths"
+    },
+    "Quests completed": {
+     "v": 220,
+     "g": "Questing"
+    },
+    "Quests abandoned": {
+     "v": 6,
+     "g": "Questing"
+    },
+    "Flight paths taken": {
+     "v": 29,
+     "g": "Travel"
+    },
+    "Hearthstones used": {
+     "v": 11,
+     "g": "Travel"
+    },
+    "Dungeon bosses killed": {
+     "v": 2,
+     "g": "Dungeons"
+    }
+   },
+   "status": "ok",
+   "fetched": "2026-12-08T12:19:43.331Z",
+   "history": [
+    {
+     "d": "2026-12-08",
+     "level": 28
+    }
+   ]
+  },
+  {
+   "slug": "rup-rechtik",
+   "name": "Rup Rechtik",
+   "level": 32,
+   "xp": 47999,
+   "xpMax": 54500,
+   "race": "Troll",
+   "cls": "Warlock",
+   "spec": "Destruction",
+   "talents": [
+    {
+     "name": "Destruction",
+     "points": 23
+    }
+   ],
+   "guild": null,
+   "faction": "Horde",
+   "ruleset": "Normal",
+   "ilvl": 30.3,
+   "hk": 2,
+   "achievements": null,
+   "lastLogin": 1796661773000,
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
+   "professions": [
+    {
+     "name": "Skinning",
+     "skill": 56,
+     "max": 75,
+     "primary": true
+    },
+    {
+     "name": "Herbalism",
+     "skill": 31,
+     "max": 75,
+     "primary": true
+    },
+    {
+     "name": "Cooking",
+     "skill": 1,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "Fishing",
+     "skill": 9,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "First Aid",
+     "skill": 60,
+     "max": 75,
+     "primary": false
+    }
+   ],
+   "stats": {
+    "Times camped": {
+     "v": 21,
+     "g": "Fun"
+    },
+    "Bandages used": {
+     "v": 68,
+     "g": "Consumables"
+    },
+    "Health potions": {
+     "v": 16,
+     "g": "Consumables"
+    },
+    "Mana potions": {
+     "v": 7,
+     "g": "Consumables"
+    },
+    "Drinks": {
+     "v": 45,
+     "g": "Consumables"
+    },
+    "Food eaten": {
+     "v": 98,
+     "g": "Consumables"
+    },
+    "Healthstones": {
+     "v": 40,
+     "g": "Consumables"
+    },
+    "Killed by players": {
+     "v": 2,
+     "g": "Deaths"
+    },
+    "Duels lost": {
+     "v": 1,
+     "g": "PvP"
+    },
+    "Dungeons entered": {
+     "v": 7,
+     "g": "Dungeons"
+    },
+    "Total kills": {
+     "v": 3202,
+     "g": "Combat"
+    },
+    "Creatures killed": {
+     "v": 3170,
+     "g": "Combat"
+    },
+    "Critters killed": {
+     "v": 30,
+     "g": "Combat"
+    },
+    "Honorable kills": {
+     "v": 2,
+     "g": "PvP"
+    },
+    "Killing blows": {
+     "v": 1636,
+     "g": "Combat"
+    },
+    "Deaths": {
+     "v": 64,
+     "g": "Deaths"
+    },
+    "Dungeon deaths": {
+     "v": 3,
+     "g": "Deaths"
+    },
+    "Deaths from falling": {
+     "v": 4,
+     "g": "Deaths"
+    },
+    "Resurrected by soulstones": {
+     "v": 7,
+     "g": "Deaths"
+    },
+    "Quests completed": {
+     "v": 270,
+     "g": "Questing"
+    },
+    "Quests abandoned": {
+     "v": 39,
+     "g": "Questing"
+    },
+    "Fish caught": {
+     "v": 8,
+     "g": "Fun"
+    },
+    "Flight paths taken": {
+     "v": 80,
+     "g": "Travel"
+    },
+    "Hearthstones used": {
+     "v": 44,
+     "g": "Travel"
+    },
+    "LOLs": {
+     "v": 1,
+     "g": "Fun"
+    },
+    "Dungeon bosses killed": {
+     "v": 4,
+     "g": "Dungeons"
+    }
+   },
+   "status": "ok",
+   "fetched": "2026-12-08T12:19:43.697Z",
+   "history": [
+    {
+     "d": "2026-12-08",
+     "level": 32
+    }
+   ]
+  },
+  {
+   "slug": "dadaron-khum",
+   "name": "Dadaron Khum",
+   "level": 30,
+   "xp": 26316,
+   "xpMax": 47400,
+   "race": "Undead",
+   "cls": "Mage",
+   "spec": "Frost",
+   "talents": [
+    {
+     "name": "Frost",
+     "points": 19
+    },
+    {
+     "name": "Arcane",
+     "points": 2
+    }
+   ],
+   "guild": null,
+   "faction": "Horde",
+   "ruleset": "Normal",
+   "ilvl": 25.5,
+   "hk": 0,
+   "achievements": null,
+   "lastLogin": 1796670649000,
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
+   "professions": [
+    {
+     "name": "Alchemy",
+     "skill": 60,
+     "max": 75,
+     "primary": true
+    },
+    {
+     "name": "Herbalism",
+     "skill": 75,
+     "max": 75,
+     "primary": true
+    },
+    {
+     "name": "Cooking",
+     "skill": 20,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "Fishing",
+     "skill": 5,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "First Aid",
+     "skill": 60,
+     "max": 75,
+     "primary": false
+    }
+   ],
+   "stats": {
+    "Times camped": {
+     "v": 13,
+     "g": "Fun"
+    },
+    "Bandages used": {
+     "v": 86,
+     "g": "Consumables"
+    },
+    "Health potions": {
+     "v": 39,
+     "g": "Consumables"
+    },
+    "Mana potions": {
+     "v": 30,
+     "g": "Consumables"
+    },
+    "Elixirs": {
+     "v": 35,
+     "g": "Consumables"
+    },
+    "Drinks": {
+     "v": 392,
+     "g": "Consumables"
+    },
+    "Food eaten": {
+     "v": 247,
+     "g": "Consumables"
+    },
+    "Killed by players": {
+     "v": 1,
+     "g": "Deaths"
+    },
+    "Duels lost": {
+     "v": 1,
+     "g": "PvP"
+    },
+    "Dungeons entered": {
+     "v": 7,
+     "g": "Dungeons"
+    },
+    "Total kills": {
+     "v": 2366,
+     "g": "Combat"
+    },
+    "Creatures killed": {
+     "v": 2326,
+     "g": "Combat"
+    },
+    "Critters killed": {
+     "v": 40,
+     "g": "Combat"
+    },
+    "Killing blows": {
+     "v": 1638,
+     "g": "Combat"
+    },
+    "Deaths": {
+     "v": 75,
+     "g": "Deaths"
+    },
+    "Dungeon deaths": {
+     "v": 3,
+     "g": "Deaths"
+    },
+    "Deaths from falling": {
+     "v": 5,
+     "g": "Deaths"
+    },
+    "Quests completed": {
+     "v": 249,
+     "g": "Questing"
+    },
+    "Quests abandoned": {
+     "v": 38,
+     "g": "Questing"
+    },
+    "Fish caught": {
+     "v": 3,
+     "g": "Fun"
+    },
+    "Flight paths taken": {
+     "v": 70,
+     "g": "Travel"
+    },
+    "Hearthstones used": {
+     "v": 36,
+     "g": "Travel"
+    },
+    "Waves": {
+     "v": 19,
+     "g": "Fun"
+    },
+    "Dungeon bosses killed": {
+     "v": 2,
+     "g": "Dungeons"
+    }
+   },
+   "status": "ok",
+   "fetched": "2026-12-08T12:19:44.021Z",
+   "history": [
+    {
+     "d": "2026-12-08",
+     "level": 30
+    }
+   ]
+  },
+  {
+   "slug": "happy-todothat",
+   "name": "Happy Todothat",
+   "level": 34,
+   "xp": 44742,
+   "xpMax": 62800,
+   "race": "Orc",
+   "cls": "Shaman",
+   "spec": "Enhancement",
+   "talents": [
+    {
+     "name": "Enhancement",
+     "points": 25
+    }
+   ],
+   "guild": "Wrathborn",
+   "faction": "Horde",
+   "ruleset": "Normal",
+   "ilvl": 31.4,
+   "hk": 1,
+   "achievements": null,
+   "lastLogin": 1796713561000,
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
+   "professions": [
+    {
+     "name": "Leatherworking",
+     "skill": 94,
+     "max": 150,
+     "primary": true
+    },
+    {
+     "name": "Skinning",
+     "skill": 222,
+     "max": 300,
+     "primary": true
+    },
+    {
+     "name": "Cooking",
+     "skill": 4,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "Fishing",
+     "skill": 4,
+     "max": 75,
+     "primary": false
+    },
+    {
+     "name": "First Aid",
+     "skill": 85,
+     "max": 150,
+     "primary": false
+    }
+   ],
+   "stats": {
+    "Times camped": {
+     "v": 25,
+     "g": "Fun"
+    },
+    "Bandages used": {
+     "v": 7,
+     "g": "Consumables"
+    },
+    "Health potions": {
+     "v": 21,
+     "g": "Consumables"
+    },
+    "Drinks": {
+     "v": 171,
+     "g": "Consumables"
+    },
+    "Food eaten": {
+     "v": 24,
+     "g": "Consumables"
+    },
+    "Duels won": {
+     "v": 2,
+     "g": "PvP"
+    },
+    "Duels lost": {
+     "v": 2,
+     "g": "PvP"
+    },
+    "Dungeons entered": {
+     "v": 13,
+     "g": "Dungeons"
+    },
+    "Total kills": {
+     "v": 3701,
+     "g": "Combat"
+    },
+    "Creatures killed": {
+     "v": 3644,
+     "g": "Combat"
+    },
+    "Critters killed": {
+     "v": 56,
+     "g": "Combat"
+    },
+    "Honorable kills": {
+     "v": 1,
+     "g": "PvP"
+    },
+    "Killing blows": {
+     "v": 1805,
+     "g": "Combat"
+    },
+    "Deaths": {
+     "v": 19,
+     "g": "Deaths"
+    },
+    "Dungeon deaths": {
+     "v": 7,
+     "g": "Deaths"
+    },
+    "Deaths from falling": {
+     "v": 2,
+     "g": "Deaths"
+    },
+    "Quests completed": {
+     "v": 263,
+     "g": "Questing"
+    },
+    "Quests abandoned": {
+     "v": 52,
+     "g": "Questing"
+    },
+    "Fish caught": {
+     "v": 3,
+     "g": "Fun"
+    },
+    "Flight paths taken": {
+     "v": 70,
+     "g": "Travel"
+    },
+    "Summons accepted": {
+     "v": 1,
+     "g": "Travel"
+    },
+    "Hearthstones used": {
+     "v": 14,
+     "g": "Travel"
+    },
+    "LOLs": {
+     "v": 1,
+     "g": "Fun"
+    },
+    "Waves": {
+     "v": 29,
+     "g": "Fun"
+    },
+    "Dungeon bosses killed": {
+     "v": 7,
+     "g": "Dungeons"
+    }
+   },
+   "status": "ok",
+   "fetched": "2026-12-08T12:19:44.612Z",
+   "history": [
+    {
+     "d": "2026-12-08",
+     "level": 34
+    }
+   ]
+  }
+ ],
+ "itemLevels": {
+  "2800": 26,
+  "4036": 27,
+  "4197": 36,
+  "4317": 25,
+  "4322": 33,
+  "4712": 29,
+  "5351": 20,
+  "5970": 23,
+  "6394": 27,
+  "6414": 29,
+  "6505": 24,
+  "6564": 21,
+  "6592": 29,
+  "6599": 29,
+  "6687": 34,
+  "6690": 34,
+  "6740": 29,
+  "6750": 31,
+  "6910": 31,
+  "7001": 29,
+  "7065": 33,
+  "7367": 33,
+  "7370": 31,
+  "9623": 37,
+  "9795": 26,
+  "9799": 26,
+  "9817": 26,
+  "9820": 31,
+  "9845": 35,
+  "9867": 33,
+  "10289": 32,
+  "10406": 32,
+  "11969": 29,
+  "12054": 24,
+  "12998": 25,
+  "13024": 29,
+  "14125": 21,
+  "14402": 29,
+  "14583": 32,
+  "14750": 28,
+  "14756": 29,
+  "15242": 30,
+  "15465": 28,
+  "15467": 31,
+  "15527": 27,
+  "15529": 29,
+  "15547": 29,
+  "15690": 41,
+  "15697": 38,
+  "16740": 31,
+  "16887": 30,
+  "16894": 21,
+  "16975": 27,
+  "263412": 10,
+  "270028": 27,
+  "271719": 33,
+  "273654": 29,
+  "276895": 30,
+  "279391": 23,
+  "280766": 33
+ }
 }
