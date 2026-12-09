@@ -34,7 +34,7 @@ button{font:inherit;color:inherit}
 <body>
 
 <style>
-.top{display:flex;flex-wrap:nowrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid var(--gold2);position:relative}
+.top{display:flex;flex-wrap:nowrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:2px solid var(--gold2);position:relative}
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--muted);margin:6px 0 0}
@@ -45,7 +45,7 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 .brand{flex:1;display:flex;align-items:center;gap:clamp(12px,2vw,20px)}
 .crest{width:clamp(64px,9vw,88px);height:auto;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
 </style>
-<header class="band" style="padding-bottom:8px"><div class="wrap top">
+<header class="band" style="padding-top:clamp(10px,1.6vw,20px);padding-bottom:8px"><div class="wrap top">
   <div class="brand">
     <img class="crest" src="logo.png" alt="Group crest">
     <div>
