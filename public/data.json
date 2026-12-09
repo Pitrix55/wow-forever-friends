@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:31:06.660Z",
+ "updated": "2026-12-09T18:45:35.787Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -730,7 +730,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:31:04.329Z",
+   "fetched": "2026-12-09T18:45:34.147Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1366,7 +1366,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:31:05.077Z",
+   "fetched": "2026-12-09T18:45:34.674Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1392,7 +1392,7 @@
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
    "level": 33,
-   "xp": 28868,
+   "xp": 51482,
    "xpMax": 58600,
    "race": "Troll",
    "cls": "Warlock",
@@ -1409,7 +1409,7 @@
    "ilvl": 30.9,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796824285000,
+   "lastLogin": 1796841387000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1720,21 +1720,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5630,
+     "value": 5655,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3197,
+     "value": 3222,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1038,
+     "value": 1063,
      "max": 12000
     },
     {
@@ -1748,7 +1748,7 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1155,
+     "value": 1255,
      "max": 6000
     },
     {
@@ -1794,6 +1794,20 @@
      "max": 3000
     },
     {
+     "name": "Durotar Supply and Logistics",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 175,
+     "max": 3000
+    },
+    {
+     "name": "The Defilers",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -1836,6 +1850,12 @@
      "tier": "Novice Spelunker"
     },
     {
+     "name": "Excavation Site: Wetlands",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Novice Spelunker"
+    },
+    {
      "name": "Blackfathom Deeps",
      "kills": 1,
      "bosses": [
@@ -1862,7 +1882,7 @@
    "spelunker": [
     {
      "name": "Novice Spelunker",
-     "done": 3,
+     "done": 4,
      "total": 6
     },
     {
@@ -1914,11 +1934,11 @@
      "g": "Fun"
     },
     "Bandages used": {
-     "v": 71,
+     "v": 74,
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 20,
+     "v": 21,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -1926,15 +1946,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 58,
+     "v": 85,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 106,
+     "v": 118,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 43,
+     "v": 47,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -1946,19 +1966,19 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 8,
+     "v": 9,
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3446,
+     "v": 3594,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3408,
+     "v": 3555,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 36,
+     "v": 37,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -1966,15 +1986,15 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1759,
+     "v": 1834,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 66,
+     "v": 73,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 3,
+     "v": 6,
      "g": "Deaths"
     },
     "Deaths from falling": {
@@ -1986,7 +2006,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 276,
+     "v": 281,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -1998,11 +2018,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 87,
+     "v": 88,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 45,
+     "v": 46,
      "g": "Travel"
     },
     "LOLs": {
@@ -2014,11 +2034,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1659,
+     "v": 1299,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1921,
+     "v": 1741,
      "g": "Attributes"
     },
     "Strength": {
@@ -2026,23 +2046,23 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 43,
+     "v": 35,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 100,
+     "v": 76,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 98,
+     "v": 86,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 103,
+     "v": 82,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 440,
+     "v": 208,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2050,13 +2070,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 51,
+     "v": 15,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1659,
-    "power": 1921,
+    "health": 1299,
+    "power": 1741,
     "powerType": "Mana",
     "strength": {
      "base": 32,
@@ -2064,37 +2084,37 @@
     },
     "agility": {
      "base": 35,
-     "value": 43
+     "value": 35
     },
     "stamina": {
      "base": 42,
-     "value": 100
+     "value": 76
     },
     "intellect": {
      "base": 57,
-     "value": 98
+     "value": 86
     },
     "spirit": {
      "base": 65,
-     "value": 103
+     "value": 82
     },
     "attackPower": 28,
     "mhMin": 12.8,
     "mhMax": 21.8,
     "mhSpeed": 1.4,
     "mhDps": 12.4,
-    "meleeCrit": 4.8,
+    "meleeCrit": 4.4,
     "meleeHit": 0,
     "rangedAttackPower": 6,
     "rangedCrit": 0,
-    "spellPower": 51,
-    "healing": 102,
-    "spellCrit": 4.9,
+    "spellPower": 15,
+    "healing": 45,
+    "spellCrit": 4.5,
     "spellHit": 0,
-    "manaRegen": 100,
-    "armor": 440,
-    "defense": 156,
-    "dodge": 5.1,
+    "manaRegen": 87,
+    "armor": 208,
+    "defense": 160,
+    "dodge": 4.6,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2106,7 +2126,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:31:05.495Z",
+   "fetched": "2026-12-09T18:45:34.966Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2141,6 +2161,10 @@
     {
      "t": 1796824285000,
      "lv": 33.493
+    },
+    {
+     "t": 1796841387000,
+     "lv": 33.879
     }
    ]
   },
@@ -2787,7 +2811,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:31:05.925Z",
+   "fetched": "2026-12-09T18:45:35.247Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3594,7 +3618,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:31:06.659Z",
+   "fetched": "2026-12-09T18:45:35.785Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3783,6 +3807,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796841387000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Excavation Site: Wetlands",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
   {
    "t": 1796834414000,
    "slug": "pitrix-ashmaker",
