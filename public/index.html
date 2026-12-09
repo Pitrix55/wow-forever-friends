@@ -236,25 +236,30 @@ h2{font-size:30px}
 .lvfig .lvgrid line{stroke:var(--line);stroke-width:1}
 .lvfig .ax text{fill:var(--muted);font:12px "Alegreya Sans",sans-serif}
 .lvfig .ln{fill:none;stroke:var(--c);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
-.lvfig .ln.est{stroke-dasharray:5 5;opacity:.75}
+.lvfig .trk{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4;opacity:.7}
+.lvfig .trkt{fill:var(--muted);font:600 11px "Alegreya Sans",sans-serif}
 .lvfig .ms{fill:var(--c);stroke:var(--stone);stroke-width:2}
 .lvfig .end{fill:var(--c);stroke:var(--stone);stroke-width:2}
-.lvfig .lvlab{font:800 13px "Alegreya Sans",sans-serif;fill:var(--c)}
-@media(max-width:600px){.lvfig .lvlab{font-size:11.5px}}
-:root[data-theme=light] .lvfig .lvlab{fill:color-mix(in oklab,var(--c) 62%,#000)}
 .lvfig .xh{stroke:var(--gold);stroke-width:1;stroke-dasharray:3 3}
 .lvfig .fcz{fill:var(--muted);opacity:.09}
 .lvfig .today{stroke:var(--muted);stroke-width:1;opacity:.6}
 .lvfig .fct{fill:var(--muted);font:700 11px "Alegreya Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .lvfig .ln.fc{stroke-dasharray:2 5;opacity:.6}
-.lvfig .ln.fc60{stroke-dasharray:2 5;opacity:.25}
 .lvfig .eta{fill:var(--stone);stroke:var(--c);stroke-width:2}
 .lvc{position:relative}
 .lvc .ctl{align-items:center}
-.lvc .ctl{padding-right:190px}
-.lvinfo{position:absolute;top:16px;right:16px;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font:700 14px "Alegreya Sans",sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.lvc .ctl{padding-right:310px}
+.lvc .ctl>.lvtop{position:absolute;top:16px;right:16px;display:flex;flex-direction:row;flex-wrap:nowrap;gap:10px;align-items:center;white-space:nowrap}
+.fsw{height:32px;padding:0 12px 0 6px;border-radius:999px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--muted);font:700 14px "Alegreya Sans",sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.fsw .knob{position:relative;width:34px;height:20px;border-radius:999px;background:color-mix(in oklab,var(--muted) 35%,transparent);transition:background .15s}
+.fsw .knob::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--ink);transition:transform .15s}
+.fsw[aria-checked=true]{color:var(--gold)}
+.fsw[aria-checked=true] .knob{background:linear-gradient(180deg,#f3cf72,#b07d22)}
+.fsw[aria-checked=true] .knob::after{transform:translateX(14px);background:#1d1205}
+.fsw:hover{border-color:var(--gold)}
+.lvinfo{height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font:700 14px "Alegreya Sans",sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap}
 .lvinfo svg{width:16px;height:16px}
-@media(max-width:600px){.lvc .ctl{padding-right:0;padding-top:40px}}
+@media(max-width:600px){.lvc .ctl{padding-right:0}.lvc .ctl>.lvtop{position:static;order:-1;width:100%;justify-content:space-between}}
 .lvinfo:hover,.lvinfo[aria-expanded=true]{box-shadow:0 0 0 3px color-mix(in oklab,var(--gold) 25%,transparent);border-color:var(--gold)}
 .lvhow{position:absolute;z-index:20;top:56px;right:16px;width:min(440px,calc(100% - 32px));padding:14px 16px;border-radius:10px;border:1px solid var(--gold2);background:var(--stone2);box-shadow:0 12px 30px rgba(0,0,0,.45);font-size:14px;line-height:1.45;display:none}
 .lvhow.on{display:block}
@@ -270,7 +275,7 @@ h2{font-size:30px}
 :root[data-theme=light] .lvtip span{color:color-mix(in oklab,var(--c) 62%,#000)}
 .lvnote{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13px;color:var(--muted)}
 .lvnote i{display:inline-block;width:26px;height:0;border-top:2.5px solid var(--muted);vertical-align:middle;margin-right:6px}
-.lvnote i.d{border-top-style:dashed}
+.lvnote i.ts{width:0;height:14px;border-top:0;border-left:1.5px dashed var(--muted)}
 .lvnote i.f{border-top-style:dotted;opacity:.8}
 .lvnote em{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:6px;font-style:normal}
 @media(max-width:600px){.lvfig{height:300px}}
@@ -278,7 +283,7 @@ h2{font-size:30px}
 <section class="band navt" id="leveling" style="padding-top:0"><div class="wrap">
   <h2>Leveling over time</h2>
   <div class="frame lvc" style="margin-top:14px">
-    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div><button class="lvinfo" id="lvInfo" type="button" aria-expanded="false" aria-controls="lvHow" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg>How is it calculated?</button></div>
+    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div><div class="lvtop"><button class="fsw" id="lvFc" type="button" role="switch" aria-checked="true"><span class="knob" aria-hidden="true"></span>Forecast</button><button class="lvinfo" id="lvInfo" type="button" aria-expanded="false" aria-controls="lvHow" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg>How is it calculated?</button></div></div>
     <div class="lvhow" id="lvHow" role="dialog" aria-label="How the forecast works">
       <h3>How the forecast works</h3>
       <ol>
@@ -290,7 +295,7 @@ h2{font-size:30px}
       <p>Assumes the same amount of play as in the last 14 days. Rested XP and changes in play time are not included. Levels before 8 Dec are partly reconstructed, so the forecast gets better as the page tracks more.</p>
     </div>
     <div class="lvfig" id="lvFig"><svg id="lvSvg" role="img" aria-label="Level of each friend over time"></svg><div class="lvtip" id="lvTip"></div></div>
-    <div class="lvnote"><span><i></i>tracked by this page</span><span><i class="d"></i>reconstructed (from launch day and achievements)</span><span><em></em>exact milestone (e.g. level 25)</span><span><i class="f"></i>forecast to level 60</span></div>
+    <div class="lvnote"><span><i></i>level</span><span><i class="ts"></i>tracking started (before that, from screenshots and achievements)</span><span class="fcn"><i class="f"></i>forecast to level 60</span></div>
   </div>
 </div></section>
 
@@ -565,7 +570,7 @@ const CE=[0,0];for(let l=1;l<60;l++)CE[l+1]=CE[l]+XPN[l]/(45+5*l);
 const lv2eff=lv=>{const l=Math.min(60,Math.floor(lv));return l>=60?CE[60]:CE[l]+(lv-l)*XPN[l]/(45+5*l)};
 function pace(f){
   const now=Date.now(),pts=lvSeries(f),lvNow=f.level+prog(f);
-  const lv14=lvAt(pts,now-14*DAY),week=Math.max(0,lvNow-lv14);
+  const lv14=lvLin(pts,now-14*DAY),week=Math.max(0,lvNow-lv14);
   // effort per day over the last 14 days (see lv2eff), projected over the effort still needed for level 60
   const effDay=(lv2eff(lvNow)-lv2eff(lv14))/14;
   const left=CE[60]-lv2eff(lvNow),days=effDay>0?left/effDay:null;
@@ -588,7 +593,7 @@ function showRoadTip(pin){
 const eff2lv=e=>{if(e>=CE[60])return 60;let l=1;while(l<59&&CE[l+1]<=e)l++;return l+(e-CE[l])/(CE[l+1]-CE[l])};
 // forecast level at time t (from the 14-day pace), or null when there is no recent progress
 function fcAt(f,t){const now=Date.now(),pts=lvSeries(f),lvNow=f.level+prog(f);if(lvNow>=60)return 60;
-  const effDay=(lv2eff(lvNow)-lv2eff(lvAt(pts,now-14*DAY)))/14;if(!(effDay>0))return null;
+  const effDay=(lv2eff(lvNow)-lv2eff(lvLin(pts,now-14*DAY)))/14;if(!(effDay>0))return null;
   return eff2lv(lv2eff(lvNow)+effDay*Math.max(0,t-now)/DAY)}
 const fmtD=t=>new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined});
 const hideRoadTip=()=>$("rTip").classList.remove("on");
@@ -877,9 +882,21 @@ $("chList").addEventListener("click",e=>{if(e.target.id==="chMore"){chShow+=30;r
 // ---------- leveling over time ----------
 const LAUNCH=Date.UTC(2026,10,4,0,0);  // WoW Forever launch day: everyone starts at level 1 here
 let lvSel=new Set(store.get("ff-lv-sel",[]));
+let lvFc=store.get("ff-lv-fc",true)!==false;
 const lvOn=s=>!lvSel.size||lvSel.has(s);
+// levels known from the group's screenshots and memory (times in CET, UTC+1)
+const CET=(m,d,h,mi)=>Date.UTC(2026,m-1,d,h-1,mi);
+const KNOWN={
+  "happy-todothat":[{t:CET(11,6,20,0),lv:1,src:"start"},{t:CET(11,9,21,50),lv:14,note:"screenshot, Ragefire Chasm"},{t:CET(11,11,16,39),lv:15,note:"screenshot"},{t:CET(11,15,19,28),lv:20,note:"screenshot, Ragefire Chasm"}],
+  "pitrix-ashmaker":[{t:CET(11,6,12,0),lv:1,src:"start"},{t:CET(11,9,21,50),lv:16,note:"screenshot, Ragefire Chasm"},{t:CET(11,15,19,28),lv:19,note:"screenshot, Ragefire Chasm"}],
+  "rup-rechtik":[{t:CET(11,5,12,0),lv:1,src:"start"},{t:CET(11,9,21,50),lv:15,note:"screenshot, Ragefire Chasm"},{t:CET(11,15,19,28),lv:19,note:"screenshot, Ragefire Chasm"},{t:CET(11,18,12,0),lv:22,note:"reported by the group"}],
+  "dadaron-khum":[{t:CET(11,5,12,0),lv:1,src:"start"},{t:CET(11,9,21,50),lv:15,note:"screenshot, Ragefire Chasm"},{t:CET(11,15,19,28),lv:20,note:"screenshot, Ragefire Chasm"},{t:CET(12,4,12,0),lv:29,note:"reported by the group"}],
+  "boozik-spitnecoze":[{t:CET(11,5,12,0),lv:1,src:"start"},{t:CET(11,9,21,50),lv:13,note:"screenshot, Ragefire Chasm"},{t:CET(11,15,19,28),lv:17,note:"screenshot, Ragefire Chasm"}],
+};
 function lvSeries(f){
-  const pts=[{t:LAUNCH,lv:1,src:"est"}];
+  const known=KNOWN[f.slug]||[];
+  const pts=known.some(k=>k.src==="start")?[]:[{t:LAUNCH,lv:1,src:"start"}];
+  for(const k of known)pts.push({t:k.t,lv:k.lv,src:k.src||"kn",note:k.note});
   for(const m of f.milestones||[])pts.push({t:m.t,lv:m.level,src:"ms",name:m.name});
   const tr=(f.track||[]).map(x=>({t:x.t,lv:x.lv,src:"tr"}));
   pts.push(...tr);
@@ -890,59 +907,80 @@ function lvSeries(f){
   if(now>last.t)pts.push({t:now,lv:last.lv,src:"flat"});
   return pts;
 }
-function lvAt(pts,t){if(t<=pts[0].t)return pts[0].lv;for(let i=1;i<pts.length;i++)if(t<=pts[i].t){const a=pts[i-1],b=pts[i];return a.lv+(b.lv-a.lv)*((t-a.t)/(b.t-a.t||1))}return pts[pts.length-1].lv}
+// smooth curve through the known points that never goes down (monotone cubic, Fritsch-Carlson)
+function lvTan(pts){if(pts._m)return pts._m;const n=pts.length,d=[],m=new Array(n).fill(0);
+  for(let i=0;i<n-1;i++){const h=pts[i+1].t-pts[i].t;d[i]=h>0?(pts[i+1].lv-pts[i].lv)/h:0}
+  for(let i=1;i<n-1;i++)m[i]=d[i-1]*d[i]<=0?0:(d[i-1]+d[i])/2;
+  if(n>1){m[0]=d[0];m[n-1]=d[n-2]}
+  for(let i=0;i<n-1;i++){if(d[i]===0){m[i]=m[i+1]=0;continue}const a=m[i]/d[i],b=m[i+1]/d[i],r=a*a+b*b;if(r>9){const k=3/Math.sqrt(r);m[i]=k*a*d[i];m[i+1]=k*b*d[i]}}
+  return pts._m=m}
+// straight-line version, used for the pace and forecast (the smoothing must not change the numbers)
+function lvLin(pts,t){if(t<=pts[0].t)return pts[0].lv;for(let i=1;i<pts.length;i++)if(t<=pts[i].t){const a=pts[i-1],b=pts[i];return a.lv+(b.lv-a.lv)*((t-a.t)/(b.t-a.t||1))}return pts[pts.length-1].lv}
+function lvAt(pts,t){if(t<=pts[0].t)return pts[0].lv;const m=lvTan(pts);
+  for(let i=1;i<pts.length;i++)if(t<=pts[i].t){const a=pts[i-1],b=pts[i],h=b.t-a.t;if(!(h>0))return b.lv;
+    const u=(t-a.t)/h,u2=u*u,u3=u2*u;return (2*u3-3*u2+1)*a.lv+(u3-2*u2+u)*h*m[i-1]+(-2*u3+3*u2)*b.lv+(u3-u2)*h*m[i]}
+  return pts[pts.length-1].lv}
 const svgEl=$("lvSvg"),lvTip=$("lvTip");
 let LV={};
 function drawLevels(){
   const W=svgEl.clientWidth,H=svgEl.clientHeight;if(!W||!H||!F.length)return;
-  const narrow=W<520,padL=narrow?28:34,padR=narrow?100:112,padT=12,padB=26,now=Date.now();
+  const narrow=W<520,padL=narrow?28:34,padR=14,padT=12,padB=26,now=Date.now();
   const ser=F.map(f=>({f,pts:lvSeries(f),p:pace(f)}));
   const t0=Math.max(now,...ser.flatMap(s=>s.pts.map(p=>p.t)));
-  // forecast horizon: until the last shown friend reaches 60, but kept short (about the length of the history)
-  // so the past stays readable; lines that run past it end at the edge and the label still gives the date
-  const etas=ser.filter(s=>lvOn(s.f.slug)&&s.p.eta).map(s=>s.p.eta);
-  const cap=t0+Math.max(45*DAY,1.2*(t0-LAUNCH));
-  const t1=etas.length?Math.min(cap,Math.max(t0+14*DAY,...etas)+5*DAY):t0;
-  const top=60;
-  const x=t=>padL+(t-LAUNCH)/(t1-LAUNCH)*(W-padL-padR),y=l=>padT+(1-(l-1)/(top-1))*(H-padT-padB);
+  // forecast: runs until the last shown friend reaches 60, on its own compressed time scale
+  // (the grey zone takes a fixed share of the width, so the past stays readable)
+  const etas=ser.filter(s=>lvOn(s.f.slug)&&s.p.eta&&s.f.level<60).map(s=>s.p.eta);
+  const t1=lvFc&&etas.length?Math.min(t0+730*DAY,Math.max(t0+14*DAY,...etas)+7*DAY):t0;
+  // forecast on: 1/3 history, 2/3 forecast; off: history over the whole width
+  const top=lvFc?60:Math.min(60,Math.ceil((Math.max(5,...ser.filter(s=>lvOn(s.f.slug)).map(s=>s.f.level+prog(s.f)))+1)/5)*5);
+  const PW=W-padL-padR,PP=t1>t0?PW/3:PW,PF=PW-PP;
+  // the forecast has its own linear time scale (compressed), so the curves keep their real shape:
+  // they flatten out as the levels get longer
+  const x=t=>t<=t0?padL+(t-LAUNCH)/(t0-LAUNCH)*PP:padL+PP+Math.min(1,(t-t0)/(t1-t0))*PF,y=l=>padT+(1-(l-1)/(top-1))*(H-padT-padB);
+  const xInv=px=>px<=padL+PP?LAUNCH+(px-padL)/PP*(t0-LAUNCH):t0+(px-padL-PP)/PF*(t1-t0);
   let g="";
   for(let l=5;l<=top;l+=5)g+=`<line x1="${padL}" x2="${W-padR}" y1="${y(l)}" y2="${y(l)}"/>`;
   let ax="";for(let l=5;l<=top;l+=5)ax+=`<text x="${padL-8}" y="${y(l)+4}" text-anchor="end">${l}</text>`;
   // date ticks: weekly/fortnightly early on, monthly once the range is long
-  const days=(t1-LAUNCH)/DAY,maxT=narrow?4:8;
-  if(days/14>maxT){const d=new Date(LAUNCH);d.setUTCDate(1);const mStep=Math.ceil(days/30/maxT);
-    for(d.setUTCMonth(d.getUTCMonth()+1);d.getTime()<=t1;d.setUTCMonth(d.getUTCMonth()+mStep))ax+=`<text x="${x(d.getTime())}" y="${H-6}" text-anchor="middle">${d.getUTCMonth()===0?d.getUTCFullYear():d.toLocaleDateString("en-GB",{month:"short"})}</text>`}
-  else{const step=days/maxT,stepD=step>10?14:step>5?7:step>2?3:1;for(let t=LAUNCH;t<=t1;t+=stepD*DAY)ax+=`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</text>`}
+  // past: day ticks; forecast: month ticks (each part has its own scale)
+  const tick=(t,txt)=>`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${txt}</text>`,gap=narrow?34:44;
+  {const days=(t0-LAUNCH)/DAY,maxT=Math.max(2,Math.floor(PP/(narrow?60:80))),step=days/maxT,stepD=step>10?14:step>5?7:step>2?3:1;
+   for(let t=LAUNCH;t<=t0;t+=stepD*DAY)if(x(t0)-x(t)>gap*.6||t1<=t0)ax+=tick(t,new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"}))}
+  if(t1>t0){const d=new Date(t0);d.setUTCDate(1);d.setUTCHours(0,0,0,0);d.setUTCMonth(d.getUTCMonth()+1);
+   const months=(t1-t0)/DAY/30.4,mStep=1;let last=x(t0);
+   for(;d.getTime()<=t1;d.setUTCMonth(d.getUTCMonth()+mStep)){const xx=x(d.getTime());if(xx-last<gap)continue;last=xx;
+     ax+=tick(d.getTime(),d.getUTCMonth()===0?d.getUTCFullYear():d.toLocaleDateString("en-GB",{month:"short"}))}}
   let zone="";if(t1>t0){const xt=x(t0);zone=`<rect class="fcz" x="${xt}" y="${padT}" width="${W-padR-xt}" height="${H-padT-padB}"/><line class="today" x1="${xt}" x2="${xt}" y1="${padT}" y2="${H-padB}"/><text class="fct" x="${xt+8}" y="${H-padB-8}">Forecast</text>`}
-  let lines="",dots="",labs=[];
+  // when this page started tracking (first tracked point of anyone)
+  const tTr=Math.min(...F.flatMap(f=>(f.track||[]).map(q=>q.t)));
+  if(isFinite(tTr)&&tTr>LAUNCH&&tTr<t0){const xs=x(tTr);zone+=`<line class="trk" x1="${xs}" x2="${xs}" y1="${padT}" y2="${H-padB}"/><text class="trkt" x="${xs-6}" y="${H-padB-8}" text-anchor="end">${narrow?"Tracking":"Tracking started"}</text>`}
+  let lines="",dots="";const rings=[];
   for(const {f,pts,p} of ser){if(!lvOn(f.slug))continue;const c=col(f);
-    for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];const est=!(b.src==="flat"||(a.src==="tr"&&b.src==="tr"));
-      lines+=`<path class="ln${est?" est":""}" style="--c:${c}" d="M${x(a.t).toFixed(1)},${y(a.lv).toFixed(1)}L${x(b.t).toFixed(1)},${y(b.lv).toFixed(1)}"/>`}
-    for(const q of pts)if(q.src==="ms")dots+=`<circle class="ms" style="--c:${c}" cx="${x(q.t)}" cy="${y(q.lv)}" r="5"><title>${esc(first(f))} reached level ${q.lv} · ${new Date(q.t).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</title></circle>`;
-    const e=pts[pts.length-1];let eta=0,lx=x(e.t),ly=y(e.lv),txt=`${first(f)} ${Math.floor(e.lv)}`;
+    {const ta=pts[0].t,tb=pts[pts.length-1].t,N=Math.max(40,Math.round((x(tb)-x(ta))/3));let d=`M${x(ta).toFixed(1)},${y(pts[0].lv).toFixed(1)}`;
+     for(let k=1;k<=N;k++){const t=ta+(tb-ta)*k/N;d+=`L${x(t).toFixed(1)},${y(lvAt(pts,t)).toFixed(1)}`}
+     lines+=`<path class="ln" style="--c:${c}" d="${d}"/>`}
+    const e=pts[pts.length-1];
     if(t1>t0&&f.level<60){
       if(p.eta){const tEnd=Math.min(p.eta,t1);let d=`M${x(e.t).toFixed(1)},${y(e.lv).toFixed(1)}`;
         for(let k=1;k<=40;k++){const t=e.t+(tEnd-e.t)*k/40;d+=`L${x(t).toFixed(1)},${y(fcAt(f,t)).toFixed(1)}`}
         lines+=`<path class="ln fc" style="--c:${c}" d="${d}"/>`;
-        if(p.eta<=t1){lines+=`<path class="ln fc60" style="--c:${c}" d="M${x(p.eta).toFixed(1)},${y(60).toFixed(1)}H${W-padR}"/>`;
-          dots+=`<circle class="eta" style="--c:${c}" cx="${x(p.eta)}" cy="${y(60)}" r="4.5"><title>${esc(first(f))}: level 60 ~ ${esc(fmtD(p.eta))}</title></circle>`;lx=W-padR;ly=y(60)}
-        else{lx=W-padR;ly=y(fcAt(f,t1))}
-        txt=`${first(f)} · ${new Date(p.eta).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}`;eta=p.eta}
-      else txt=`${first(f)} ${Math.floor(e.lv)} · –`}
+        if(p.eta<=t1){dots+=`<circle class="eta" style="--c:${c}" cx="${x(p.eta)}" cy="${y(60)}" r="5"/>`;rings.push({f,x:x(p.eta),y:y(60),eta:p.eta})}}}
     dots+=`<circle class="end" style="--c:${c}" cx="${x(e.t)}" cy="${y(e.lv)}" r="4.5"/>`;
-    labs.push({c,yy:ly,x:lx,txt,eta});
   }
-  // end labels, nudged apart so they do not overlap
-  labs.sort((a,b)=>a.yy-b.yy||a.eta-b.eta);for(let i=1;i<labs.length;i++)if(labs[i].yy-labs[i-1].yy<15)labs[i].yy=labs[i-1].yy+15;
-  const lab=labs.map(l=>`<text class="lvlab" style="--c:${l.c}" x="${W-padR+8}" y="${l.yy+4}">${esc(l.txt)}</text>${l.x<W-padR-2?`<line x1="${l.x+5}" x2="${W-padR+4}" y1="${l.yy}" y2="${l.yy}" stroke="${l.c}" stroke-width="1" opacity=".35"/>`:""}`).join("");
-  svgEl.innerHTML=`${zone}<g class="lvgrid">${g}</g><g class="ax">${ax}</g>${lines}${dots}${lab}<line class="xh" id="lvX" x1="0" x2="0" y1="${padT}" y2="${H-padB}" style="display:none"/>`;
-  LV={x,y,padL,padR,W,H,ser,t1,t0,padT,padB};
+  svgEl.innerHTML=`${zone}<g class="lvgrid">${g}</g><g class="ax">${ax}</g>${lines}${dots}<line class="xh" id="lvX" x1="0" x2="0" y1="${padT}" y2="${H-padB}" style="display:none"/>`;
+  LV={x,y,xInv,rings,padL,padR,W,H,ser,t1,t0,padT,padB};
 }
 function lvMove(ev){
   if(!LV.ser)return;const r=svgEl.getBoundingClientRect(),mx=ev.clientX-r.left;
-  if(mx<LV.padL||mx>LV.W-LV.padR){lvLeave();return}
-  const t=LAUNCH+(mx-LV.padL)/(LV.W-LV.padL-LV.padR)*(LV.t1-LAUNCH);
+  if(mx<LV.padL||mx>LV.W-LV.padR+12){lvLeave();return}
+  const t=LV.xInv(Math.min(mx,LV.W-LV.padR));
   const xh=$("lvX");xh.setAttribute("x1",mx);xh.setAttribute("x2",mx);xh.style.display="";
+  // finish rings: show when that friend reaches level 60
+  const my=ev.clientY-r.top,hit=LV.rings.map(g=>({g,d:Math.hypot(g.x-mx,g.y-my)})).filter(o=>o.d<12).sort((a,b)=>a.d-b.d)[0];
+  if(hit){const g=hit.g,d=Math.round((g.eta-Date.now())/DAY);xh.style.display="none";
+    lvTip.innerHTML=`<b style="color:${col(g.f)}">${esc(first(g.f))} · level 60</b><div><span style="color:var(--muted);font-weight:600">Forecast</span><em class="num">~ ${esc(new Date(g.eta).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"}))}</em></div><div><span style="color:var(--muted);font-weight:600">In</span><em class="num">${d<14?d+" days":Math.round(d/7)+" weeks"}</em></div>`;
+    lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=Math.max(4,g.x+12+tw>r.width?g.x-12-tw:g.x+12)+"px";lvTip.style.top=(g.y+10)+"px";svgEl.style.cursor="pointer";return}
+  svgEl.style.cursor="";
   const fut=t>LV.t0;
   const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:fut?fcAt(s.f,t):lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>(b.lv??-1)-(a.lv??-1));
   lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:fut&&new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined})}${fut?` <span style="color:var(--muted);font:600 12px 'Alegreya Sans',sans-serif">forecast</span>`:""}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${o.lv==null?"–":fut?"~"+Math.floor(o.lv):Math.floor(o.lv)}</em></div>`).join("");
@@ -954,6 +992,8 @@ const lvRO=new ResizeObserver(drawLevels);lvRO.observe(svgEl);
 function renderLevels(){
   $("lvT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${lvSel.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
   $("lvT").classList.toggle("picked",lvSel.size>0);$("lvTx").disabled=!lvSel.size;
+  $("lvFc").setAttribute("aria-checked",String(lvFc));
+document.querySelector(".lvnote .fcn").hidden=!lvFc;
   drawLevels();
 }
 $("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(lvSel,b.dataset.s);store.set("ff-lv-sel",[...lvSel]);renderLevels()});
@@ -961,6 +1001,7 @@ $("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
  btn.addEventListener("click",e=>{e.stopPropagation();set(!box.classList.contains("on"))});
  document.addEventListener("click",e=>{if(!box.contains(e.target))set(false)});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")set(false)});}
+$("lvFc").addEventListener("click",()=>{lvFc=!lvFc;store.set("ff-lv-fc",lvFc);renderLevels()});
 $("lvTx").addEventListener("click",()=>{lvSel.clear();store.set("ff-lv-sel",[]);renderLevels()});
 
 // ---------- section navigation ----------
