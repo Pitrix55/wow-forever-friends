@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:01:10.698Z",
+ "updated": "2026-12-09T15:19:01.917Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -737,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T14:01:07.959Z",
+   "fetched": "2026-12-09T15:19:00.181Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1365,7 +1365,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T14:01:08.689Z",
+   "fetched": "2026-12-09T15:19:00.760Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2105,7 +2105,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T14:01:09.565Z",
+   "fetched": "2026-12-09T15:19:01.071Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2147,7 +2147,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 30,
-   "xp": 27932,
+   "xp": 30640,
    "xpMax": 47400,
    "race": "Undead",
    "cls": "Mage",
@@ -2168,7 +2168,7 @@
    "ilvl": 31.6,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796802869000,
+   "lastLogin": 1796829490000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2604,7 +2604,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 395,
+     "v": 397,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -2624,11 +2624,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2383,
+     "v": 2397,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2343,
+     "v": 2357,
      "g": "Combat"
     },
     "Critters killed": {
@@ -2636,7 +2636,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1654,
+     "v": 1669,
      "g": "Combat"
     },
     "Deaths": {
@@ -2759,7 +2759,7 @@
     "spellHit": 2,
     "manaRegen": 86,
     "armor": 386,
-    "defense": 145,
+    "defense": 146,
     "dodge": 4.7,
     "parry": 0,
     "block": 0,
@@ -2772,7 +2772,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T14:01:09.961Z",
+   "fetched": "2026-12-09T15:19:01.368Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2795,6 +2795,10 @@
     {
      "t": 1796802869000,
      "lv": 30.589
+    },
+    {
+     "t": 1796829490000,
+     "lv": 30.646
     }
    ]
   },
@@ -3571,7 +3575,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T14:01:10.697Z",
+   "fetched": "2026-12-09T15:19:01.916Z",
    "history": [
     {
      "d": "2026-12-08",
