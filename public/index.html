@@ -76,6 +76,7 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 <nav class="nav" aria-label="Sections"><div class="wrap" id="nav">
   <a href="#roadmap" data-go="roadmap">Roadmap</a>
   <a href="#party" data-go="party">The party</a>
+  <a href="#dungeons" data-go="dungeons">Dungeon finder</a>
   <a href="#leveling" data-go="leveling">Leveling over time</a>
   <a href="#statistics" data-go="statistics">Statistics</a>
   <a href="#chronicle" data-go="chronicle">Chronicle</a>
@@ -266,6 +267,41 @@ h2{font-size:30px}
 .lvnote em{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:6px;font-style:normal}
 @media(max-width:600px){.lvfig{height:300px}}
 </style>
+<style>
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px}
+.dgc{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:12px 14px 14px;position:relative;box-shadow:inset 0 1px 0 rgba(255,220,150,.05)}
+.dgc::before{content:"";position:absolute;left:14px;right:14px;top:0;height:2px;background:linear-gradient(90deg,var(--gold2),transparent)}
+.dgc h3{font:800 16px "Alegreya Sans",sans-serif;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.dgc h3 span{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.dgc h3 small{color:var(--muted);font-weight:500;white-space:nowrap}
+.dgc .new{font:800 10px "Alegreya Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:#1d1205;background:linear-gradient(180deg,#f3cf72,#b07d22);border-radius:999px;padding:1px 6px;align-self:center}
+.dgc .body{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:36px}
+.heads{display:flex;padding-left:9px}
+.heads.off{padding-left:7px}
+.heads.off .hd{width:28px;height:28px;margin-left:-7px;border-color:color-mix(in oklab,var(--muted) 70%,transparent)}
+.heads.off .hd img,.heads.off .hd em{filter:grayscale(1);opacity:.5}
+.heads.off .hd em{color:var(--muted)}
+.heads.off .hd:hover img,.heads.off .hd:focus-visible img{opacity:.85}
+.heads.off .hd .dtt{left:auto;right:-4px}
+.hd .dtt .ok{color:#5ccf6a;font-weight:800}
+.hd .dtt .no{color:#e5534b;font-weight:800}
+.hd{position:relative;width:34px;height:34px;margin-left:-9px;border-radius:50%;border:2px solid var(--c);background:var(--stone2);padding:0;cursor:pointer;box-shadow:0 0 0 2px var(--stone)}
+.hd img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.hd em{font:800 14px Cinzel,serif;color:var(--c);font-style:normal}
+.hd:hover,.hd:focus-visible{z-index:3;transform:translateY(-2px);outline:none;box-shadow:0 0 0 2px var(--stone),0 0 0 4px color-mix(in oklab,var(--c) 45%,transparent)}
+.hd .dtt{position:absolute;bottom:calc(100% + 8px);left:-4px;white-space:nowrap;padding:5px 9px;border-radius:7px;border:1px solid var(--gold2);background:var(--stone2);color:var(--ink);font:700 13px "Alegreya Sans",sans-serif;box-shadow:0 6px 16px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .12s}
+.hd .dtt b{color:var(--c)}.hd .dtt i{font-style:normal;color:var(--muted);font-weight:600}
+.hd:hover .dtt,.hd:focus-visible .dtt{opacity:1}
+.dempty{color:var(--muted);margin-top:12px}
+</style>
+<section class="band navt" id="dungeons" style="padding-top:0"><div class="wrap">
+  <h2>Dungeon finder</h2>
+  <p class="sub" style="margin-top:4px">Dungeons that at least two of you can run right now, by level range. Pick people to see only the dungeons they can all run.</p>
+  <div class="frame cmp" style="margin-top:14px">
+    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="dgT"></div><button class="rst" id="dgTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div></div>
+    <div class="dgrid" id="dgGrid"></div>
+  </div>
+</div></section>
 <section class="band navt" id="leveling" style="padding-top:0"><div class="wrap">
   <h2>Leveling over time</h2>
   <div class="frame lvc" style="margin-top:14px">
@@ -653,7 +689,7 @@ function render(d){
   $("updated").textContent=(d.source==="blizzard"?"Blizzard API":d.source||"data")+" · updated "+(ago(t)||"–");
   $("updated").style.setProperty("--dot",Date.now()-t<2*36e5?"#5fd35f":"#d9a33a");
   CH=Array.isArray(d.chronicle)?d.chronicle:[];
-  drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();renderLevels();
+  drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();renderLevels();renderDungeons();
   if(!render.done){render.done=1;fromHash()}else if(dlg.open)fromHash()
 }
 async function load(){
@@ -721,7 +757,7 @@ function openProfile(slug,push=true){
     <div class="weap">${WEAP.map(s=>slotHtml(by[s],s)).join("")}</div>
    </div>${sheetHtml(f)}</div>
    <div class="side">
-    ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="tt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
+    ${tal.length?`<section class="box"><h3>Talents ${wh?`<small><a href="${esc(wh)}" target="_blank" rel="noopener">Best build on Wowhead ↗</a></small>`:""}</h3>${tal.map(t=>`<div class="dtt"><span>${esc(t.name)}</span><span class="tb"><i style="width:${Math.min(100,t.points/51*100).toFixed(1)}%"></i></span><b class="num">${t.points}</b></div>`).join("")}</section>`:""}
     ${prof.length?`<section class="box"><h3>Professions</h3><div class="prof">${prof.map(x=>`<div class="pr${x.primary?"":" sec"}"><span>${esc(x.name)}</span><span class="pb"><i style="width:${x.max?Math.min(100,x.skill/x.max*100):0}%"></i></span><span class="num">${x.skill??"–"}${x.max?` / ${x.max}`:""}</span></div>`).join("")}</div></section>`:""}
     <section class="box"><h3>Dungeons cleared <small>${dun.length?`${dun.length} dungeons · ${fmt(dun.reduce((t,d)=>t+d.kills,0))} clears`:""}</small></h3>
      ${dun.length?`<div class="dg">${dun.map(d=>`<div class="dn" title="${esc(d.name)}: ${d.kills}× cleared"><div class="dt"><b>${esc(d.name)}</b><div>${d.bosses.length>1?d.bosses.map(b=>`<em>${esc(b.boss)}</em> ×${b.kills}`).join(" · "):(d.bosses[0]?`<em>${esc(d.bosses[0].boss)}</em>`:"")}</div></div><span class="cnt num"><small>×</small>${d.kills}</span></div>`).join("")}</div>`:`<p class="muted">No dungeon bosses killed yet.</p>`}
@@ -981,6 +1017,39 @@ function lvMove(ev){
 function lvLeave(){lvTip.style.display="none";const xh=$("lvX");if(xh)xh.style.display="none"}
 svgEl.addEventListener("pointermove",lvMove);svgEl.addEventListener("pointerleave",lvLeave);
 const lvRO=new ResizeObserver(drawLevels);lvRO.observe(svgEl);
+// dungeon level ranges: the nine new Forever dungeons exactly as Blizzard lists them
+// (worldofwarcraft.blizzard.com/en-us/news/24301455), the original ones with their Classic brackets.
+// The Stockade (inside Stormwind) is left out: the party is Horde. 4th value: 1 = new in Forever
+const DUNGEONS=[
+ ["Ragefire Chasm",13,18],["Hall of Thanes",13,18,1],["Ruins of Lordaeron",15,20,1],["Wailing Caverns",15,24],["The Deadmines",17,26],
+ ["Shadowfang Keep",20,30],["Blackfathom Deeps",24,32],["Excavation Site: Wetlands",24,29,1],["City of Dalaran",28,33,1],
+ ["Gnomeregan",29,38],["Razorfen Kraul",29,38],["Scarlet Monastery: Graveyard",30,38],["Scarlet Monastery: Library",33,41],
+ ["The Drowned City",35,40,1],["Scarlet Monastery: Armory",36,44],["Razorfen Downs",37,46],["Scarlet Monastery: Cathedral",38,46],
+ ["Krol'dok Stronghold",40,45,1],["Uldaman",41,51],["Zul'Farrak",44,54],["Maraudon",46,55],["Alcaz Prison",48,53,1],
+ ["The Temple of Atal'Hakkar",50,60],["Blackrock Depths",52,60],["Dire Maul: East",54,60],["Lower Blackrock Spire",55,60],
+ ["Blackmaw Hold",55,60,1],["Dire Maul: West",56,60],["Dire Maul: North",56,60],["Scholomance",58,60],["The Shaper's Terrace",58,60,1],
+ ["Stratholme: Live",58,60],["Stratholme: Dead",58,60],["Upper Blackrock Spire",59,60]];
+let dgSel=new Set(store.get("ff-dg-sel",[]));
+function renderDungeons(){
+  dgSel=new Set([...dgSel].filter(s=>F.some(f=>f.slug===s)));
+  $("dgT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${dgSel.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  $("dgT").classList.toggle("picked",dgSel.size>0);$("dgTx").disabled=!dgSel.size;
+  // a dungeon shows when two or more can go, and every picked friend is one of them
+  const rows=DUNGEONS.map(([name,lo,hi,isNew])=>({name,lo,hi,isNew,who:F.filter(f=>f.level>=lo&&f.level<=hi).sort((a,b)=>b.level-a.level)}))
+    .filter(d=>d.who.length>=2&&[...dgSel].every(s=>d.who.some(f=>f.slug===s))).sort((a,b)=>b.who.length-a.who.length||a.lo-b.lo);
+  const cleared=(f,n)=>(f.dungeons||[]).find(d=>d.name===n)?.kills||0;
+  const face=f=>f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`;
+  const pl=n=>n===1?"1 level":n+" levels";
+  $("dgGrid").innerHTML=rows.length?rows.map(d=>{const rest=F.filter(f=>!d.who.includes(f)).sort((a,b)=>b.level-a.level);
+    return `<div class="dgc">
+    <h3><span>${esc(d.name)}${d.isNew?`<em class="new">New</em>`:""}</span><small class="num">levels ${d.lo}–${d.hi}</small></h3>
+    <div class="body"><div class="heads">${d.who.map(f=>{const k=cleared(f,d.name);return `<button class="hd" type="button" style="--c:${col(f)}" data-slug="${esc(f.slug)}" aria-label="${esc(f.name)}, level ${f.level}, can go">${face(f)}<span class="dtt"><b>${esc(f.name)}</b> · ${f.level} <span class="ok">✓</span>${k?` <i>· cleared ${k}×</i>`:""}</span></button>`}).join("")}</div>
+    ${rest.length?`<div class="heads off">${rest.map(f=>{const why=f.level<d.lo?`${pl(d.lo-f.level)} under`:`${pl(f.level-d.hi)} over`;return `<button class="hd" type="button" style="--c:${col(f)}" data-slug="${esc(f.slug)}" aria-label="${esc(f.name)}, level ${f.level}, ${why}">${face(f)}<span class="dtt"><b>${esc(f.name)}</b> · ${f.level} <span class="no">✕</span> <i>(${why})</i></span></button>`}).join("")}</div>`:""}</div>
+  </div>`}).join(""):`<p class="dempty">${dgSel.size?"No dungeon fits everyone you picked plus at least one more friend right now.":"No dungeon fits two or more of you right now."}</p>`;
+}
+$("dgT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(dgSel,b.dataset.s);store.set("ff-dg-sel",[...dgSel]);renderDungeons()});
+$("dgTx").addEventListener("click",()=>{dgSel.clear();store.set("ff-dg-sel",[]);renderDungeons()});
+$("dgGrid").addEventListener("click",e=>{const b=e.target.closest(".hd");if(b)openProfile(b.dataset.slug)});
 function renderLevels(){
   $("lvT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${lvSel.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
   $("lvT").classList.toggle("picked",lvSel.size>0);$("lvTx").disabled=!lvSel.size;
