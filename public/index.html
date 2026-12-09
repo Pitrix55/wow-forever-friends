@@ -415,20 +415,32 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .ci .tip{top:calc(100% + 6px);left:0;display:block;white-space:normal;font-weight:400;text-align:left}
 .ci .tip>span{display:block}.ci .tip>.ty{display:flex}
 .ci:is(:hover,:focus-visible) .tip{opacity:1;visibility:visible;transform:none}
+/* pick-filters: nothing picked = everything shown, all chips look neutral; picked chips glow, the rest dim */
+.fl{display:flex;align-items:flex-start;gap:8px}
+.pk button[aria-pressed=false]{opacity:1;box-shadow:none}
+.pk.picked button[aria-pressed=false]{opacity:.45}
+.rst{flex:none;width:44px;height:44px;border-radius:6px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font-size:16px;cursor:pointer}
+.rst:disabled{opacity:.3;cursor:default}
+.rst:not(:disabled):hover{box-shadow:0 0 10px color-mix(in oklab,var(--gold) 45%,transparent)}
+.ev button.tag{border:0;cursor:pointer;font-family:inherit}
+.ev button.tag:hover{filter:brightness(1.12);box-shadow:0 0 0 1px var(--tc)}
+.ev .evp{display:block;border-radius:50%}
+.ev .evp:hover .ring,.ev .evp:focus-visible .ring{box-shadow:0 0 0 2px var(--c),0 0 10px var(--c)}
 .ty-t button{display:inline-flex;align-items:center;gap:6px}
 .ty-t button i{width:10px;height:10px;border-radius:3px;background:var(--tc)}
 .ty-t button[aria-pressed=true]{background:color-mix(in oklab,var(--tc) 22%,var(--btn2));color:var(--ink);border-color:var(--tc);font-weight:700}
-.ty-t button[aria-pressed=false]{opacity:.55}
+
 :root[data-theme=light] .ev p .evw{color:color-mix(in oklab,var(--c) 62%,#000)}
 .tag{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:4px;font:800 11px/1.6 "Alegreya Sans",sans-serif;letter-spacing:.02em;vertical-align:1px;color:#1d1205;background:var(--tc)}
 .ev .ii{width:30px;height:30px;border-radius:5px;border:2px solid var(--qc);background:var(--well) center/cover no-repeat}
 .more{margin-top:12px;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--ink);cursor:pointer}
-@media(max-width:600px){.ev{grid-template-columns:5.6em 28px minmax(0,1fr);grid-template-rows:auto auto;gap:2px 8px}.ev time{grid-column:1;grid-row:1}.ev .tag{grid-column:1;grid-row:2;min-width:5.4em;font-size:10px;padding:0 4px}.ev .ring{grid-column:2;grid-row:1/3}.ev p{grid-column:3;grid-row:1/3}.ci .tip{left:auto;right:-40px}.ev .ring{width:28px;height:28px}.ev p{font-size:14px}}
+@media(max-width:600px){.ev{grid-template-columns:5.6em 28px minmax(0,1fr);grid-template-rows:auto auto;gap:2px 8px}.ev time{grid-column:1;grid-row:1}.ev .tag{grid-column:1;grid-row:2;min-width:5.4em;font-size:10px;padding:0 4px}.ev .evp{grid-column:2;grid-row:1/3}.ev p{grid-column:3;grid-row:1/3}.ci .tip{left:auto;right:-40px}.ev .ring{width:28px;height:28px}.ev p{font-size:14px}}
 </style>
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2>Chronicle</h2>
   <div class="frame chron" style="margin-top:14px">
-    <div class="ctl"><div><span class="lab">Friends</span><div class="seg who-t" id="chT"></div></div><div><span class="lab">Events</span><div class="seg ty-t" id="chY"></div></div></div>
+    <div class="ctl"><div><span class="lab">Friends</span><div class="fl"><div class="seg who-t pk" id="chT"></div><button class="rst" id="chTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div>
+      <div><span class="lab">Events</span><div class="fl"><div class="seg ty-t pk" id="chY"></div><button class="rst" id="chYx" type="button" aria-label="Show all events" title="Show all events" disabled>✕</button></div></div></div>
     <div id="chList"></div>
   </div>
 </div></section>
@@ -704,7 +716,10 @@ const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h.incl
 window.addEventListener("hashchange",fromHash);
 
 // ---------- chronicle ----------
-let CH=[],chHidden=new Set(store.get("ff-ch-hidden",[])),chTypes=new Set(store.get("ff-ch-types",[])),chShow=30;
+// filters: the set holds what is picked; an empty set means "show everything"
+let CH=[],chSelF=new Set(store.get("ff-ch-self",[])),chSelY=new Set(store.get("ff-ch-sely",[])),chShow=30;
+const chSave=()=>{store.set("ff-ch-self",[...chSelF]);store.set("ff-ch-sely",[...chSelY])};
+const pickToggle=(set,k)=>{set.has(k)?set.delete(k):set.add(k)};
 const TAGS={level:["Level up","#f0c75a"],dungeon:["Dungeon","#c49bff"],rep:["Reputation","#6fd18a"],item:["Loot","#7fb5ff"],prof:["Profession","#5fd0c4"],guild:["Guild","#9fd36f"]};
 const dayKey=t=>{const d=new Date(t);return d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate()};
 const dayLabel=t=>{const d=new Date(t),n=new Date(),y=new Date(Date.now()-DAY);if(dayKey(t)===dayKey(n))return"Today";if(dayKey(t)===dayKey(y))return"Yesterday";
@@ -728,26 +743,31 @@ function evText(e,f){
   }
 }
 function renderChronicle(){
-  $("chT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${!chHidden.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
-  $("chY").innerHTML=Object.entries(TAGS).map(([k,[l,c]])=>`<button data-y="${k}" style="--tc:${c}" aria-pressed="${!chTypes.has(k)}"><i></i>${l}</button>`).join("");
+  $("chT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${chSelF.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  $("chY").innerHTML=Object.entries(TAGS).map(([k,[l,c]])=>`<button data-y="${k}" style="--tc:${c}" aria-pressed="${chSelY.has(k)}"><i></i>${l}</button>`).join("");
+  $("chT").classList.toggle("picked",chSelF.size>0);$("chY").classList.toggle("picked",chSelY.size>0);
+  $("chTx").disabled=!chSelF.size;$("chYx").disabled=!chSelY.size;
   const by=Object.fromEntries(F.map(f=>[f.slug,f]));
-  const list=CH.filter(e=>by[e.slug]&&!chHidden.has(e.slug)&&TAGS[e.type]&&!chTypes.has(e.type));
+  const list=CH.filter(e=>by[e.slug]&&TAGS[e.type]&&(!chSelF.size||chSelF.has(e.slug))&&(!chSelY.size||chSelY.has(e.type)));
   if(!CH.length){$("chList").innerHTML=`<p class="muted">The chronicle fills up as you play. After each refresh, level-ups, dungeon clears, new reputation standings, rare and epic gear and profession progress appear here.</p>`;return}
   if(!list.length){$("chList").innerHTML=`<p class="muted">Nothing here for the friends and events you picked.</p>`;return}
   let html="",last="";
   for(const e of list.slice(0,chShow)){
     const k=dayKey(e.t);if(k!==last){html+=`<div class="day">${esc(dayLabel(e.t))}</div>`;last=k}
     const f=by[e.slug],[tag,tc]=TAGS[e.type];
-    html+=`<div class="ev" style="--c:${col(f)}"><time datetime="${new Date(e.t).toISOString()}">${hhmm(e.t)}</time><span class="tag" style="--tc:${tc}">${tag}</span>${pic(f,"ring")}
+    html+=`<div class="ev" style="--c:${col(f)}"><time datetime="${new Date(e.t).toISOString()}">${hhmm(e.t)}</time><button class="tag" type="button" data-only="${esc(e.type)}" style="--tc:${tc}" title="Show only ${esc(tag)}">${tag}</button><a class="evp" href="#${esc(f.slug)}" aria-label="${esc(f.name)}">${pic(f,"ring")}</a>
       <p><a class="evw" href="#${esc(f.slug)}">${esc(first(f))}</a> ${evText(e,f)}</p></div>`;
   }
   if(list.length>chShow)html+=`<button class="more" id="chMore" type="button">Show older (${list.length-chShow} more)</button>`;
   $("chList").innerHTML=html;
 }
-$("chT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;chHidden.has(s)?chHidden.delete(s):chHidden.add(s);store.set("ff-ch-hidden",[...chHidden]);renderChronicle()});
-$("chY").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const y=b.dataset.y;chTypes.has(y)?chTypes.delete(y):chTypes.add(y);store.set("ff-ch-types",[...chTypes]);renderChronicle()});
+$("chT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(chSelF,b.dataset.s);chSave();renderChronicle()});
+$("chTx").addEventListener("click",()=>{chSelF.clear();chSave();renderChronicle()});
+$("chYx").addEventListener("click",()=>{chSelY.clear();chSave();renderChronicle()});
+$("chY").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(chSelY,b.dataset.y);chSave();renderChronicle()});
 $("chList").addEventListener("click",e=>{if(e.target.id==="chMore"){chShow+=30;renderChronicle();return}
-  const n=e.target.closest(".evw");if(n){e.preventDefault();openProfile(n.getAttribute("href").slice(1))}});
+  const t=e.target.closest("[data-only]");if(t){chSelY=new Set([t.dataset.only]);chSave();renderChronicle();$("chY").scrollIntoView({block:"nearest",behavior:"smooth"});return}
+  const n=e.target.closest(".evw,.evp");if(n){e.preventDefault();openProfile(n.getAttribute("href").slice(1))}});
 
 // ---------- leveling over time ----------
 const LAUNCH=Date.UTC(2026,10,4,0,0);  // WoW Forever launch day: everyone starts at level 1 here
