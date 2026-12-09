@@ -860,7 +860,10 @@ $("lvTx").addEventListener("click",()=>{lvSel.clear();store.set("ff-lv-sel",[]);
 // ---------- section navigation ----------
 // links scroll without touching the URL hash (the hash opens character profiles)
 $("nav").addEventListener("click",e=>{const a=e.target.closest("a[data-go]");if(!a)return;e.preventDefault();
-  $(a.dataset.go).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})});
+  const el=$(a.dataset.go),y0=scrollY;
+  el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});
+  // some browsers skip smooth scrolling (e.g. a window without focus): jump if nothing moved
+  setTimeout(()=>{if(scrollY===y0&&Math.abs(el.getBoundingClientRect().top-64)>8)el.scrollIntoView({block:"start"})},250)});
 {const links=[...document.querySelectorAll("#nav a")],secs=links.map(a=>$(a.dataset.go));
  const mark=()=>{const y=64+window.innerHeight*0.25;let cur=null;for(const s of secs)if(s.getBoundingClientRect().top<=y)cur=s.id;
    if(window.innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
