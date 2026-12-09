@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-09T16:01:09.143Z",
+ "updated": "2026-12-09T16:45:52.970Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 32,
-   "xp": 53506,
-   "xpMax": 54500,
+   "level": 33,
+   "xp": 5388,
+   "xpMax": 58600,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 22
+     "points": 23
     },
     {
      "name": "Arcane",
@@ -28,7 +28,7 @@
    "ilvl": 31.1,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1796755493000,
+   "lastLogin": 1796834414000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -395,13 +395,6 @@
      "tier": 3,
      "value": 300,
      "max": 3000
-    },
-    {
-     "name": "Darkspear Raiders",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
     }
    ],
    "dungeons": [
@@ -494,7 +487,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 209,
+     "skill": 212,
      "max": 225,
      "primary": true
     },
@@ -545,11 +538,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 410,
+     "v": 412,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 231,
+     "v": 233,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -577,11 +570,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3613,
+     "v": 3673,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3524,
+     "v": 3584,
      "g": "Combat"
     },
     "Critters killed": {
@@ -593,7 +586,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1658,
+     "v": 1693,
      "g": "Combat"
     },
     "Deaths": {
@@ -645,11 +638,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 962,
+     "v": 987,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2535,
+     "v": 2586,
      "g": "Attributes"
     },
     "Strength": {
@@ -657,7 +650,7 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 31,
+     "v": 32,
      "g": "Attributes"
     },
     "Stamina": {
@@ -665,15 +658,15 @@
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 143,
+     "v": 145,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 96,
+     "v": 98,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 393,
+     "v": 395,
      "g": "Attributes"
     },
     "Attack power": {
@@ -686,46 +679,46 @@
     }
    },
    "sheet": {
-    "health": 962,
-    "power": 2535,
+    "health": 987,
+    "power": 2586,
     "powerType": "Mana",
     "strength": {
      "base": 27,
      "value": 28
     },
     "agility": {
-     "base": 23,
-     "value": 31
+     "base": 24,
+     "value": 32
     },
     "stamina": {
      "base": 33,
      "value": 54
     },
     "intellect": {
-     "base": 64,
-     "value": 143
+     "base": 66,
+     "value": 145
     },
     "spirit": {
-     "base": 67,
-     "value": 96
+     "base": 69,
+     "value": 98
     },
     "attackPower": 18,
     "mhMin": 38.7,
     "mhMax": 56.7,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 2.1,
+    "meleeCrit": 1.9,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.3,
+    "rangedCrit": 5.2,
     "spellPower": 67,
     "healing": 74,
     "spellCrit": 5.1,
     "spellHit": 0,
-    "manaRegen": 91,
-    "armor": 393,
-    "defense": 152,
-    "dodge": 5,
+    "manaRegen": 92,
+    "armor": 395,
+    "defense": 155,
+    "dodge": 4.9,
     "parry": 0,
     "block": 0,
     "res": {
@@ -737,11 +730,15 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T16:01:06.926Z",
+   "fetched": "2026-12-09T16:45:50.739Z",
    "history": [
     {
      "d": "2026-12-08",
      "level": 32
+    },
+    {
+     "d": "2026-12-09",
+     "level": 33
     }
    ],
    "milestones": [
@@ -760,6 +757,10 @@
     {
      "t": 1796755493000,
      "lv": 32.982
+    },
+    {
+     "t": 1796834414000,
+     "lv": 33.092
     }
    ]
   },
@@ -1365,7 +1366,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T16:01:07.619Z",
+   "fetched": "2026-12-09T16:45:51.465Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2105,7 +2106,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T16:01:08.039Z",
+   "fetched": "2026-12-09T16:45:51.880Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2772,7 +2773,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T16:01:08.461Z",
+   "fetched": "2026-12-09T16:45:52.269Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3575,7 +3576,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T16:01:09.142Z",
+   "fetched": "2026-12-09T16:45:52.969Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3764,6 +3765,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796834414000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 33
+  },
   {
    "t": 1796822845000,
    "slug": "rup-rechtik",
