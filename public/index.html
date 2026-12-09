@@ -1036,7 +1036,7 @@ function renderDungeons(){
   $("dgT").classList.toggle("picked",dgSel.size>0);$("dgTx").disabled=!dgSel.size;
   // a dungeon shows when two or more can go, and every picked friend is one of them
   const rows=DUNGEONS.map(([name,lo,hi,isNew])=>({name,lo,hi,isNew,who:F.filter(f=>f.level>=lo&&f.level<=hi).sort((a,b)=>b.level-a.level)}))
-    .filter(d=>d.who.length>=2&&[...dgSel].every(s=>d.who.some(f=>f.slug===s))).sort((a,b)=>b.who.length-a.who.length||a.lo-b.lo);
+    .filter(d=>d.who.length>=2&&[...dgSel].every(s=>d.who.some(f=>f.slug===s))).sort((a,b)=>a.lo-b.lo||a.hi-b.hi);
   const cleared=(f,n)=>(f.dungeons||[]).find(d=>d.name===n)?.kills||0;
   const face=f=>f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`;
   const pl=n=>n===1?"1 level":n+" levels";
