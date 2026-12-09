@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:15:38.236Z",
+ "updated": "2026-12-09T08:01:07.306Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -737,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T07:15:34.462Z",
+   "fetched": "2026-12-09T08:01:05.210Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1365,7 +1365,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T07:15:34.967Z",
+   "fetched": "2026-12-09T08:01:05.968Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2081,7 +2081,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T07:15:35.237Z",
+   "fetched": "2026-12-09T08:01:06.304Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2111,7 +2111,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 30,
-   "xp": 26316,
+   "xp": 27932,
    "xpMax": 47400,
    "race": "Undead",
    "cls": "Mage",
@@ -2132,7 +2132,7 @@
    "ilvl": 31.6,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796799866000,
+   "lastLogin": 1796802869000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2568,11 +2568,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 392,
+     "v": 395,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 247,
+     "v": 249,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2588,11 +2588,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2366,
+     "v": 2383,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2326,
+     "v": 2343,
      "g": "Combat"
     },
     "Critters killed": {
@@ -2600,7 +2600,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1638,
+     "v": 1654,
      "g": "Combat"
     },
     "Deaths": {
@@ -2716,7 +2716,7 @@
     "meleeCrit": 1.6,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.6,
+    "rangedCrit": 4.7,
     "spellPower": 74,
     "healing": 77,
     "spellCrit": 4.8,
@@ -2736,7 +2736,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T07:15:37.761Z",
+   "fetched": "2026-12-09T08:01:06.621Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2755,6 +2755,10 @@
     {
      "t": 1796670649000,
      "lv": 30.555
+    },
+    {
+     "t": 1796802869000,
+     "lv": 30.589
     }
    ]
   },
@@ -3531,7 +3535,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T07:15:38.235Z",
+   "fetched": "2026-12-09T08:01:07.306Z",
    "history": [
     {
      "d": "2026-12-08",
