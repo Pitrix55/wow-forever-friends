@@ -74,6 +74,27 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 </div></header>
 
 <style>
+/* sticky section navigation */
+.nav{position:sticky;top:0;z-index:40;background:color-mix(in oklab,var(--bg) 82%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--gold2);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.nav{padding:0 max(4vw,14px)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav a:first-child{padding-left:0}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;font:800 15px Cinzel,serif;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;transition:color .15s,border-color .15s}
+.nav a:hover{color:var(--ink)}
+.nav a.on{color:var(--gold);border-bottom-color:var(--gold)}
+.nav a:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.navt{scroll-margin-top:64px}
+@media(max-width:600px){.nav a{padding:0 10px;font-size:14px;min-height:44px}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="wrap" id="nav">
+  <a href="#party" data-go="party">The party</a>
+  <a href="#leveling" data-go="leveling">Leveling over time</a>
+  <a href="#statistics" data-go="statistics">Statistics</a>
+  <a href="#chronicle" data-go="chronicle">Chronicle</a>
+</div></nav>
+
+<style>
 .road{margin-top:18px;padding:22px clamp(14px,3vw,30px) 16px}
 .track{position:relative;height:250px}
 .lane{position:absolute;left:0;right:0;bottom:34px;height:16px;border-radius:8px;background:var(--well);box-shadow:inset 0 2px 4px rgba(0,0,0,.6),0 0 0 1px var(--gold2)}
@@ -153,7 +174,7 @@ h2{font-size:30px}
 .pr .num{text-align:right;color:var(--muted)}
 .warn{font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding-left:8px}
 </style>
-<main class="band" style="padding-top:0"><div class="wrap">
+<main class="band navt" id="party" style="padding-top:0"><div class="wrap">
   <div class="rhead">
     <h2>The party</h2>
     <div class="seg" id="sort" role="group" aria-label="Sort by">
@@ -221,7 +242,7 @@ h2{font-size:30px}
 .lvnote em{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:6px;font-style:normal}
 @media(max-width:600px){.lvfig{height:300px}}
 </style>
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band navt" id="leveling" style="padding-top:0"><div class="wrap">
   <h2>Leveling over time</h2>
   <div class="frame lvc" style="margin-top:14px">
     <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div></div>
@@ -230,8 +251,8 @@ h2{font-size:30px}
   </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap">
-  <h2>Hall of fame &amp; shame</h2>
+<section class="band navt" id="statistics" style="padding-top:0"><div class="wrap">
+  <h2>Statistics</h2>
   <div class="fame" id="fame"></div>
   <div class="frame cmp">
     <div class="ctl">
@@ -436,7 +457,7 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .more{margin-top:12px;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--ink);cursor:pointer}
 @media(max-width:600px){.ev{grid-template-columns:5.6em 28px minmax(0,1fr);grid-template-rows:auto auto;gap:2px 8px}.ev time{grid-column:1;grid-row:1}.ev .tag{grid-column:1;grid-row:2;min-width:5.4em;font-size:10px;padding:0 4px}.ev .evp{grid-column:2;grid-row:1/3}.ev p{grid-column:3;grid-row:1/3}.ci .tip{left:auto;right:-40px}.ev .ring{width:28px;height:28px}.ev p{font-size:14px}}
 </style>
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band navt" id="chronicle" style="padding-top:0"><div class="wrap">
   <h2>Chronicle</h2>
   <div class="frame chron" style="margin-top:14px">
     <div class="ctl"><div><span class="lab">Friends</span><div class="fl"><div class="seg who-t pk" id="chT"></div><button class="rst" id="chTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div>
@@ -835,6 +856,16 @@ function renderLevels(){
 }
 $("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(lvSel,b.dataset.s);store.set("ff-lv-sel",[...lvSel]);renderLevels()});
 $("lvTx").addEventListener("click",()=>{lvSel.clear();store.set("ff-lv-sel",[]);renderLevels()});
+
+// ---------- section navigation ----------
+// links scroll without touching the URL hash (the hash opens character profiles)
+$("nav").addEventListener("click",e=>{const a=e.target.closest("a[data-go]");if(!a)return;e.preventDefault();
+  $(a.dataset.go).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})});
+{const links=[...document.querySelectorAll("#nav a")],secs=links.map(a=>$(a.dataset.go));
+ const mark=()=>{const y=64+window.innerHeight*0.25;let cur=null;for(const s of secs)if(s.getBoundingClientRect().top<=y)cur=s.id;
+   if(window.innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
+   links.forEach(a=>{const on=a.dataset.go===cur;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")})};
+ addEventListener("scroll",mark,{passive:true});addEventListener("resize",mark);mark();}
 $("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=t;store.set("ff-theme",t)});
 $("sort").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;key=b.dataset.k;store.set("ff-sort",key);renderCards()});
 $("catT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;store.set("ff-cat",cat);renderCompare()});
