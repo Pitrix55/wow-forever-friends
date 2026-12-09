@@ -88,6 +88,7 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 @media(max-width:600px){.nav a{padding:0 10px;font-size:14px;min-height:44px}}
 </style>
 <nav class="nav" aria-label="Sections"><div class="wrap" id="nav">
+  <a href="#roadmap" data-go="roadmap">Roadmap</a>
   <a href="#party" data-go="party">The party</a>
   <a href="#leveling" data-go="leveling">Leveling over time</a>
   <a href="#statistics" data-go="statistics">Statistics</a>
@@ -95,7 +96,16 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 </div></nav>
 
 <style>
-.road{margin-top:18px;padding:22px clamp(14px,3vw,30px) 16px}
+.road{position:relative;margin-top:18px;padding:22px clamp(14px,3vw,30px) 16px}
+.rtip{position:absolute;z-index:60;width:280px;padding:10px 12px;border-radius:8px;border:1px solid var(--c,var(--gold2));background:var(--stone2);box-shadow:0 10px 26px rgba(0,0,0,.4);font-size:14px;line-height:1.4;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+.rtip.on{opacity:1;transform:none}
+.rtip b{display:block;font:800 15px Cinzel,serif;color:var(--c);margin-bottom:4px}
+:root[data-theme=light] .rtip b{color:color-mix(in oklab,var(--c) 62%,#000)}
+.rtip .kv{display:flex;justify-content:space-between;gap:10px}
+.rtip .kv span{color:var(--muted);white-space:nowrap}
+.rtip .kv em{font-style:normal;font-weight:800}
+.rtip .eta em{color:var(--gold)}
+.rtip small{display:block;margin-top:6px;color:var(--muted);font-size:12px}
 .track{position:relative;height:250px}
 .lane{position:absolute;left:0;right:0;bottom:34px;height:16px;border-radius:8px;background:var(--well);box-shadow:inset 0 2px 4px rgba(0,0,0,.6),0 0 0 1px var(--gold2)}
 .lane i{position:absolute;inset:3px auto 3px 3px;border-radius:6px;background:linear-gradient(180deg,var(--xp2),var(--xp1));box-shadow:0 0 10px var(--xp1)}
@@ -116,9 +126,11 @@ h1{font-size:clamp(30px,5vw,50px);background:linear-gradient(180deg,var(--title1
 .cap{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:8px;flex-wrap:wrap;gap:6px}
 @media(max-width:600px){.track{height:280px}.pin .flag{font-size:13px}}
 </style>
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band navt" id="roadmap" style="padding-top:clamp(18px,2.5vw,28px)"><div class="wrap">
+  <h2>Roadmap</h2>
   <div class="frame road">
     <div class="track" id="track"><div class="lane"><i id="lanefill"></i></div></div>
+    <div class="rtip" id="rTip" role="tooltip"></div>
     <div class="cap"><span>The road to 60</span><span id="gap"></span></div>
   </div>
 </div></section>
@@ -228,8 +240,28 @@ h2{font-size:30px}
 .lvfig .ms{fill:var(--c);stroke:var(--stone);stroke-width:2}
 .lvfig .end{fill:var(--c);stroke:var(--stone);stroke-width:2}
 .lvfig .lvlab{font:800 13px "Alegreya Sans",sans-serif;fill:var(--c)}
+@media(max-width:600px){.lvfig .lvlab{font-size:11.5px}}
 :root[data-theme=light] .lvfig .lvlab{fill:color-mix(in oklab,var(--c) 62%,#000)}
 .lvfig .xh{stroke:var(--gold);stroke-width:1;stroke-dasharray:3 3}
+.lvfig .fcz{fill:var(--muted);opacity:.09}
+.lvfig .today{stroke:var(--muted);stroke-width:1;opacity:.6}
+.lvfig .fct{fill:var(--muted);font:700 11px "Alegreya Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.lvfig .ln.fc{stroke-dasharray:2 5;opacity:.6}
+.lvfig .ln.fc60{stroke-dasharray:2 5;opacity:.25}
+.lvfig .eta{fill:var(--stone);stroke:var(--c);stroke-width:2}
+.lvc{position:relative}
+.lvc .ctl{align-items:center}
+.lvc .ctl{padding-right:190px}
+.lvinfo{position:absolute;top:16px;right:16px;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--gold2);background:linear-gradient(180deg,var(--btn1),var(--btn2));color:var(--gold);font:700 14px "Alegreya Sans",sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.lvinfo svg{width:16px;height:16px}
+@media(max-width:600px){.lvc .ctl{padding-right:0;padding-top:40px}}
+.lvinfo:hover,.lvinfo[aria-expanded=true]{box-shadow:0 0 0 3px color-mix(in oklab,var(--gold) 25%,transparent);border-color:var(--gold)}
+.lvhow{position:absolute;z-index:20;top:56px;right:16px;width:min(440px,calc(100% - 32px));padding:14px 16px;border-radius:10px;border:1px solid var(--gold2);background:var(--stone2);box-shadow:0 12px 30px rgba(0,0,0,.45);font-size:14px;line-height:1.45;display:none}
+.lvhow.on{display:block}
+.lvhow h3{margin:0 0 6px;font:800 15px Cinzel,serif;color:var(--gold)}
+.lvhow ol{margin:6px 0 8px;padding-left:20px}.lvhow li{margin:3px 0}
+.lvhow p{margin:6px 0 0;color:var(--muted);font-size:13px}
+.lvhow table{border-collapse:collapse;margin:4px 0 2px;font-size:13px}.lvhow td,.lvhow th{padding:1px 10px 1px 0;text-align:right}.lvhow th{color:var(--muted);font-weight:600}
 .lvtip{position:absolute;z-index:5;pointer-events:none;min-width:150px;padding:8px 10px;border-radius:8px;border:1px solid var(--gold2);background:var(--stone2);box-shadow:0 8px 22px rgba(0,0,0,.35);font-size:13px;display:none}
 .lvtip b{display:block;font:800 13px Cinzel,serif;color:var(--gold);margin-bottom:3px}
 .lvtip div{display:flex;justify-content:space-between;gap:12px}
@@ -239,15 +271,26 @@ h2{font-size:30px}
 .lvnote{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13px;color:var(--muted)}
 .lvnote i{display:inline-block;width:26px;height:0;border-top:2.5px solid var(--muted);vertical-align:middle;margin-right:6px}
 .lvnote i.d{border-top-style:dashed}
+.lvnote i.f{border-top-style:dotted;opacity:.8}
 .lvnote em{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:6px;font-style:normal}
 @media(max-width:600px){.lvfig{height:300px}}
 </style>
 <section class="band navt" id="leveling" style="padding-top:0"><div class="wrap">
   <h2>Leveling over time</h2>
   <div class="frame lvc" style="margin-top:14px">
-    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div></div>
+    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div><button class="lvinfo" id="lvInfo" type="button" aria-expanded="false" aria-controls="lvHow" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg>How is it calculated?</button></div>
+    <div class="lvhow" id="lvHow" role="dialog" aria-label="How the forecast works">
+      <h3>How the forecast works</h3>
+      <ol>
+        <li><b>Effort per level.</b> XP needed for the level divided by the XP of one kill at that level (45 + 5 × level, the classic formula). Higher levels need more XP, but every kill and quest also gives more, so a level takes roughly this many kills:
+          <table><tr><th>Level</th><td>10</td><td>20</td><td>35</td><td>45</td><td>59</td></tr><tr><th>≈ kills</th><td>80</td><td>160</td><td>305</td><td>435</td><td>617</td></tr></table></li>
+        <li><b>Recent pace.</b> How much of that effort the character got through in the last 14 days, per day.</li>
+        <li><b>Forecast.</b> The effort left to level 60, divided by that pace. The dotted lines in the grey area follow it.</li>
+      </ol>
+      <p>Assumes the same amount of play as in the last 14 days. Rested XP and changes in play time are not included. Levels before 8 Dec are partly reconstructed, so the forecast gets better as the page tracks more.</p>
+    </div>
     <div class="lvfig" id="lvFig"><svg id="lvSvg" role="img" aria-label="Level of each friend over time"></svg><div class="lvtip" id="lvTip"></div></div>
-    <div class="lvnote"><span><i></i>tracked by this page</span><span><i class="d"></i>reconstructed (from launch day and achievements)</span><span><em></em>exact milestone (e.g. level 25)</span></div>
+    <div class="lvnote"><span><i></i>tracked by this page</span><span><i class="d"></i>reconstructed (from launch day and achievements)</span><span><em></em>exact milestone (e.g. level 25)</span><span><i class="f"></i>forecast to level 60</span></div>
   </div>
 </div></section>
 
@@ -508,11 +551,51 @@ function drawRoad(byLvl){
   // spread the labels over the whole height of the box (about half a label of space between them)
   const LH=32,n=byLvl.length;STEP=n>1?Math.max(LH+4,Math.floor((track.clientHeight-42-20-LH-6)/(n-1))):0;
   let html="";for(const t of [1,10,20,30,40,50,60])html+=`<span class="tick" style="left:${pct(t)}%">${t}</span>`;
-  html+=byLvl.map((f,i)=>`<div class="pin" style="--c:${col(f)};left:0%;z-index:${20-i}" data-l="${pct(f.level+prog(f))}"><span class="flag" tabindex="0">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`}${esc(first(f))} <b>${f.level}</b></span><span class="pole" style="height:${20+i*STEP}px"></span><span class="dot"></span></div>`).join("");
+  html+=byLvl.map((f,i)=>`<div class="pin" data-slug="${esc(f.slug)}" style="--c:${col(f)};left:0%;z-index:${20-i}" data-l="${pct(f.level+prog(f))}"><span class="flag" tabindex="0">${f.avatar?`<img src="${esc(f.avatar)}" alt="">`:`<em>${esc(f.name[0])}</em>`}${esc(first(f))} <b>${f.level}</b></span><span class="pole" style="height:${20+i*STEP}px"></span><span class="dot"></span></div>`).join("");
   track.insertAdjacentHTML("beforeend",html);
   setTimeout(()=>{track.querySelectorAll(".pin").forEach(p=>p.style.left=p.dataset.l+"%");$("lanefill").style.width=`calc(${pct(byLvl[0].level+prog(byLvl[0]))}% - 3px)`},60);
   setTimeout(clampFlags,1100);
 }
+// ---- roadmap tooltip: weekly progress and an estimate for level 60 ----
+const XPN=[0,400,900,1400,2100,2800,3600,4500,5400,6500,7600,8800,10100,11400,12900,14400,16000,17700,19400,21300,23200,25200,27300,29400,31700,34000,36400,38900,41400,44300,47400,50800,54500,58600,62800,67100,71600,76100,80800,85700,90700,95800,101000,106300,111800,117500,123200,129100,135100,141200,147500,153900,160400,167100,173900,180800,187900,195000,202300,209800];
+const CUM=[0,0];for(let l=1;l<60;l++)CUM[l+1]=CUM[l]+XPN[l];
+// "Effort" per level: XP needed divided by the XP of one same-level kill (45 + 5 x level, classic formula).
+// Kills and quests give more XP as you level, so time per level grows much more slowly than XP per level.
+const CE=[0,0];for(let l=1;l<60;l++)CE[l+1]=CE[l]+XPN[l]/(45+5*l);
+const lv2eff=lv=>{const l=Math.min(60,Math.floor(lv));return l>=60?CE[60]:CE[l]+(lv-l)*XPN[l]/(45+5*l)};
+function pace(f){
+  const now=Date.now(),pts=lvSeries(f),lvNow=f.level+prog(f);
+  const lv14=lvAt(pts,now-14*DAY),week=Math.max(0,lvNow-lv14);
+  // effort per day over the last 14 days (see lv2eff), projected over the effort still needed for level 60
+  const effDay=(lv2eff(lvNow)-lv2eff(lv14))/14;
+  const left=CE[60]-lv2eff(lvNow),days=effDay>0?left/effDay:null;
+  return {lvNow,week,days,eta:days!=null?now+days*DAY:null};
+}
+function showRoadTip(pin){
+  const f=F.find(x=>x.slug===pin.dataset.slug);if(!f)return;const tip=$("rTip"),p=pace(f);
+  const when=p.eta?new Date(p.eta).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:new Date(p.eta).getFullYear()!==new Date().getFullYear()?"numeric":undefined}):null;
+  const wk=p.days!=null?Math.round(p.days/7):null;
+  tip.style.setProperty("--c",col(f));
+  tip.innerHTML=`<b>${esc(first(f))} · level ${f.level} <span class="num" style="font:600 13px 'Alegreya Sans',sans-serif;color:var(--muted)">${Math.floor(prog(f)*100)}%</span></b>
+   <div class="kv"><span>Last 14 days</span><em class="num">+${p.week.toFixed(1)} levels</em></div>
+   <div class="kv eta"><span>Level 60</span><em>${f.level>=60?"reached":p.eta?`~ ${esc(when)}${wk!=null?` <span style="color:var(--muted);font-weight:600">(${wk<1?"under a week":wk===1?"1 week":wk+" weeks"})</span>`:""}`:"no progress lately"}</em></div>
+   <small>Estimate from the last 14 days of play, allowing for more XP per kill and quest at higher levels.</small>`;
+  const road=tip.parentElement.getBoundingClientRect(),fl=pin.querySelector(".flag").getBoundingClientRect(),tw=tip.offsetWidth;
+  let x=fl.right-road.left+10;if(x+tw>road.width-8)x=fl.left-road.left-tw-10;if(x<8)x=8;
+  // keep the whole tooltip inside the roadmap box
+  const th=tip.offsetHeight;tip.style.left=x+"px";tip.style.top=Math.max(8,Math.min(fl.top-road.top,road.height-th-8))+"px";tip.classList.add("on");
+}
+const eff2lv=e=>{if(e>=CE[60])return 60;let l=1;while(l<59&&CE[l+1]<=e)l++;return l+(e-CE[l])/(CE[l+1]-CE[l])};
+// forecast level at time t (from the 14-day pace), or null when there is no recent progress
+function fcAt(f,t){const now=Date.now(),pts=lvSeries(f),lvNow=f.level+prog(f);if(lvNow>=60)return 60;
+  const effDay=(lv2eff(lvNow)-lv2eff(lvAt(pts,now-14*DAY)))/14;if(!(effDay>0))return null;
+  return eff2lv(lv2eff(lvNow)+effDay*Math.max(0,t-now)/DAY)}
+const fmtD=t=>new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined});
+const hideRoadTip=()=>$("rTip").classList.remove("on");
+track.addEventListener("pointerover",e=>{const pin=e.target.closest(".pin");if(pin&&e.target.closest(".flag,.pole,.dot"))showRoadTip(pin)});
+track.addEventListener("pointerout",e=>{if(!e.relatedTarget||!e.relatedTarget.closest?.(".pin .flag,.pin .pole,.pin .dot"))hideRoadTip()});
+track.addEventListener("focusin",e=>{const pin=e.target.closest(".pin");if(pin)showRoadTip(pin)});
+track.addEventListener("focusout",hideRoadTip);
 function clampFlags(){track.querySelectorAll(".pin .flag").forEach(fl=>{fl.style.transform="";const r=fl.getBoundingClientRect(),t=track.getBoundingClientRect();let dx=0;if(r.left<t.left)dx=t.left-r.left;if(r.right>t.right)dx=t.right-r.right;fl.style.transform=`translateX(${dx}px)`})}
 const ro=new ResizeObserver(clampFlags);ro.observe(track);
 
@@ -812,38 +895,57 @@ const svgEl=$("lvSvg"),lvTip=$("lvTip");
 let LV={};
 function drawLevels(){
   const W=svgEl.clientWidth,H=svgEl.clientHeight;if(!W||!H||!F.length)return;
-  const narrow=W<520,padL=34,padR=narrow?64:92,padT=12,padB=26;
-  const shown=F.filter(f=>lvOn(f.slug));
-  const ser=F.map(f=>({f,pts:lvSeries(f)}));
-  const t1=Math.max(Date.now(),...ser.flatMap(s=>s.pts.map(p=>p.t)));
-  const maxLv=Math.max(5,...ser.flatMap(s=>s.pts.map(p=>p.lv)));const top=Math.min(60,Math.ceil((maxLv+1)/5)*5);
+  const narrow=W<520,padL=narrow?28:34,padR=narrow?100:112,padT=12,padB=26,now=Date.now();
+  const ser=F.map(f=>({f,pts:lvSeries(f),p:pace(f)}));
+  const t0=Math.max(now,...ser.flatMap(s=>s.pts.map(p=>p.t)));
+  // forecast horizon: until the last shown friend reaches 60, but kept short (about the length of the history)
+  // so the past stays readable; lines that run past it end at the edge and the label still gives the date
+  const etas=ser.filter(s=>lvOn(s.f.slug)&&s.p.eta).map(s=>s.p.eta);
+  const cap=t0+Math.max(45*DAY,1.2*(t0-LAUNCH));
+  const t1=etas.length?Math.min(cap,Math.max(t0+14*DAY,...etas)+5*DAY):t0;
+  const top=60;
   const x=t=>padL+(t-LAUNCH)/(t1-LAUNCH)*(W-padL-padR),y=l=>padT+(1-(l-1)/(top-1))*(H-padT-padB);
   let g="";
   for(let l=5;l<=top;l+=5)g+=`<line x1="${padL}" x2="${W-padR}" y1="${y(l)}" y2="${y(l)}"/>`;
   let ax="";for(let l=5;l<=top;l+=5)ax+=`<text x="${padL-8}" y="${y(l)+4}" text-anchor="end">${l}</text>`;
-  const days=(t1-LAUNCH)/DAY,step=days/(narrow?3:7);const stepD=step>10?14:step>5?7:step>2?3:1;
-  for(let t=LAUNCH;t<=t1;t+=stepD*DAY)ax+=`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</text>`;
+  // date ticks: weekly/fortnightly early on, monthly once the range is long
+  const days=(t1-LAUNCH)/DAY,maxT=narrow?4:8;
+  if(days/14>maxT){const d=new Date(LAUNCH);d.setUTCDate(1);const mStep=Math.ceil(days/30/maxT);
+    for(d.setUTCMonth(d.getUTCMonth()+1);d.getTime()<=t1;d.setUTCMonth(d.getUTCMonth()+mStep))ax+=`<text x="${x(d.getTime())}" y="${H-6}" text-anchor="middle">${d.getUTCMonth()===0?d.getUTCFullYear():d.toLocaleDateString("en-GB",{month:"short"})}</text>`}
+  else{const step=days/maxT,stepD=step>10?14:step>5?7:step>2?3:1;for(let t=LAUNCH;t<=t1;t+=stepD*DAY)ax+=`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</text>`}
+  let zone="";if(t1>t0){const xt=x(t0);zone=`<rect class="fcz" x="${xt}" y="${padT}" width="${W-padR-xt}" height="${H-padT-padB}"/><line class="today" x1="${xt}" x2="${xt}" y1="${padT}" y2="${H-padB}"/><text class="fct" x="${xt+8}" y="${H-padB-8}">Forecast</text>`}
   let lines="",dots="",labs=[];
-  for(const {f,pts} of ser){if(!lvOn(f.slug))continue;const c=col(f);
+  for(const {f,pts,p} of ser){if(!lvOn(f.slug))continue;const c=col(f);
     for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];const est=!(b.src==="flat"||(a.src==="tr"&&b.src==="tr"));
       lines+=`<path class="ln${est?" est":""}" style="--c:${c}" d="M${x(a.t).toFixed(1)},${y(a.lv).toFixed(1)}L${x(b.t).toFixed(1)},${y(b.lv).toFixed(1)}"/>`}
-    for(const p of pts)if(p.src==="ms")dots+=`<circle class="ms" style="--c:${c}" cx="${x(p.t)}" cy="${y(p.lv)}" r="5"><title>${esc(first(f))} reached level ${p.lv} · ${new Date(p.t).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</title></circle>`;
-    const e=pts[pts.length-1];dots+=`<circle class="end" style="--c:${c}" cx="${x(e.t)}" cy="${y(e.lv)}" r="4.5"/>`;
-    labs.push({c,yy:y(e.lv),x:x(e.t),txt:`${first(f)} ${Math.floor(e.lv)}`});
+    for(const q of pts)if(q.src==="ms")dots+=`<circle class="ms" style="--c:${c}" cx="${x(q.t)}" cy="${y(q.lv)}" r="5"><title>${esc(first(f))} reached level ${q.lv} · ${new Date(q.t).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</title></circle>`;
+    const e=pts[pts.length-1];let eta=0,lx=x(e.t),ly=y(e.lv),txt=`${first(f)} ${Math.floor(e.lv)}`;
+    if(t1>t0&&f.level<60){
+      if(p.eta){const tEnd=Math.min(p.eta,t1);let d=`M${x(e.t).toFixed(1)},${y(e.lv).toFixed(1)}`;
+        for(let k=1;k<=40;k++){const t=e.t+(tEnd-e.t)*k/40;d+=`L${x(t).toFixed(1)},${y(fcAt(f,t)).toFixed(1)}`}
+        lines+=`<path class="ln fc" style="--c:${c}" d="${d}"/>`;
+        if(p.eta<=t1){lines+=`<path class="ln fc60" style="--c:${c}" d="M${x(p.eta).toFixed(1)},${y(60).toFixed(1)}H${W-padR}"/>`;
+          dots+=`<circle class="eta" style="--c:${c}" cx="${x(p.eta)}" cy="${y(60)}" r="4.5"><title>${esc(first(f))}: level 60 ~ ${esc(fmtD(p.eta))}</title></circle>`;lx=W-padR;ly=y(60)}
+        else{lx=W-padR;ly=y(fcAt(f,t1))}
+        txt=`${first(f)} · ${new Date(p.eta).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}`;eta=p.eta}
+      else txt=`${first(f)} ${Math.floor(e.lv)} · –`}
+    dots+=`<circle class="end" style="--c:${c}" cx="${x(e.t)}" cy="${y(e.lv)}" r="4.5"/>`;
+    labs.push({c,yy:ly,x:lx,txt,eta});
   }
   // end labels, nudged apart so they do not overlap
-  labs.sort((a,b)=>a.yy-b.yy);for(let i=1;i<labs.length;i++)if(labs[i].yy-labs[i-1].yy<15)labs[i].yy=labs[i-1].yy+15;
-  const lab=labs.map(l=>`<text class="lvlab" style="--c:${l.c}" x="${W-padR+8}" y="${l.yy+4}">${esc(l.txt)}</text><line x1="${l.x+5}" x2="${W-padR+4}" y1="${l.yy}" y2="${l.yy}" stroke="${l.c}" stroke-width="1" opacity=".35"/>`).join("");
-  svgEl.innerHTML=`<g class="lvgrid">${g}</g><g class="ax">${ax}</g>${lines}${dots}${lab}<line class="xh" id="lvX" x1="0" x2="0" y1="${padT}" y2="${H-padB}" style="display:none"/>`;
-  LV={x,y,padL,padR,W,H,ser,t1,padT,padB};
+  labs.sort((a,b)=>a.yy-b.yy||a.eta-b.eta);for(let i=1;i<labs.length;i++)if(labs[i].yy-labs[i-1].yy<15)labs[i].yy=labs[i-1].yy+15;
+  const lab=labs.map(l=>`<text class="lvlab" style="--c:${l.c}" x="${W-padR+8}" y="${l.yy+4}">${esc(l.txt)}</text>${l.x<W-padR-2?`<line x1="${l.x+5}" x2="${W-padR+4}" y1="${l.yy}" y2="${l.yy}" stroke="${l.c}" stroke-width="1" opacity=".35"/>`:""}`).join("");
+  svgEl.innerHTML=`${zone}<g class="lvgrid">${g}</g><g class="ax">${ax}</g>${lines}${dots}${lab}<line class="xh" id="lvX" x1="0" x2="0" y1="${padT}" y2="${H-padB}" style="display:none"/>`;
+  LV={x,y,padL,padR,W,H,ser,t1,t0,padT,padB};
 }
 function lvMove(ev){
   if(!LV.ser)return;const r=svgEl.getBoundingClientRect(),mx=ev.clientX-r.left;
   if(mx<LV.padL||mx>LV.W-LV.padR){lvLeave();return}
   const t=LAUNCH+(mx-LV.padL)/(LV.W-LV.padL-LV.padR)*(LV.t1-LAUNCH);
   const xh=$("lvX");xh.setAttribute("x1",mx);xh.setAttribute("x2",mx);xh.style.display="";
-  const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>b.lv-a.lv);
-  lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${Math.floor(o.lv)}</em></div>`).join("");
+  const fut=t>LV.t0;
+  const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:fut?fcAt(s.f,t):lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>(b.lv??-1)-(a.lv??-1));
+  lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:fut&&new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined})}${fut?` <span style="color:var(--muted);font:600 12px 'Alegreya Sans',sans-serif">forecast</span>`:""}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${o.lv==null?"–":fut?"~"+Math.floor(o.lv):Math.floor(o.lv)}</em></div>`).join("");
   lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=(mx+14+tw>r.width?mx-14-tw:mx+14)+"px";lvTip.style.top="10px";
 }
 function lvLeave(){lvTip.style.display="none";const xh=$("lvX");if(xh)xh.style.display="none"}
@@ -855,6 +957,10 @@ function renderLevels(){
   drawLevels();
 }
 $("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(lvSel,b.dataset.s);store.set("ff-lv-sel",[...lvSel]);renderLevels()});
+{const btn=$("lvInfo"),box=$("lvHow"),set=on=>{box.classList.toggle("on",on);btn.setAttribute("aria-expanded",on)};
+ btn.addEventListener("click",e=>{e.stopPropagation();set(!box.classList.contains("on"))});
+ document.addEventListener("click",e=>{if(!box.contains(e.target))set(false)});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")set(false)});}
 $("lvTx").addEventListener("click",()=>{lvSel.clear();store.set("ff-lv-sel",[]);renderLevels()});
 
 // ---------- section navigation ----------
@@ -863,7 +969,9 @@ $("nav").addEventListener("click",e=>{const a=e.target.closest("a[data-go]");if(
   const el=$(a.dataset.go),y0=scrollY;
   el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});
   // some browsers skip smooth scrolling (e.g. a window without focus): jump if nothing moved
-  setTimeout(()=>{if(scrollY===y0&&Math.abs(el.getBoundingClientRect().top-64)>8)el.scrollIntoView({block:"start"})},250)});
+  setTimeout(()=>{if(scrollY===y0&&Math.abs(el.getBoundingClientRect().top-64)>8)el.scrollIntoView({block:"start"})},250);
+  // highlight the clicked section right away (scroll events may lag or not fire)
+  document.querySelectorAll("#nav a").forEach(x=>{const on=x===a;x.classList.toggle("on",on);on?x.setAttribute("aria-current","true"):x.removeAttribute("aria-current")})});
 {const links=[...document.querySelectorAll("#nav a")],secs=links.map(a=>$(a.dataset.go));
  const mark=()=>{const y=64+window.innerHeight*0.25;let cur=null;for(const s of secs)if(s.getBoundingClientRect().top<=y)cur=s.id;
    if(window.innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
