@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:15:42.083Z",
+ "updated": "2026-12-09T13:30:54.905Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -737,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T11:15:40.207Z",
+   "fetched": "2026-12-09T13:30:52.723Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1365,7 +1365,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T11:15:40.738Z",
+   "fetched": "2026-12-09T13:30:53.288Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1390,16 +1390,16 @@
   {
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
-   "level": 32,
-   "xp": 52591,
-   "xpMax": 54500,
+   "level": 33,
+   "xp": 26068,
+   "xpMax": 58600,
    "race": "Troll",
    "cls": "Warlock",
    "spec": "Destruction",
    "talents": [
     {
      "name": "Destruction",
-     "points": 23
+     "points": 24
     }
    ],
    "guild": null,
@@ -1408,7 +1408,7 @@
    "ilvl": 30.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796766222000,
+   "lastLogin": 1796822845000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1432,9 +1432,28 @@
      "req": 27
     },
     {
+     "slot": "NECK",
+     "slotName": "Neck",
+     "name": "Crystal Starfire Medallion",
+     "quality": "UNCOMMON",
+     "ilvl": 31,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
+     "id": 5003,
+     "type": "Miscellaneous · Neck",
+     "armor": null,
+     "stats": [
+      "+4 Intellect",
+      "+4 Stamina",
+      "+3 Spirit"
+     ],
+     "spells": [],
+     "enchant": [],
+     "req": 26
+    },
+    {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "name": "Elder's Mantle of the Sorcerer",
+     "name": "Elder's Mantle of the Hierophant",
      "quality": "UNCOMMON",
      "ilvl": 33,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
@@ -1442,9 +1461,10 @@
      "type": "Cloth · Shoulder",
      "armor": "34 Armor",
      "stats": [
-      "+7 Intellect",
-      "+4 Stamina",
-      "+3 Spell Power"
+      "+7 Stamina",
+      "+2 Spell Damage",
+      "+6 Spell Healing",
+      "+4 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -1567,6 +1587,24 @@
      "req": 18
     },
     {
+     "slot": "FINGER_1",
+     "slotName": "Ring 1",
+     "name": "Seal of Sylvanas",
+     "quality": "RARE",
+     "ilvl": 29,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
+     "id": 6414,
+     "type": "Miscellaneous · Finger",
+     "armor": null,
+     "stats": [
+      "+8 Stamina",
+      "+6 Attack Power"
+     ],
+     "spells": [],
+     "enchant": [],
+     "req": null
+    },
+    {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
      "name": "Inventor's League Ring",
@@ -1681,21 +1719,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5480,
+     "value": 5605,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 2991,
+     "value": 3172,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 907,
+     "value": 1013,
      "max": 12000
     },
     {
@@ -1709,7 +1747,7 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 723,
+     "value": 1055,
      "max": 6000
     },
     {
@@ -1755,14 +1793,7 @@
      "max": 3000
     },
     {
-     "name": "Darkmoon Faire",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
-     "name": "Darkspear Raiders",
+     "name": "The Defilers",
      "standing": "Neutral",
      "tier": 3,
      "value": 0,
@@ -1855,12 +1886,12 @@
     {
      "name": "Skinning",
      "skill": 75,
-     "max": 75,
+     "max": 150,
      "primary": true
     },
     {
      "name": "Herbalism",
-     "skill": 31,
+     "skill": 32,
      "max": 75,
      "primary": true
     },
@@ -1889,11 +1920,11 @@
      "g": "Fun"
     },
     "Bandages used": {
-     "v": 70,
+     "v": 71,
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 18,
+     "v": 20,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -1901,15 +1932,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 51,
+     "v": 58,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 102,
+     "v": 106,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 41,
+     "v": 43,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -1925,11 +1956,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3385,
+     "v": 3446,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3347,
+     "v": 3408,
      "g": "Combat"
     },
     "Critters killed": {
@@ -1941,7 +1972,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1717,
+     "v": 1759,
      "g": "Combat"
     },
     "Deaths": {
@@ -1961,11 +1992,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 270,
+     "v": 275,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 52,
+     "v": 67,
      "g": "Questing"
     },
     "Fish caught": {
@@ -1973,11 +2004,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 81,
+     "v": 86,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 44,
+     "v": 45,
      "g": "Travel"
     },
     "LOLs": {
@@ -1989,11 +2020,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1368,
+     "v": 1629,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1870,
+     "v": 1876,
      "g": "Attributes"
     },
     "Strength": {
@@ -2005,15 +2036,15 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 82,
+     "v": 98,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 97,
+     "v": 95,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 94,
+     "v": 103,
      "g": "Attributes"
     },
     "Armor": {
@@ -2021,17 +2052,17 @@
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 22,
+     "v": 28,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 52,
+     "v": 51,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1368,
-    "power": 1870,
+    "health": 1629,
+    "power": 1876,
     "powerType": "Mana",
     "strength": {
      "base": 32,
@@ -2042,34 +2073,34 @@
      "value": 43
     },
     "stamina": {
-     "base": 41,
-     "value": 82
+     "base": 42,
+     "value": 98
     },
     "intellect": {
-     "base": 56,
-     "value": 97
+     "base": 57,
+     "value": 95
     },
     "spirit": {
-     "base": 63,
-     "value": 94
+     "base": 65,
+     "value": 103
     },
-    "attackPower": 22,
-    "mhMin": 12.2,
-    "mhMax": 21.2,
+    "attackPower": 28,
+    "mhMin": 12.8,
+    "mhMax": 21.8,
     "mhSpeed": 1.4,
-    "mhDps": 11.9,
-    "meleeCrit": 4.9,
+    "mhDps": 12.4,
+    "meleeCrit": 4.8,
     "meleeHit": 0,
-    "rangedAttackPower": 0,
+    "rangedAttackPower": 6,
     "rangedCrit": 0,
-    "spellPower": 52,
-    "healing": 99,
-    "spellCrit": 4.9,
+    "spellPower": 51,
+    "healing": 102,
+    "spellCrit": 4.8,
     "spellHit": 0,
-    "manaRegen": 95,
+    "manaRegen": 100,
     "armor": 437,
-    "defense": 154,
-    "dodge": 5.2,
+    "defense": 156,
+    "dodge": 5.1,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2081,11 +2112,15 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T11:15:41.150Z",
+   "fetched": "2026-12-09T13:30:54.024Z",
    "history": [
     {
      "d": "2026-12-08",
      "level": 32
+    },
+    {
+     "d": "2026-12-09",
+     "level": 33
     }
    ],
    "milestones": [
@@ -2104,6 +2139,10 @@
     {
      "t": 1796766222000,
      "lv": 32.965
+    },
+    {
+     "t": 1796822845000,
+     "lv": 33.445
     }
    ]
   },
@@ -2736,7 +2775,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T11:15:41.450Z",
+   "fetched": "2026-12-09T13:30:54.355Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3535,7 +3574,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T11:15:42.082Z",
+   "fetched": "2026-12-09T13:30:54.904Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3575,6 +3614,7 @@
   "4317": 25,
   "4322": 33,
   "4712": 29,
+  "5003": 31,
   "5213": 35,
   "5351": 20,
   "5970": 23,
@@ -3650,6 +3690,7 @@
   "4317": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
   "4322": "https://render.worldofwarcraft.com/forever-eu/icons/56/133133.jpg",
   "4712": "https://render.worldofwarcraft.com/forever-eu/icons/56/132521.jpg",
+  "5003": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
   "5213": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg",
   "5351": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
   "5970": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
@@ -3720,6 +3761,31 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796822845000,
+   "slug": "rup-rechtik",
+   "type": "level",
+   "level": 33
+  },
+  {
+   "t": 1796822845000,
+   "slug": "rup-rechtik",
+   "type": "Miscellaneous · Finger",
+   "name": "Seal of Sylvanas",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
+   "slot": "Ring 1",
+   "ilvl": 29,
+   "id": 6414,
+   "armor": null,
+   "stats": [
+    "+8 Stamina",
+    "+6 Attack Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
   {
    "t": 1796766222000,
    "slug": "rup-rechtik",
