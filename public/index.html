@@ -224,7 +224,7 @@ h2{font-size:30px}
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2>Leveling over time</h2>
   <div class="frame lvc" style="margin-top:14px">
-    <div class="ctl"><div><span class="lab">Show</span><div class="seg who-t" id="lvT"></div></div></div>
+    <div class="ctl"><div><span class="lab">Show</span><div class="fl"><div class="seg who-t pk" id="lvT"></div><button class="rst" id="lvTx" type="button" aria-label="Show all friends" title="Show all friends" disabled>✕</button></div></div></div>
     <div class="lvfig" id="lvFig"><svg id="lvSvg" role="img" aria-label="Level of each friend over time"></svg><div class="lvtip" id="lvTip"></div></div>
     <div class="lvnote"><span><i></i>tracked by this page</span><span><i class="d"></i>reconstructed (from launch day and achievements)</span><span><em></em>exact milestone (e.g. level 25)</span></div>
   </div>
@@ -235,7 +235,7 @@ h2{font-size:30px}
   <div class="fame" id="fame"></div>
   <div class="frame cmp">
     <div class="ctl">
-      <div><span class="lab">Compare</span><div class="seg who-t" id="whoT"></div></div>
+      <div><span class="lab">Compare</span><div class="fl"><div class="seg who-t pk" id="whoT"></div><button class="rst" id="whoTx" type="button" aria-label="Compare all friends" title="Show all friends" disabled>✕</button></div></div>
       <div><span class="lab">Category</span><div class="seg" id="catT"></div></div>
     </div>
     <div class="rows" id="rows"></div>
@@ -476,7 +476,7 @@ const stat=(f,k)=>f.stats?.[k]?.v??0;
 const pic=(f,cls)=>`<div class="${cls}" style="--c:${col(f)}">${f.avatar?`<img src="${esc(f.avatar)}" alt="" loading="lazy">`:esc(f.name[0])}</div>`;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
-let F=[],region="eu",key=store.get("ff-sort","level")==="name"?"name":"level",cat=store.get("ff-cat","Combat"),hidden=new Set(store.get("ff-hidden",[]));
+let F=[],region="eu",key=store.get("ff-sort","level")==="name"?"name":"level",cat=store.get("ff-cat","Combat"),selCmp=new Set(store.get("ff-cmp-sel",[]));
 const $=id=>document.getElementById(id);
 const track=$("track"),grid=$("grid");
 let STEP=40;
@@ -532,8 +532,9 @@ function renderCompare(){
   const cats=CATS.filter(c=>keys[c]).concat(Object.keys(keys).filter(c=>!CATS.includes(c)));
   if(!cats.includes(cat))cat=cats[0];
   $("catT").innerHTML=cats.map(c=>`<button data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join("");
-  $("whoT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${!hidden.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
-  const sel=F.filter(f=>!hidden.has(f.slug));
+  $("whoT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${selCmp.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  $("whoT").classList.toggle("picked",selCmp.size>0);$("whoTx").disabled=!selCmp.size;
+  const sel=F.filter(f=>!selCmp.size||selCmp.has(f.slug));
   if(!cats.length){$("rows").innerHTML=`<p class="empty">No statistics yet.</p>`;return}
   if(!sel.length){$("rows").innerHTML=`<p class="empty">Pick at least one friend to compare.</p>`;return}
   const ATTR=["Health","Mana","Strength","Agility","Stamina","Intellect","Spirit","Armor","Attack power","Spell power"];
@@ -771,7 +772,8 @@ $("chList").addEventListener("click",e=>{if(e.target.id==="chMore"){chShow+=30;r
 
 // ---------- leveling over time ----------
 const LAUNCH=Date.UTC(2026,10,4,0,0);  // WoW Forever launch day: everyone starts at level 1 here
-let lvHidden=new Set(store.get("ff-lv-hidden",[]));
+let lvSel=new Set(store.get("ff-lv-sel",[]));
+const lvOn=s=>!lvSel.size||lvSel.has(s);
 function lvSeries(f){
   const pts=[{t:LAUNCH,lv:1,src:"est"}];
   for(const m of f.milestones||[])pts.push({t:m.t,lv:m.level,src:"ms",name:m.name});
@@ -790,7 +792,7 @@ let LV={};
 function drawLevels(){
   const W=svgEl.clientWidth,H=svgEl.clientHeight;if(!W||!H||!F.length)return;
   const narrow=W<520,padL=34,padR=narrow?64:92,padT=12,padB=26;
-  const shown=F.filter(f=>!lvHidden.has(f.slug));
+  const shown=F.filter(f=>lvOn(f.slug));
   const ser=F.map(f=>({f,pts:lvSeries(f)}));
   const t1=Math.max(Date.now(),...ser.flatMap(s=>s.pts.map(p=>p.t)));
   const maxLv=Math.max(5,...ser.flatMap(s=>s.pts.map(p=>p.lv)));const top=Math.min(60,Math.ceil((maxLv+1)/5)*5);
@@ -801,7 +803,7 @@ function drawLevels(){
   const days=(t1-LAUNCH)/DAY,step=days/(narrow?3:7);const stepD=step>10?14:step>5?7:step>2?3:1;
   for(let t=LAUNCH;t<=t1;t+=stepD*DAY)ax+=`<text x="${x(t)}" y="${H-6}" text-anchor="middle">${new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</text>`;
   let lines="",dots="",labs=[];
-  for(const {f,pts} of ser){if(lvHidden.has(f.slug))continue;const c=col(f);
+  for(const {f,pts} of ser){if(!lvOn(f.slug))continue;const c=col(f);
     for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];const est=!(b.src==="flat"||(a.src==="tr"&&b.src==="tr"));
       lines+=`<path class="ln${est?" est":""}" style="--c:${c}" d="M${x(a.t).toFixed(1)},${y(a.lv).toFixed(1)}L${x(b.t).toFixed(1)},${y(b.lv).toFixed(1)}"/>`}
     for(const p of pts)if(p.src==="ms")dots+=`<circle class="ms" style="--c:${c}" cx="${x(p.t)}" cy="${y(p.lv)}" r="5"><title>${esc(first(f))} reached level ${p.lv} · ${new Date(p.t).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</title></circle>`;
@@ -819,7 +821,7 @@ function lvMove(ev){
   if(mx<LV.padL||mx>LV.W-LV.padR){lvLeave();return}
   const t=LAUNCH+(mx-LV.padL)/(LV.W-LV.padL-LV.padR)*(LV.t1-LAUNCH);
   const xh=$("lvX");xh.setAttribute("x1",mx);xh.setAttribute("x2",mx);xh.style.display="";
-  const rows=LV.ser.filter(s=>!lvHidden.has(s.f.slug)).map(s=>({f:s.f,lv:lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>b.lv-a.lv);
+  const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>b.lv-a.lv);
   lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${Math.floor(o.lv)}</em></div>`).join("");
   lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=(mx+14+tw>r.width?mx-14-tw:mx+14)+"px";lvTip.style.top="10px";
 }
@@ -827,14 +829,17 @@ function lvLeave(){lvTip.style.display="none";const xh=$("lvX");if(xh)xh.style.d
 svgEl.addEventListener("pointermove",lvMove);svgEl.addEventListener("pointerleave",lvLeave);
 const lvRO=new ResizeObserver(drawLevels);lvRO.observe(svgEl);
 function renderLevels(){
-  $("lvT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${!lvHidden.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  $("lvT").innerHTML=F.map(f=>`<button data-s="${esc(f.slug)}" style="--c:${col(f)}" aria-pressed="${lvSel.has(f.slug)}"><i></i>${esc(first(f))}</button>`).join("");
+  $("lvT").classList.toggle("picked",lvSel.size>0);$("lvTx").disabled=!lvSel.size;
   drawLevels();
 }
-$("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;lvHidden.has(s)?lvHidden.delete(s):lvHidden.add(s);store.set("ff-lv-hidden",[...lvHidden]);renderLevels()});
+$("lvT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(lvSel,b.dataset.s);store.set("ff-lv-sel",[...lvSel]);renderLevels()});
+$("lvTx").addEventListener("click",()=>{lvSel.clear();store.set("ff-lv-sel",[]);renderLevels()});
 $("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=t;store.set("ff-theme",t)});
 $("sort").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;key=b.dataset.k;store.set("ff-sort",key);renderCards()});
 $("catT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;store.set("ff-cat",cat);renderCompare()});
-$("whoT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.dataset.s;hidden.has(s)?hidden.delete(s):hidden.add(s);store.set("ff-hidden",[...hidden]);renderCompare()});
+$("whoT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pickToggle(selCmp,b.dataset.s);store.set("ff-cmp-sel",[...selCmp]);renderCompare()});
+$("whoTx").addEventListener("click",()=>{selCmp.clear();store.set("ff-cmp-sel",[]);renderCompare()});
 load();setInterval(load,5*60*1000);
 }
 </script>
