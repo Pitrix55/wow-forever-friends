@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:01:04.978Z",
+ "updated": "2026-12-09T21:45:38.302Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -732,7 +732,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T20:01:03.116Z",
+   "fetched": "2026-12-09T21:45:36.216Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1372,7 +1372,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T20:01:03.669Z",
+   "fetched": "2026-12-09T21:45:36.813Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2125,7 +2125,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T20:01:04.096Z",
+   "fetched": "2026-12-09T21:45:37.144Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2170,16 +2170,16 @@
   {
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
-   "level": 30,
-   "xp": 42200,
-   "xpMax": 47400,
+   "level": 31,
+   "xp": 50,
+   "xpMax": 50800,
    "race": "Undead",
    "cls": "Mage",
    "spec": "Frost",
    "talents": [
     {
      "name": "Frost",
-     "points": 19
+     "points": 20
     },
     {
      "name": "Arcane",
@@ -2189,10 +2189,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.6,
+   "ilvl": 31.7,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796840787000,
+   "lastLogin": 1796852240000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2268,21 +2268,20 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "name": "Conjurer's Cinch of the Elder",
+     "name": "Crimson Silk Belt",
      "quality": "UNCOMMON",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
-     "id": 9853,
+     "ilvl": 35,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
+     "id": 7055,
      "type": "Cloth · Waist",
      "armor": "26 Armor",
      "stats": [
       "+7 Intellect",
-      "+4 Spell Power",
-      "+4 Spirit"
+      "+6 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": 29
+     "req": 30
     },
     {
      "slot": "LEGS",
@@ -2458,28 +2457,28 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 3932,
+     "value": 3951,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4782,
+     "value": 4857,
      "max": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3741,
+     "value": 3760,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2438,
+     "value": 2457,
      "max": 6000
     },
     {
@@ -2536,13 +2535,6 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 50,
-     "max": 3000
-    },
-    {
-     "name": "Windshapers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
      "max": 3000
     }
    ],
@@ -2690,7 +2682,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 253,
+     "v": 256,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -2706,7 +2698,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 36,
+     "v": 37,
      "g": "Travel"
     },
     "Waves": {
@@ -2718,11 +2710,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1135,
+     "v": 1158,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2208,
+     "v": 2244,
      "g": "Attributes"
     },
     "Strength": {
@@ -2738,15 +2730,15 @@
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 125,
+     "v": 126,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 89,
+     "v": 87,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 386,
+     "v": 387,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2754,13 +2746,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 74,
+     "v": 76,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1135,
-    "power": 2208,
+    "health": 1158,
+    "power": 2244,
     "powerType": "Mana",
     "strength": {
      "base": 23,
@@ -2775,30 +2767,30 @@
      "value": 68
     },
     "intellect": {
-     "base": 62,
-     "value": 125
+     "base": 63,
+     "value": 126
     },
     "spirit": {
-     "base": 66,
-     "value": 89
+     "base": 68,
+     "value": 87
     },
     "attackPower": 13,
     "mhMin": 32,
     "mhMax": 47,
     "mhSpeed": 2.2,
     "mhDps": 18,
-    "meleeCrit": 1.6,
+    "meleeCrit": 1.4,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.7,
-    "spellPower": 74,
-    "healing": 77,
-    "spellCrit": 4.8,
-    "spellHit": 2,
-    "manaRegen": 86,
-    "armor": 386,
+    "rangedCrit": 4.5,
+    "spellPower": 76,
+    "healing": 79,
+    "spellCrit": 4.7,
+    "spellHit": 4,
+    "manaRegen": 85,
+    "armor": 387,
     "defense": 146,
-    "dodge": 4.7,
+    "dodge": 4.5,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2810,11 +2802,15 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T20:01:04.430Z",
+   "fetched": "2026-12-09T21:45:37.755Z",
    "history": [
     {
      "d": "2026-12-08",
      "level": 30
+    },
+    {
+     "d": "2026-12-09",
+     "level": 31
     }
    ],
    "milestones": [
@@ -2841,6 +2837,10 @@
     {
      "t": 1796840787000,
      "lv": 30.89
+    },
+    {
+     "t": 1796852240000,
+     "lv": 31.001
     }
    ]
   },
@@ -3617,7 +3617,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T20:01:04.977Z",
+   "fetched": "2026-12-09T21:45:38.300Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3678,6 +3678,7 @@
   "6910": 31,
   "7001": 29,
   "7050": 32,
+  "7055": 35,
   "7065": 33,
   "7367": 33,
   "7368": 34,
@@ -3756,6 +3757,7 @@
   "6910": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg",
   "7001": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg",
   "7050": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
+  "7055": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
   "7065": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
   "7367": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
   "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
@@ -3808,6 +3810,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796852240000,
+   "slug": "dadaron-khum",
+   "type": "level",
+   "level": 31
+  },
   {
    "t": 1796841387000,
    "slug": "rup-rechtik",
