@@ -914,6 +914,10 @@ function lvTan(pts){if(pts._m)return pts._m;const n=pts.length,d=[],m=new Array(
   if(n>1){m[0]=d[0];m[n-1]=d[n-2]}
   for(let i=0;i<n-1;i++){if(d[i]===0){m[i]=m[i+1]=0;continue}const a=m[i]/d[i],b=m[i+1]/d[i],r=a*a+b*b;if(r>9){const k=3/Math.sqrt(r);m[i]=k*a*d[i];m[i+1]=k*b*d[i]}}
   return pts._m=m}
+// what the chart draws: the curve above, softened over about a day, so a short evening of play
+// is a smooth rise instead of a step (the window narrows towards the end, so today's level stays exact)
+function lvSm(pts,t){const end=pts[pts.length-1].t,h=Math.min(DAY,Math.max(0,end-t),Math.max(0,t-pts[0].t));if(h<6e5)return lvAt(pts,t);
+  let sw=0,sv=0;for(let k=-8;k<=8;k++){const w=1-Math.abs(k)/9;sw+=w;sv+=w*lvAt(pts,t+k/8*h)}return sv/sw}
 // straight-line version, used for the pace and forecast (the smoothing must not change the numbers)
 function lvLin(pts,t){if(t<=pts[0].t)return pts[0].lv;for(let i=1;i<pts.length;i++)if(t<=pts[i].t){const a=pts[i-1],b=pts[i];return a.lv+(b.lv-a.lv)*((t-a.t)/(b.t-a.t||1))}return pts[pts.length-1].lv}
 function lvAt(pts,t){if(t<=pts[0].t)return pts[0].lv;const m=lvTan(pts);
@@ -956,8 +960,10 @@ function drawLevels(){
   if(isFinite(tTr)&&tTr>LAUNCH&&tTr<t0){const xs=x(tTr);zone+=`<line class="trk" x1="${xs}" x2="${xs}" y1="${padT}" y2="${H-padB}"/><text class="trkt" x="${xs-6}" y="${H-padB-8}" text-anchor="end">${narrow?"Tracking":"Tracking started"}</text>`}
   let lines="",dots="";const rings=[];
   for(const {f,pts,p} of ser){if(!lvOn(f.slug))continue;const c=col(f);
-    {const ta=pts[0].t,tb=pts[pts.length-1].t,N=Math.max(40,Math.round((x(tb)-x(ta))/3));let d=`M${x(ta).toFixed(1)},${y(pts[0].lv).toFixed(1)}`;
-     for(let k=1;k<=N;k++){const t=ta+(tb-ta)*k/N;d+=`L${x(t).toFixed(1)},${y(lvAt(pts,t)).toFixed(1)}`}
+    // sample every segment between two known points densely, so even a short evening of play is a smooth curve
+    {let d=`M${x(pts[0].t).toFixed(2)},${y(pts[0].lv).toFixed(2)}`;
+     for(let i=1;i<pts.length;i++){const a=pts[i-1].t,b=pts[i].t,N=Math.max(16,Math.ceil((x(b)-x(a))/2));
+       for(let k=1;k<=N;k++){const t=a+(b-a)*k/N;d+=`L${x(t).toFixed(2)},${y(lvSm(pts,t)).toFixed(2)}`}}
      lines+=`<path class="ln" style="--c:${c}" d="${d}"/>`}
     const e=pts[pts.length-1];
     if(t1>t0&&f.level<60){
@@ -982,7 +988,7 @@ function lvMove(ev){
     lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=Math.max(4,g.x+12+tw>r.width?g.x-12-tw:g.x+12)+"px";lvTip.style.top=(g.y+10)+"px";svgEl.style.cursor="pointer";return}
   svgEl.style.cursor="";
   const fut=t>LV.t0;
-  const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:fut?fcAt(s.f,t):lvAt(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>(b.lv??-1)-(a.lv??-1));
+  const rows=LV.ser.filter(s=>lvOn(s.f.slug)).map(s=>({f:s.f,lv:fut?fcAt(s.f,t):lvSm(s.pts,Math.min(t,s.pts[s.pts.length-1].t))})).sort((a,b)=>(b.lv??-1)-(a.lv??-1));
   lvTip.innerHTML=`<b>${new Date(t).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:fut&&new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined})}${fut?` <span style="color:var(--muted);font:600 12px 'Alegreya Sans',sans-serif">forecast</span>`:""}</b>`+rows.map(o=>`<div style="--c:${col(o.f)}"><span>${esc(first(o.f))}</span><em class="num">${o.lv==null?"–":fut?"~"+Math.floor(o.lv):Math.floor(o.lv)}</em></div>`).join("");
   lvTip.style.display="block";const tw=lvTip.offsetWidth;lvTip.style.left=(mx+14+tw>r.width?mx-14-tw:mx+14)+"px";lvTip.style.top="10px";
 }
