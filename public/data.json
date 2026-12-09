@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:45:36.549Z",
+ "updated": "2026-12-09T07:15:38.236Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -737,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T21:45:34.271Z",
+   "fetched": "2026-12-09T07:15:34.462Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1365,7 +1365,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T21:45:34.923Z",
+   "fetched": "2026-12-09T07:15:34.967Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2081,7 +2081,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T21:45:35.657Z",
+   "fetched": "2026-12-09T07:15:35.237Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2129,27 +2129,30 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 25.5,
+   "ilvl": 31.6,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796670649000,
+   "lastLogin": 1796799866000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "name": "Taurajo Headband",
-     "quality": "COMMON",
-     "ilvl": 23,
+     "name": "Silk Headband",
+     "quality": "UNCOMMON",
+     "ilvl": 32,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
-     "id": 279391,
+     "id": 7050,
      "type": "Cloth · Head",
-     "armor": "28 Armor",
-     "stats": [],
+     "armor": "36 Armor",
+     "stats": [
+      "+8 Stamina",
+      "+9 Spell Power"
+     ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 27
     },
     {
      "slot": "SHOULDER",
@@ -2187,114 +2190,115 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "name": "Black Velvet Robes",
-     "quality": "RARE",
-     "ilvl": 26,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132689.jpg",
-     "id": 2800,
+     "name": "Green Silk Armor",
+     "quality": "UNCOMMON",
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
+     "id": 7065,
      "type": "Cloth · Chest",
-     "armor": "44 Armor",
+     "armor": "45 Armor",
      "stats": [
-      "+12 Intellect",
-      "+5 Stamina"
+      "+13 Intellect",
+      "+9 Spell Power"
      ],
      "spells": [],
-     "enchant": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "req": 21
+     "enchant": [],
+     "req": 28
     },
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "name": "Ivycloth Sash of the Owl",
+     "name": "Conjurer's Cinch of the Elder",
      "quality": "UNCOMMON",
-     "ilvl": 26,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
-     "id": 9799,
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+     "id": 9853,
      "type": "Cloth · Waist",
-     "armor": "22 Armor",
+     "armor": "26 Armor",
      "stats": [
-      "+5 Intellect",
-      "+5 Spirit"
+      "+7 Intellect",
+      "+4 Spell Power",
+      "+4 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 21
+     "req": 29
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "name": "Ritual Leggings of the Eagle",
+     "name": "Elder's Pants of the Elder",
      "quality": "UNCOMMON",
-     "ilvl": 21,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
-     "id": 14125,
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+     "id": 7368,
      "type": "Cloth · Legs",
-     "armor": "30 Armor",
+     "armor": "40 Armor",
      "stats": [
-      "+5 Intellect",
-      "+5 Stamina"
+      "+9 Intellect",
+      "+5 Spell Power",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 16
+     "req": 29
     },
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Silver-thread Boots",
+     "name": "Conjurer's Shoes of the Sorcerer",
      "quality": "UNCOMMON",
-     "ilvl": 27,
+     "ilvl": 35,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
-     "id": 6394,
+     "id": 9845,
      "type": "Cloth · Feet",
-     "armor": "28 Armor",
+     "armor": "32 Armor",
      "stats": [
-      "+5 Intellect",
-      "+4 Stamina"
+      "+7 Intellect",
+      "+4 Stamina",
+      "+4 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": 22
+     "req": 30
     },
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Silver-thread Cuffs",
+     "name": "Conjurer's Bracers of the Elder",
      "quality": "UNCOMMON",
-     "ilvl": 27,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
-     "id": 4036,
+     "ilvl": 35,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+     "id": 9846,
      "type": "Cloth · Wrist",
-     "armor": "18 Armor",
+     "armor": "20 Armor",
      "stats": [
-      "+5 Intellect",
-      "+2 Stamina"
+      "+6 Intellect",
+      "+3 Spell Power",
+      "+3 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 22
+     "req": 30
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "name": "Ivycloth Gloves of the Whale",
+     "name": "Thistlefur Gloves of the Channeler",
      "quality": "UNCOMMON",
-     "ilvl": 26,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
-     "id": 9795,
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
+     "id": 14199,
      "type": "Cloth · Hands",
-     "armor": "25 Armor",
+     "armor": "28 Armor",
      "stats": [
-      "+5 Stamina",
-      "+5 Spirit"
+      "+7 Stamina",
+      "+3 Spell Power",
+      "+4 Spirit"
      ],
      "spells": [],
-     "enchant": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "req": 21
+     "enchant": [],
+     "req": 28
     },
     {
      "slot": "FINGER_1",
@@ -2355,38 +2359,38 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Clear Crystal Rod",
+     "name": "Acrobatic Staff of the Sorcerer",
      "quality": "UNCOMMON",
-     "ilvl": 21,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-     "id": 16894,
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135147.jpg",
+     "id": 3185,
      "type": "Staff · Two-Hand",
      "armor": null,
      "stats": [
-      "+5 Intellect",
-      "+4 Stamina"
+      "+10 Intellect",
+      "+7 Stamina",
+      "+26 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 29
     },
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "name": "Stingshot Wand",
+     "name": "Greater Mystic Wand",
      "quality": "UNCOMMON",
-     "ilvl": 28,
+     "ilvl": 35,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-     "id": 15465,
+     "id": 217287,
      "type": "Wand · Ranged",
      "armor": null,
      "stats": [
-      "+2 Intellect",
-      "+2 Stamina"
+      "+5 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 30
     }
    ],
    "reps": [
@@ -2465,20 +2469,6 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 100,
-     "max": 3000
-    },
-    {
-     "name": "Darkmoon Faire",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
-     "name": "Windshapers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
      "max": 3000
     }
    ],
@@ -2654,11 +2644,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1240,
+     "v": 1135,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2013,
+     "v": 2208,
      "g": "Attributes"
     },
     "Strength": {
@@ -2670,19 +2660,19 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 75,
+     "v": 68,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 112,
+     "v": 125,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 83,
+     "v": 89,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 396,
+     "v": 386,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2690,13 +2680,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 20,
+     "v": 74,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1240,
-    "power": 2013,
+    "health": 1135,
+    "power": 2208,
     "powerType": "Mana",
     "strength": {
      "base": 23,
@@ -2708,31 +2698,31 @@
     },
     "stamina": {
      "base": 31,
-     "value": 75
+     "value": 68
     },
     "intellect": {
      "base": 62,
-     "value": 112
+     "value": 125
     },
     "spirit": {
      "base": 66,
-     "value": 83
+     "value": 89
     },
     "attackPower": 13,
-    "mhMin": 27.9,
-    "mhMax": 40.9,
-    "mhSpeed": 3.1,
-    "mhDps": 11.1,
+    "mhMin": 32,
+    "mhMax": 47,
+    "mhSpeed": 2.2,
+    "mhDps": 18,
     "meleeCrit": 1.6,
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 4.6,
-    "spellPower": 20,
-    "healing": 23,
-    "spellCrit": 4.3,
+    "spellPower": 74,
+    "healing": 77,
+    "spellCrit": 4.8,
     "spellHit": 2,
-    "manaRegen": 83,
-    "armor": 396,
+    "manaRegen": 86,
+    "armor": 386,
     "defense": 145,
     "dodge": 4.7,
     "parry": 0,
@@ -2746,7 +2736,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T21:45:35.993Z",
+   "fetched": "2026-12-09T07:15:37.761Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3541,7 +3531,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-08T21:45:36.548Z",
+   "fetched": "2026-12-09T07:15:38.235Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3575,6 +3565,7 @@
  "itemLevels": {
   "2576": 7,
   "2800": 26,
+  "3185": 34,
   "4036": 27,
   "4197": 36,
   "4317": 25,
@@ -3598,8 +3589,10 @@
   "6750": 31,
   "6910": 31,
   "7001": 29,
+  "7050": 32,
   "7065": 33,
   "7367": 33,
+  "7368": 34,
   "7370": 31,
   "9395": 34,
   "9623": 37,
@@ -3608,6 +3601,8 @@
   "9817": 26,
   "9820": 31,
   "9845": 35,
+  "9846": 35,
+  "9853": 34,
   "9867": 33,
   "10289": 32,
   "10406": 32,
@@ -3616,6 +3611,7 @@
   "12998": 25,
   "13024": 29,
   "14125": 21,
+  "14199": 33,
   "14402": 29,
   "14583": 32,
   "14750": 28,
@@ -3632,6 +3628,7 @@
   "16887": 30,
   "16894": 21,
   "16975": 27,
+  "217287": 35,
   "263412": 10,
   "270028": 27,
   "271719": 33,
@@ -3643,6 +3640,7 @@
  "itemIcons": {
   "2576": "https://render.worldofwarcraft.com/forever-eu/icons/56/135030.jpg",
   "2800": "https://render.worldofwarcraft.com/forever-eu/icons/56/132689.jpg",
+  "3185": "https://render.worldofwarcraft.com/forever-eu/icons/56/135147.jpg",
   "4036": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "4197": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "4317": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
@@ -3666,8 +3664,10 @@
   "6750": "https://render.worldofwarcraft.com/forever-eu/icons/56/133348.jpg",
   "6910": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg",
   "7001": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg",
+  "7050": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "7065": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
   "7367": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
+  "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9623": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
@@ -3676,6 +3676,8 @@
   "9817": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
   "9820": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
   "9845": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+  "9846": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+  "9853": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "9867": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "10289": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "10406": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
@@ -3684,6 +3686,7 @@
   "12998": "https://render.worldofwarcraft.com/forever-eu/icons/56/135044.jpg",
   "13024": "https://render.worldofwarcraft.com/forever-eu/icons/56/133041.jpg",
   "14125": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
+  "14199": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
   "14402": "https://render.worldofwarcraft.com/forever-eu/icons/56/132600.jpg",
   "14583": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "14750": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
@@ -3700,6 +3703,7 @@
   "16887": "https://render.worldofwarcraft.com/forever-eu/icons/56/135474.jpg",
   "16894": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "16975": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg",
+  "217287": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "263412": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
   "270028": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "270043": "https://render.worldofwarcraft.com/forever-eu/icons/56/132716.jpg",
