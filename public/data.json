@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:45:35.787Z",
+ "updated": "2026-12-09T19:15:36.237Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -730,7 +730,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:45:34.147Z",
+   "fetched": "2026-12-09T19:15:34.298Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1366,7 +1366,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:45:34.674Z",
+   "fetched": "2026-12-09T19:15:34.821Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1409,7 +1409,7 @@
    "ilvl": 30.9,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796841387000,
+   "lastLogin": 1796843069000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1608,11 +1608,11 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "name": "Inventor's League Ring",
+     "name": "Brilliant Gold Ring",
      "quality": "UNCOMMON",
      "ilvl": 31,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg",
-     "id": 15467,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "id": 9362,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "stats": [
@@ -1798,13 +1798,6 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 175,
-     "max": 3000
-    },
-    {
-     "name": "The Defilers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
      "max": 3000
     },
     {
@@ -2022,7 +2015,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 46,
+     "v": 47,
      "g": "Travel"
     },
     "LOLs": {
@@ -2034,11 +2027,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1299,
+     "v": 1659,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1741,
+     "v": 1921,
      "g": "Attributes"
     },
     "Strength": {
@@ -2046,23 +2039,23 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 35,
+     "v": 43,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 76,
+     "v": 100,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 86,
+     "v": 98,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 82,
+     "v": 103,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 208,
+     "v": 440,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2070,13 +2063,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 15,
+     "v": 51,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1299,
-    "power": 1741,
+    "health": 1659,
+    "power": 1921,
     "powerType": "Mana",
     "strength": {
      "base": 32,
@@ -2084,37 +2077,37 @@
     },
     "agility": {
      "base": 35,
-     "value": 35
+     "value": 43
     },
     "stamina": {
      "base": 42,
-     "value": 76
+     "value": 100
     },
     "intellect": {
      "base": 57,
-     "value": 86
+     "value": 98
     },
     "spirit": {
      "base": 65,
-     "value": 82
+     "value": 103
     },
     "attackPower": 28,
     "mhMin": 12.8,
     "mhMax": 21.8,
     "mhSpeed": 1.4,
     "mhDps": 12.4,
-    "meleeCrit": 4.4,
+    "meleeCrit": 5,
     "meleeHit": 0,
     "rangedAttackPower": 6,
     "rangedCrit": 0,
-    "spellPower": 15,
-    "healing": 45,
-    "spellCrit": 4.5,
+    "spellPower": 51,
+    "healing": 102,
+    "spellCrit": 4.9,
     "spellHit": 0,
-    "manaRegen": 87,
-    "armor": 208,
+    "manaRegen": 100,
+    "armor": 440,
     "defense": 160,
-    "dodge": 4.6,
+    "dodge": 5.3,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2126,7 +2119,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:45:34.966Z",
+   "fetched": "2026-12-09T19:15:35.384Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2811,7 +2804,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:45:35.247Z",
+   "fetched": "2026-12-09T19:15:35.667Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3618,7 +3611,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T18:45:35.785Z",
+   "fetched": "2026-12-09T19:15:36.236Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3683,6 +3676,7 @@
   "7367": 33,
   "7368": 34,
   "7370": 31,
+  "9362": 31,
   "9395": 34,
   "9623": 37,
   "9795": 26,
@@ -3760,6 +3754,7 @@
   "7367": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
   "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+  "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9623": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "9795": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
