@@ -39,7 +39,8 @@ export function chronicleEvents(old, rec, now = Date.now()) {
     const had = new Set(old.gear.map((g) => g.id));
     for (const g of rec.gear)
       if (g.id && !had.has(g.id) && GOOD_LOOT.has(g.quality))
-        add("item", { name: g.name, quality: g.quality, icon: g.icon || null, slot: g.slotName || g.slot, ilvl: g.ilvl ?? null });
+        add("item", { name: g.name, quality: g.quality, icon: g.icon || null, slot: g.slotName || g.slot, ilvl: g.ilvl ?? null,
+          id: g.id, type: g.type || null, armor: g.armor || null, stats: g.stats || [], spells: g.spells || [], enchant: g.enchant || [], req: g.req ?? null });
   }
 
   // Professions: learned, every 25 points, or reached the current cap.
