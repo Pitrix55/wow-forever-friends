@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:45:38.302Z",
+ "updated": "2026-12-09T23:01:06.688Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 33,
-   "xp": 22902,
+   "xp": 49161,
    "xpMax": 58600,
    "race": "Orc",
    "cls": "Mage",
@@ -28,7 +28,7 @@
    "ilvl": 31.1,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1796846407000,
+   "lastLogin": 1796856686000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -297,9 +297,7 @@
       "+7 Stamina"
      ],
      "spells": [],
-     "enchant": [
-      "Accuracy"
-     ],
+     "enchant": [],
      "req": null
     },
     {
@@ -325,28 +323,28 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5253,
+     "value": 5397,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 1690,
+     "value": 1815,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 167,
+     "value": 292,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1813,
+     "value": 2295,
      "max": 6000
     },
     {
@@ -396,6 +394,13 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 300,
+     "max": 3000
+    },
+    {
+     "name": "The Defilers",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
      "max": 3000
     }
    ],
@@ -489,7 +494,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 214,
+     "skill": 215,
      "max": 225,
      "primary": true
     },
@@ -528,7 +533,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 25,
+     "v": 26,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -540,11 +545,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 414,
+     "v": 420,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 234,
+     "v": 238,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -572,11 +577,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3705,
+     "v": 3725,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3616,
+     "v": 3636,
      "g": "Combat"
     },
     "Critters killed": {
@@ -588,11 +593,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1716,
+     "v": 1729,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 35,
+     "v": 38,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -612,15 +617,15 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 221,
+     "v": 227,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 60,
+     "v": 72,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 49,
+     "v": 51,
      "g": "Travel"
     },
     "Hearthstones used": {
@@ -710,16 +715,16 @@
     "mhSpeed": 2.9,
     "mhDps": 16.5,
     "meleeCrit": 2,
-    "meleeHit": 0.5,
+    "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 5.3,
     "spellPower": 67,
     "healing": 74,
     "spellCrit": 5.1,
-    "spellHit": 0.5,
+    "spellHit": 0,
     "manaRegen": 92,
     "armor": 395,
-    "defense": 156,
+    "defense": 157,
     "dodge": 5,
     "parry": 0,
     "block": 0,
@@ -732,7 +737,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T21:45:36.216Z",
+   "fetched": "2026-12-09T23:01:04.892Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -767,6 +772,10 @@
     {
      "t": 1796846407000,
      "lv": 33.391
+    },
+    {
+     "t": 1796856686000,
+     "lv": 33.839
     }
    ]
   },
@@ -1372,7 +1381,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T21:45:36.813Z",
+   "fetched": "2026-12-09T23:01:05.452Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2125,7 +2134,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T21:45:37.144Z",
+   "fetched": "2026-12-09T23:01:05.762Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2802,7 +2811,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T21:45:37.755Z",
+   "fetched": "2026-12-09T23:01:06.115Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3617,7 +3626,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-09T21:45:38.300Z",
+   "fetched": "2026-12-09T23:01:06.687Z",
    "history": [
     {
      "d": "2026-12-08",
