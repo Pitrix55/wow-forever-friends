@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:01:23.960Z",
+ "updated": "2026-12-10T18:15:48.704Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -760,7 +760,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T14:01:21.712Z",
+   "fetched": "2026-12-10T18:15:46.471Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1423,7 +1423,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T14:01:22.349Z",
+   "fetched": "2026-12-10T18:15:47.184Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1449,7 +1449,7 @@
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
    "level": 34,
-   "xp": 10932,
+   "xp": 26530,
    "xpMax": 62800,
    "race": "Troll",
    "cls": "Warlock",
@@ -1466,7 +1466,7 @@
    "ilvl": 31.3,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796911231000,
+   "lastLogin": 1796926200000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1819,35 +1819,35 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5755,
+     "value": 5792,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3247,
+     "value": 3285,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1088,
+     "value": 1126,
      "max": 12000
+    },
+    {
+     "name": "Undercity",
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 1430,
+     "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
      "value": 1374,
-     "max": 6000
-    },
-    {
-     "name": "Undercity",
-     "standing": "Friendly",
-     "tier": 4,
-     "value": 1280,
      "max": 6000
     },
     {
@@ -1897,20 +1897,6 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 175,
-     "max": 3000
-    },
-    {
-     "name": "Darkmoon Faire",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
-     "name": "Windshapers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
      "max": 3000
     },
     {
@@ -2044,7 +2030,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 21,
+     "v": 22,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -2052,15 +2038,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 85,
+     "v": 89,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 118,
+     "v": 121,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 47,
+     "v": 49,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2076,11 +2062,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3605,
+     "v": 3621,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3566,
+     "v": 3582,
      "g": "Combat"
     },
     "Critters killed": {
@@ -2092,11 +2078,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1843,
+     "v": 1857,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 74,
+     "v": 75,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -2112,11 +2098,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 285,
+     "v": 288,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 67,
+     "v": 68,
      "g": "Questing"
     },
     "Fish caught": {
@@ -2128,7 +2114,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 47,
+     "v": 48,
      "g": "Travel"
     },
     "LOLs": {
@@ -2140,39 +2126,39 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1301,
+     "v": 1781,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1297,
+     "v": 1972,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 8,
+     "v": 33,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 17,
+     "v": 44,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 74,
+     "v": 106,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 55,
+     "v": 100,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 50,
+     "v": 100,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 96,
+     "v": 442,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 6,
+     "v": 29,
      "g": "Attributes"
     },
     "Spell power": {
@@ -2181,46 +2167,46 @@
     }
    },
    "sheet": {
-    "health": 1301,
-    "power": 1297,
+    "health": 1781,
+    "power": 1972,
     "powerType": "Mana",
     "strength": {
      "base": 33,
-     "value": 8
+     "value": 33
     },
     "agility": {
      "base": 36,
-     "value": 17
+     "value": 44
     },
     "stamina": {
      "base": 42,
-     "value": 74
+     "value": 106
     },
     "intellect": {
      "base": 59,
-     "value": 55
+     "value": 100
     },
     "spirit": {
      "base": 66,
-     "value": 50
+     "value": 100
     },
-    "attackPower": 6,
-    "mhMin": 2.7,
-    "mhMax": 4.9,
+    "attackPower": 29,
+    "mhMin": 12.9,
+    "mhMax": 21.9,
     "mhSpeed": 1.4,
-    "mhDps": 2.7,
-    "meleeCrit": 2.7,
+    "mhDps": 12.4,
+    "meleeCrit": 4.9,
     "meleeHit": 0,
     "rangedAttackPower": 6,
     "rangedCrit": 0,
     "spellPower": 51,
     "healing": 102,
-    "spellCrit": 3.4,
+    "spellCrit": 4.8,
     "spellHit": 0,
-    "manaRegen": 67,
-    "armor": 96,
-    "defense": 163,
-    "dodge": 3.1,
+    "manaRegen": 98,
+    "armor": 442,
+    "defense": 165,
+    "dodge": 5.3,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2232,7 +2218,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T14:01:23.063Z",
+   "fetched": "2026-12-10T18:15:47.578Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2279,6 +2265,10 @@
     {
      "t": 1796911231000,
      "lv": 34.174
+    },
+    {
+     "t": 1796926200000,
+     "lv": 34.422
     }
    ]
   },
@@ -2939,7 +2929,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T14:01:23.394Z",
+   "fetched": "2026-12-10T18:15:47.976Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3775,7 +3765,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T14:01:23.959Z",
+   "fetched": "2026-12-10T18:15:48.703Z",
    "history": [
     {
      "d": "2026-12-08",
