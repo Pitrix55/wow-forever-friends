@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:15:46.677Z",
+ "updated": "2026-12-10T21:30:57.341Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -760,7 +760,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:15:44.809Z",
+   "fetched": "2026-12-10T21:30:53.799Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1423,7 +1423,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:15:45.283Z",
+   "fetched": "2026-12-10T21:30:54.591Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2227,7 +2227,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:15:45.882Z",
+   "fetched": "2026-12-10T21:30:55.185Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3016,7 +3016,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:15:46.188Z",
+   "fetched": "2026-12-10T21:30:55.629Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3070,7 +3070,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 35,
-   "xp": 33806,
+   "xp": 66983,
    "xpMax": 67100,
    "race": "Orc",
    "cls": "Shaman",
@@ -3081,13 +3081,13 @@
      "points": 25
     }
    ],
-   "guild": "Wrathborn",
+   "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.4,
+   "ilvl": 31.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1796832037000,
+   "lastLogin": 1796937387000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3189,21 +3189,21 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "name": "Azure Sash",
+     "name": "Insignia Belt",
      "quality": "UNCOMMON",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
-     "id": 6740,
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
+     "id": 6409,
      "type": "Leather · Waist",
-     "armor": "52 Armor",
+     "armor": "56 Armor",
      "weapon": null,
      "stats": [
-      "+7 Intellect",
-      "+3 Stamina"
+      "+6 Intellect",
+      "+7 Stamina"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 29
     },
     {
      "slot": "LEGS",
@@ -3310,17 +3310,18 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "name": "Seal of Sylvanas",
-     "quality": "RARE",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
-     "id": 6414,
+     "name": "Solid Gold Band",
+     "quality": "UNCOMMON",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "id": 279845,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+8 Stamina",
-      "+6 Attack Power"
+      "+4 Spell Damage",
+      "+11 Spell Healing",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -3431,21 +3432,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 4307,
+     "value": 4345,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 695,
+     "value": 732,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 25,
+     "value": 62,
      "max": 12000
     },
     {
@@ -3466,7 +3467,7 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1056,
+     "value": 1206,
      "max": 6000
     },
     {
@@ -3519,6 +3520,13 @@
      "max": 3000
     },
     {
+     "name": "Darkmoon Faire",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 50,
+     "max": 3000
+    },
+    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -3546,15 +3554,16 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "Ragefire Chasm",
+     "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 2,
-     "bosses": [
-      {
-       "boss": "Bazzalan",
-       "kills": 2
-      }
-     ],
+     "bosses": [],
      "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Graveyard",
+     "kills": 2,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Wailing Caverns",
@@ -3602,7 +3611,7 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "Scarlet Monastery: Graveyard",
+     "name": "Scarlet Monastery: Library",
      "kills": 1,
      "bosses": [],
      "tier": "Experienced Spelunker"
@@ -3617,7 +3626,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 4,
+     "done": 5,
      "total": 10
     },
     {
@@ -3635,7 +3644,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 222,
+     "skill": 224,
      "max": 300,
      "primary": true
     },
@@ -3672,7 +3681,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 183,
+     "v": 193,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -3688,7 +3697,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 16,
+     "v": 17,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -3700,15 +3709,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4129,
+     "v": 4269,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4069,
+     "v": 4206,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 59,
+     "v": 62,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -3716,7 +3725,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1968,
+     "v": 1987,
      "g": "Combat"
     },
     "Deaths": {
@@ -3732,11 +3741,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 267,
+     "v": 269,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 54,
+     "v": 55,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3744,7 +3753,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 75,
+     "v": 76,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3764,15 +3773,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 10,
+     "v": 8,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1895,
+     "v": 1835,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2430,
+     "v": 2415,
      "g": "Attributes"
     },
     "Strength": {
@@ -3784,33 +3793,33 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 116,
+     "v": 112,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 126,
+     "v": 125,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 92,
+     "v": 97,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 638,
+     "v": 642,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 380,
+     "v": 373,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 50,
+     "v": 54,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1895,
-    "power": 2430,
+    "health": 1835,
+    "power": 2415,
     "powerType": "Mana",
     "strength": {
      "base": 56,
@@ -3822,35 +3831,35 @@
     },
     "stamina": {
      "base": 59,
-     "value": 116
+     "value": 112
     },
     "intellect": {
      "base": 50,
-     "value": 126
+     "value": 125
     },
     "spirit": {
      "base": 63,
-     "value": 92
+     "value": 97
     },
-    "attackPower": 380,
-    "mhMin": 191.1,
-    "mhMax": 235.1,
+    "attackPower": 373,
+    "mhMin": 189.2,
+    "mhMax": 233.2,
     "mhSpeed": 3.8,
-    "mhDps": 56.1,
+    "mhDps": 55.6,
     "meleeCrit": 9.2,
     "meleeHit": 0,
-    "rangedAttackPower": 32,
+    "rangedAttackPower": 26,
     "rangedCrit": 5,
-    "spellPower": 50,
-    "healing": 50,
+    "spellPower": 54,
+    "healing": 61,
     "spellCrit": 11.1,
     "spellHit": 0,
-    "manaRegen": 88,
-    "armor": 638,
-    "defense": 168,
-    "dodge": 3.9,
-    "parry": 4.7,
-    "block": 4.7,
+    "manaRegen": 91,
+    "armor": 642,
+    "defense": 169,
+    "dodge": 4,
+    "parry": 4.8,
+    "block": 4.8,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -3860,7 +3869,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:15:46.676Z",
+   "fetched": "2026-12-10T21:30:57.340Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3887,6 +3896,10 @@
     {
      "t": 1796755414000,
      "lv": 35.504
+    },
+    {
+     "t": 1796937387000,
+     "lv": 35.998
     }
    ]
   }
@@ -3912,6 +3925,7 @@
   "6125": 1,
   "6392": 29,
   "6394": 27,
+  "6409": 34,
   "6414": 29,
   "6505": 24,
   "6564": 21,
@@ -4000,6 +4014,7 @@
   "6125": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
   "6392": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
   "6394": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+  "6409": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
   "6414": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
   "6505": "https://render.worldofwarcraft.com/forever-eu/icons/56/135141.jpg",
   "6564": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
@@ -4071,6 +4086,33 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796937387000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Ragefire Chasm or Hall of Thanes",
+   "n": 2,
+   "total": 2,
+   "first": true
+  },
+  {
+   "t": 1796937387000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Graveyard",
+   "n": 1,
+   "total": 2,
+   "first": false
+  },
+  {
+   "t": 1796937387000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Library",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
   {
    "t": 1796937007000,
    "slug": "rup-rechtik",
