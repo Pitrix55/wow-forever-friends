@@ -448,6 +448,12 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .r3 .gi{width:28px;height:28px;flex:none;border-radius:4px;border:2px solid var(--qc);background:var(--well) center/cover no-repeat}
 .r3 .gn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;color:var(--q)}
 .r3 .v.win .gn{font-weight:800}
+.r3 .gt{position:relative;display:inline-flex;align-items:center;gap:8px;min-width:0;outline:none;cursor:default}
+.r3 .gt .tip{top:calc(100% + 6px);left:0;display:block;white-space:normal;font-weight:400;text-align:left;z-index:30}
+.r3 .gt-a .tip{left:auto;right:0}
+.r3 .gt .tip>span{display:block}.r3 .gt .tip>.ty{display:flex}
+.r3 .gt:is(:hover,:focus-visible) .tip{opacity:1;visibility:visible;transform:none}
+@media(max-width:600px){.r3 .gt .tip{width:min(250px,70vw)}.r3 .gt-a .tip{left:0;right:auto}.r3 .gt-b .tip{left:auto;right:0}}
 @media(max-width:600px){
  .vsh{gap:8px}.vsph .vsh{padding:0 46px}.vsph .nm2{font-size:15px}.vsph .sn{display:none}.vsh .ring{width:34px;height:34px}.vsph .x{right:10px;width:38px;height:38px;font-size:18px}.vsh .ring{width:38px;height:38px}.vsh .nm2{font-size:15px}.vsh .sub2{display:none}.score{font-size:22px;gap:6px}
  .r3{grid-template-columns:minmax(0,1fr) minmax(5.8em,auto) minmax(0,1fr);gap:4px}.r3 .v{font-size:14px;padding:4px 5px}.r3 .l{font-size:12px}
@@ -558,7 +564,9 @@ const CATS=["Attributes","Professions","Combat","Deaths","Questing","Dungeons","
 const FAME=[["Deaths","Most deaths",1],["Deaths from falling","Gravity's victim",1],["Quests completed","Quest machine",0],["Total kills","Most kills",0],["Food eaten","Always hungry",1],["Dungeon bosses killed","Boss hunter",0]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>Number(n).toLocaleString("en-GB");
-const col=f=>CLASS[f.cls]||"#999";
+// own colours where two friends share a class (Pitrix is a fire mage, Dadaron frost)
+const OWN_COL={"pitrix-ashmaker":"#FF6A2B"};
+const col=f=>OWN_COL[f.slug]||CLASS[f.cls]||"#999";
 const first=f=>f.name.split(" ")[0];
 const ago=t=>{if(!t)return null;const m=Math.round((Date.now()-t)/6e4);if(m<1)return"now";if(m<60)return m+"m ago";const h=Math.round(m/60);if(h<48)return h+"h ago";return Math.round(h/24)+"d ago"};
 const prog=f=>f.xpMax?Math.min(1,(f.xp||0)/f.xpMax):0;
@@ -807,10 +815,13 @@ function h2h(A,B){
   st.push(R("Dodge",sa.dodge,sb.dodge,"hi","%"),R("Defense",sa.defense,sb.defense));
   // gear slot by slot
   const ga={},gb={};for(const g of A.gear||[])ga[g.slot]=g;for(const g of B.gear||[])gb[g.slot]=g;
-  const gcell=(g,side)=>{if(!g)return`<span class="na">empty</span>`;const q=g.quality||"COMMON";
-    const parts=[`<span class="gi" style="--qc:var(--q-${q});background-image:url('${esc(g.icon||"")}')"></span>`,`<span class="gn" style="--q:var(--q-${q})" title="${esc(g.name)}">${esc(g.name)}</span>`,`<b>${g.ilvl??"–"}</b>`];
+  // icon + name show the item's full tooltip on hover (same as in the profile)
+  const gcell=(g,side,sl)=>{if(!g)return`<span class="na">empty</span>`;const q=g.quality||"COMMON";
+    const ic=[`<span class="gi" style="--qc:var(--q-${q});background-image:url('${esc(g.icon||"")}')"></span>`,`<span class="gn" style="--q:var(--q-${q})">${esc(g.name)}</span>`];
+    const it=`<span class="gt gt-${side}" tabindex="0" aria-label="${esc(g.name)}">${(side==="a"?ic.reverse():ic).join("")}${tipHtml(g,SLOTNAME[sl],"span")}</span>`;
+    const parts=[it,`<b>${g.ilvl??"–"}</b>`];
     return (side==="a"?parts.reverse():parts).join("")};
-  const gear=[...LEFT,...RIGHT,...WEAP].filter(sl=>ga[sl]||gb[sl]).map(sl=>({label:SLOTNAME[sl],na:ga[sl]?.ilvl??null,nb:gb[sl]?.ilvl??null,mode:sl==="SHIRT"||sl==="TABARD"?"none":"hi",da:gcell(ga[sl],"a"),db:gcell(gb[sl],"b")}));
+  const gear=[...LEFT,...RIGHT,...WEAP].filter(sl=>ga[sl]||gb[sl]).map(sl=>({label:SLOTNAME[sl],na:ga[sl]?.ilvl??null,nb:gb[sl]?.ilvl??null,mode:sl==="SHIRT"||sl==="TABARD"?"none":"hi",da:gcell(ga[sl],"a",sl),db:gcell(gb[sl],"b",sl)}));
   // professions (compared only when both have it)
   const pa=Object.fromEntries((A.professions||[]).map(p=>[p.name,p])),pb=Object.fromEntries((B.professions||[]).map(p=>[p.name,p]));
   const pnames=[...new Set([...Object.keys(pa),...Object.keys(pb)])].sort((x,y)=>(pa[y]?.primary||pb[y]?.primary?1:0)-(pa[x]?.primary||pb[x]?.primary?1:0));
