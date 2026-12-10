@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:15:48.704Z",
+ "updated": "2026-12-10T21:01:08.973Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -760,7 +760,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T18:15:46.471Z",
+   "fetched": "2026-12-10T21:01:04.994Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1423,7 +1423,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T18:15:47.184Z",
+   "fetched": "2026-12-10T21:01:05.470Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2218,7 +2218,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T18:15:47.578Z",
+   "fetched": "2026-12-10T21:01:05.783Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2275,16 +2275,16 @@
   {
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
-   "level": 31,
-   "xp": 50,
-   "xpMax": 50800,
+   "level": 32,
+   "xp": 10787,
+   "xpMax": 54500,
    "race": "Undead",
    "cls": "Mage",
    "spec": "Frost",
    "talents": [
     {
      "name": "Frost",
-     "points": 20
+     "points": 21
     },
     {
      "name": "Arcane",
@@ -2294,50 +2294,50 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.7,
+   "ilvl": 33.1,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796852240000,
+   "lastLogin": 1796936212000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "name": "Silk Headband",
+     "name": "Conjurer's Hood of Magic",
      "quality": "UNCOMMON",
-     "ilvl": 32,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
-     "id": 7050,
+     "ilvl": 36,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133134.jpg",
+     "id": 9849,
      "type": "Cloth · Head",
-     "armor": "36 Armor",
+     "armor": "39 Armor",
      "weapon": null,
      "stats": [
-      "+8 Stamina",
-      "+9 Spell Power"
+      "+16 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": 27
+     "req": 31
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "name": "Magician's Mantle",
+     "name": "Bloodmage Mantle",
      "quality": "RARE",
-     "ilvl": 25,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135044.jpg",
-     "id": 12998,
+     "ilvl": 35,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+     "id": 7684,
      "type": "Cloth · Shoulder",
-     "armor": "32 Armor",
+     "armor": "38 Armor",
      "weapon": null,
      "stats": [
       "+9 Intellect",
-      "+5 Spell Power"
+      "+9 Spell Power",
+      "+9 Health Per 5 Sec."
      ],
      "spells": [],
      "enchant": [],
-     "req": 20
+     "req": 30
     },
     {
      "slot": "SHIRT",
@@ -2358,21 +2358,20 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "name": "Green Silk Armor",
+     "name": "Durable Robe of Frozen Wrath",
      "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
-     "id": 7065,
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg",
+     "id": 9826,
      "type": "Cloth · Chest",
-     "armor": "45 Armor",
+     "armor": "46 Armor",
      "weapon": null,
      "stats": [
-      "+13 Intellect",
-      "+9 Spell Power"
+      "+19 Frost Damage"
      ],
      "spells": [],
      "enchant": [],
-     "req": 28
+     "req": 29
     },
     {
      "slot": "WAIST",
@@ -2456,22 +2455,23 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "name": "Thistlefur Gloves of the Channeler",
+     "name": "Conjurer's Gloves of the Hierophant",
      "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
-     "id": 14199,
+     "ilvl": 36,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg",
+     "id": 9848,
      "type": "Cloth · Hands",
-     "armor": "28 Armor",
+     "armor": "30 Armor",
      "weapon": null,
      "stats": [
-      "+7 Stamina",
-      "+3 Spell Power",
-      "+4 Spirit"
+      "+8 Stamina",
+      "+3 Spell Damage",
+      "+8 Spell Healing",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 28
+     "req": 31
     },
     {
      "slot": "FINGER_1",
@@ -2514,47 +2514,85 @@
      "req": null
     },
     {
-     "slot": "BACK",
-     "slotName": "Back",
-     "name": "Shimmering Cloak of the Whale",
-     "quality": "UNCOMMON",
-     "ilvl": 21,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
-     "id": 6564,
-     "type": "Cloth · Back",
-     "armor": "17 Armor",
+     "slot": "TRINKET_1",
+     "slotName": "Trinket 1",
+     "name": "Dog Whistle",
+     "quality": "RARE",
+     "ilvl": 30,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132161.jpg",
+     "id": 3456,
+     "type": "Miscellaneous · Trinket",
+     "armor": null,
      "weapon": null,
      "stats": [
-      "+3 Stamina",
-      "+3 Spirit"
+      "+5 Shadow Resistance"
+     ],
+     "spells": [
+      "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+     ],
+     "enchant": [],
+     "req": 25
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "name": "Transformative Cocoon",
+     "quality": "UNCOMMON",
+     "ilvl": 30,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
+     "id": 276895,
+     "type": "Miscellaneous · Trinket",
+     "armor": null,
+     "weapon": null,
+     "stats": [],
+     "spells": [
+      "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)"
+     ],
+     "enchant": [],
+     "req": null
+    },
+    {
+     "slot": "BACK",
+     "slotName": "Back",
+     "name": "Insignia Cloak",
+     "quality": "UNCOMMON",
+     "ilvl": 32,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
+     "id": 4722,
+     "type": "Cloth · Back",
+     "armor": "22 Armor",
+     "weapon": null,
+     "stats": [
+      "+2 Stamina",
+      "+6 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 16
+     "req": 27
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Acrobatic Staff of the Sorcerer",
-     "quality": "UNCOMMON",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135147.jpg",
-     "id": 3185,
+     "name": "Rod of the Sleepwalker",
+     "quality": "RARE",
+     "ilvl": 29,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135143.jpg",
+     "id": 1155,
      "type": "Staff · Two-Hand",
      "armor": null,
      "weapon": {
-      "damage": "30 - 45 Damage",
-      "speed": "Speed 2.20",
-      "dps": "(17.0 damage per second)"
+      "damage": "39 - 60 Damage",
+      "speed": "Speed 2.80",
+      "dps": "(17.7 damage per second)"
      },
      "stats": [
-      "+10 Intellect",
-      "+7 Stamina",
-      "+26 Spell Power"
+      "+11 Spirit"
      ],
-     "spells": [],
+     "spells": [
+      "Equip: Reduces the hit chance of Sleep effects against you by 5%."
+     ],
      "enchant": [],
-     "req": 29
+     "req": 24
     },
     {
      "slot": "RANGED",
@@ -2584,77 +2622,84 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 3951,
+     "value": 4051,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4857,
+     "value": 5070,
      "max": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3760,
+     "value": 4060,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2457,
+     "value": 2745,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1398,
+     "value": 1473,
      "max": 6000
+    },
+    {
+     "name": "Gelkis Clan Centaur",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 2920,
+     "max": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2449,
+     "value": 2486,
      "max": 3000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2449,
+     "value": 2486,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2449,
+     "value": 2486,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2449,
+     "value": 2486,
      "max": 3000
     },
     {
      "name": "Argent Dawn",
      "standing": "Neutral",
      "tier": 3,
-     "value": 1050,
+     "value": 1250,
      "max": 3000
     },
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
      "tier": 3,
-     "value": 450,
+     "value": 750,
      "max": 3000
     },
     {
@@ -2663,18 +2708,20 @@
      "tier": 3,
      "value": 50,
      "max": 3000
+    },
+    {
+     "name": "Magram Clan Centaur",
+     "standing": "Unfriendly",
+     "tier": 2,
+     "value": 175,
+     "max": 3000
     }
    ],
    "dungeons": [
     {
-     "name": "Ragefire Chasm",
+     "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 1,
-     "bosses": [
-      {
-       "boss": "Bazzalan",
-       "kills": 1
-      }
-     ],
+     "bosses": [],
      "tier": "Novice Spelunker"
     },
     {
@@ -2687,6 +2734,29 @@
       }
      ],
      "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Blackfathom Deeps",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Aku'mai",
+       "kills": 1
+      }
+     ],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Graveyard",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Library",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -2698,7 +2768,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 0,
+     "done": 3,
      "total": 10
     },
     {
@@ -2761,11 +2831,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 403,
+     "v": 439,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 257,
+     "v": 279,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2777,27 +2847,27 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 7,
+     "v": 9,
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2407,
+     "v": 2747,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2367,
+     "v": 2704,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 40,
+     "v": 43,
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1679,
+     "v": 1794,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 75,
+     "v": 76,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -2809,7 +2879,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 256,
+     "v": 263,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -2821,7 +2891,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 70,
+     "v": 72,
+     "g": "Travel"
+    },
+    "Summons accepted": {
+     "v": 1,
      "g": "Travel"
     },
     "Hearthstones used": {
@@ -2837,11 +2911,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1158,
+     "v": 962,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2244,
+     "v": 1965,
      "g": "Attributes"
     },
     "Strength": {
@@ -2853,19 +2927,19 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 68,
+     "v": 54,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 126,
+     "v": 105,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 87,
+     "v": 103,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 387,
+     "v": 393,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2873,13 +2947,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 76,
+     "v": 84,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1158,
-    "power": 2244,
+    "health": 962,
+    "power": 1965,
     "powerType": "Mana",
     "strength": {
      "base": 23,
@@ -2890,46 +2964,46 @@
      "value": 24
     },
     "stamina": {
-     "base": 31,
-     "value": 68
+     "base": 32,
+     "value": 54
     },
     "intellect": {
-     "base": 63,
-     "value": 126
+     "base": 65,
+     "value": 105
     },
     "spirit": {
-     "base": 68,
-     "value": 87
+     "base": 69,
+     "value": 103
     },
     "attackPower": 13,
-    "mhMin": 32,
-    "mhMax": 47,
-    "mhSpeed": 2.2,
-    "mhDps": 18,
+    "mhMin": 41.6,
+    "mhMax": 62.6,
+    "mhSpeed": 2.8,
+    "mhDps": 18.6,
     "meleeCrit": 1.4,
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 4.5,
-    "spellPower": 76,
-    "healing": 79,
-    "spellCrit": 4.7,
+    "spellPower": 84,
+    "healing": 92,
+    "spellCrit": 3.8,
     "spellHit": 4,
-    "manaRegen": 85,
-    "armor": 387,
-    "defense": 146,
-    "dodge": 4.5,
+    "manaRegen": 95,
+    "armor": 393,
+    "defense": 149,
+    "dodge": 4.4,
     "parry": 0,
     "block": 0,
     "res": {
      "Fire": 0,
      "Frost": 0,
      "Nature": 0,
-     "Shadow": 0,
+     "Shadow": 5,
      "Arcane": 0
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T18:15:47.976Z",
+   "fetched": "2026-12-10T21:01:08.469Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2938,6 +3012,10 @@
     {
      "d": "2026-12-09",
      "level": 31
+    },
+    {
+     "d": "2026-12-10",
+     "level": 32
     }
    ],
    "milestones": [
@@ -2968,6 +3046,10 @@
     {
      "t": 1796852240000,
      "lv": 31.001
+    },
+    {
+     "t": 1796936212000,
+     "lv": 32.198
     }
    ]
   },
@@ -3765,7 +3847,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T18:15:48.703Z",
+   "fetched": "2026-12-10T21:01:08.972Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3797,15 +3879,18 @@
   }
  ],
  "itemLevels": {
+  "1155": 29,
   "2032": 36,
   "2576": 7,
   "2800": 26,
   "3185": 34,
+  "3456": 30,
   "4036": 27,
   "4197": 36,
   "4317": 25,
   "4322": 33,
   "4712": 29,
+  "4722": 32,
   "5003": 31,
   "5213": 35,
   "5351": 20,
@@ -3831,6 +3916,7 @@
   "7367": 33,
   "7368": 34,
   "7370": 31,
+  "7684": 35,
   "9362": 31,
   "9395": 34,
   "9588": 35,
@@ -3839,8 +3925,11 @@
   "9799": 26,
   "9817": 26,
   "9820": 31,
+  "9826": 34,
   "9845": 35,
   "9846": 35,
+  "9848": 36,
+  "9849": 36,
   "9853": 34,
   "9867": 33,
   "10289": 32,
@@ -3877,15 +3966,18 @@
   "280766": 33
  },
  "itemIcons": {
+  "1155": "https://render.worldofwarcraft.com/forever-eu/icons/56/135143.jpg",
   "2032": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
   "2576": "https://render.worldofwarcraft.com/forever-eu/icons/56/135030.jpg",
   "2800": "https://render.worldofwarcraft.com/forever-eu/icons/56/132689.jpg",
   "3185": "https://render.worldofwarcraft.com/forever-eu/icons/56/135147.jpg",
+  "3456": "https://render.worldofwarcraft.com/forever-eu/icons/56/132161.jpg",
   "4036": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "4197": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "4317": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
   "4322": "https://render.worldofwarcraft.com/forever-eu/icons/56/133133.jpg",
   "4712": "https://render.worldofwarcraft.com/forever-eu/icons/56/132521.jpg",
+  "4722": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
   "5003": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
   "5213": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg",
   "5351": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
@@ -3911,6 +4003,7 @@
   "7367": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
   "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+  "7684": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
@@ -3919,8 +4012,11 @@
   "9799": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
   "9817": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
   "9820": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
+  "9826": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg",
   "9845": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "9846": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+  "9848": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg",
+  "9849": "https://render.worldofwarcraft.com/forever-eu/icons/56/133134.jpg",
   "9853": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "9867": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "10289": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
@@ -3960,6 +4056,118 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "level",
+   "level": 32
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Ragefire Chasm or Hall of Thanes",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Blackfathom Deeps",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Graveyard",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Library",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Bloodmage Mantle",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+   "slot": "Shoulders",
+   "ilvl": 35,
+   "id": 7684,
+   "itype": "Cloth · Shoulder",
+   "armor": "38 Armor",
+   "weapon": null,
+   "stats": [
+    "+9 Intellect",
+    "+9 Spell Power",
+    "+9 Health Per 5 Sec."
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 30
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Dog Whistle",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132161.jpg",
+   "slot": "Trinket 1",
+   "ilvl": 30,
+   "id": 3456,
+   "itype": "Miscellaneous · Trinket",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+5 Shadow Resistance"
+   ],
+   "spells": [
+    "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+   ],
+   "enchant": [],
+   "req": 25
+  },
+  {
+   "t": 1796936212000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Rod of the Sleepwalker",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135143.jpg",
+   "slot": "Main Hand",
+   "ilvl": 29,
+   "id": 1155,
+   "itype": "Staff · Two-Hand",
+   "armor": null,
+   "weapon": {
+    "damage": "39 - 60 Damage",
+    "speed": "Speed 2.80",
+    "dps": "(17.7 damage per second)"
+   },
+   "stats": [
+    "+11 Spirit"
+   ],
+   "spells": [
+    "Equip: Reduces the hit chance of Sleep effects against you by 5%."
+   ],
+   "enchant": [],
+   "req": 24
+  },
   {
    "t": 1796911231000,
    "slug": "rup-rechtik",
