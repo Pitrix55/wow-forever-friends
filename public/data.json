@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-10T21:30:57.341Z",
+ "updated": "2026-12-10T22:30:53.671Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 33,
-   "xp": 49161,
-   "xpMax": 58600,
+   "level": 34,
+   "xp": 42920,
+   "xpMax": 62800,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 23
+     "points": 24
     },
     {
      "name": "Arcane",
@@ -25,10 +25,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.1,
-   "hk": 1,
+   "ilvl": 32.2,
+   "hk": 2,
    "achievements": null,
-   "lastLogin": 1796856686000,
+   "lastLogin": 1796941548000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -118,23 +118,22 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "name": "Green Silk Armor",
+     "name": "Robe of Doan",
      "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
-     "id": 7065,
+     "ilvl": 38,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
+     "id": 7711,
      "type": "Cloth · Chest",
-     "armor": "45 Armor",
+     "armor": "52 Armor",
      "weapon": null,
      "stats": [
-      "+13 Intellect",
-      "+9 Spell Power"
+      "+4 Stamina",
+      "+8 Spirit",
+      "+16 Fire Damage"
      ],
      "spells": [],
-     "enchant": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "req": 28
+     "enchant": [],
+     "req": 34
     },
     {
      "slot": "WAIST",
@@ -180,18 +179,18 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Durable Boots of the Elder",
-     "quality": "UNCOMMON",
-     "ilvl": 31,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
-     "id": 9820,
+     "name": "Glinteye Slippers",
+     "quality": "RARE",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+     "id": 273024,
      "type": "Cloth · Feet",
-     "armor": "30 Armor",
+     "armor": "33 Armor",
      "weapon": null,
      "stats": [
-      "+7 Intellect",
-      "+3 Spell Power",
-      "+4 Spirit"
+      "+9 Stamina",
+      "+7 Spell Power",
+      "+6 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -200,21 +199,21 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Silver-thread Cuffs",
+     "name": "Knife-Polishing Rag",
      "quality": "UNCOMMON",
-     "ilvl": 27,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
-     "id": 4036,
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
+     "id": 271740,
      "type": "Cloth · Wrist",
-     "armor": "18 Armor",
+     "armor": "20 Armor",
      "weapon": null,
      "stats": [
-      "+5 Intellect",
-      "+2 Stamina"
+      "+6 Spell Power",
+      "+4 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 22
+     "req": null
     },
     {
      "slot": "HANDS",
@@ -271,6 +270,24 @@
       "+5 Spirit"
      ],
      "spells": [],
+     "enchant": [],
+     "req": null
+    },
+    {
+     "slot": "TRINKET_1",
+     "slotName": "Trinket 1",
+     "name": "Satchel of Potions",
+     "quality": "UNCOMMON",
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "id": 280766,
+     "type": "Miscellaneous · Trinket",
+     "armor": null,
+     "weapon": null,
+     "stats": [],
+     "spells": [
+      "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+     ],
      "enchant": [],
      "req": null
     },
@@ -360,7 +377,7 @@
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 292,
+     "value": 442,
      "max": 12000
     },
     {
@@ -374,35 +391,35 @@
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1685,
+     "value": 1710,
      "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2392,
+     "value": 2405,
      "max": 3000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2392,
+     "value": 2405,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2392,
+     "value": 2405,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2392,
+     "value": 2405,
      "max": 3000
     },
     {
@@ -420,7 +437,7 @@
      "max": 3000
     },
     {
-     "name": "The Defilers",
+     "name": "Windshapers",
      "standing": "Neutral",
      "tier": 3,
      "value": 0,
@@ -429,14 +446,15 @@
    ],
    "dungeons": [
     {
-     "name": "Ragefire Chasm",
+     "name": "Scarlet Monastery: Graveyard",
+     "kills": 3,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 2,
-     "bosses": [
-      {
-       "boss": "Bazzalan",
-       "kills": 2
-      }
-     ],
+     "bosses": [],
      "tier": "Novice Spelunker"
     },
     {
@@ -451,12 +469,6 @@
      "tier": "Novice Spelunker"
     },
     {
-     "name": "Scarlet Monastery: Graveyard",
-     "kills": 2,
-     "bosses": [],
-     "tier": "Experienced Spelunker"
-    },
-    {
      "name": "Shadowfang Keep",
      "kills": 1,
      "bosses": [
@@ -465,6 +477,12 @@
        "kills": 1
       }
      ],
+     "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Excavation Site: Wetlands",
+     "kills": 1,
+     "bosses": [],
      "tier": "Novice Spelunker"
     },
     {
@@ -485,6 +503,12 @@
      "tier": "Experienced Spelunker"
     },
     {
+     "name": "Scarlet Monastery: Library",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Razorfen Kraul",
      "kills": 1,
      "bosses": [
@@ -500,12 +524,12 @@
    "spelunker": [
     {
      "name": "Novice Spelunker",
-     "done": 3,
+     "done": 4,
      "total": 6
     },
     {
      "name": "Experienced Spelunker",
-     "done": 4,
+     "done": 5,
      "total": 10
     },
     {
@@ -517,8 +541,8 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 215,
-     "max": 225,
+     "skill": 218,
+     "max": 300,
      "primary": true
     },
     {
@@ -548,7 +572,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 13,
+     "v": 14,
      "g": "Fun"
     },
     "Bandages used": {
@@ -556,11 +580,11 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 26,
+     "v": 27,
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 4,
+     "v": 5,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -568,7 +592,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 420,
+     "v": 432,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -588,7 +612,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 16,
+     "v": 18,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -600,23 +624,23 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3725,
+     "v": 3954,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3636,
+     "v": 3857,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 88,
+     "v": 95,
      "g": "Combat"
     },
     "Honorable kills": {
-     "v": 1,
+     "v": 2,
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1729,
+     "v": 1786,
      "g": "Combat"
     },
     "Deaths": {
@@ -640,19 +664,19 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 227,
+     "v": 235,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 72,
+     "v": 74,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 51,
+     "v": 54,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 22,
+     "v": 23,
      "g": "Travel"
     },
     "LOLs": {
@@ -664,19 +688,19 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 9,
+     "v": 7,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 987,
+     "v": 1138,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2586,
+     "v": 2247,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 28,
+     "v": 29,
      "g": "Attributes"
     },
     "Agility": {
@@ -684,71 +708,71 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 54,
+     "v": 63,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 145,
+     "v": 121,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 98,
+     "v": 114,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 395,
+     "v": 383,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 18,
+     "v": 19,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 67,
+     "v": 68,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 987,
-    "power": 2586,
+    "health": 1138,
+    "power": 2247,
     "powerType": "Mana",
     "strength": {
-     "base": 27,
-     "value": 28
+     "base": 28,
+     "value": 29
     },
     "agility": {
      "base": 24,
      "value": 32
     },
     "stamina": {
-     "base": 33,
-     "value": 54
+     "base": 34,
+     "value": 63
     },
     "intellect": {
-     "base": 66,
-     "value": 145
+     "base": 67,
+     "value": 121
     },
     "spirit": {
-     "base": 69,
-     "value": 98
+     "base": 71,
+     "value": 114
     },
-    "attackPower": 18,
-    "mhMin": 38.7,
-    "mhMax": 56.7,
+    "attackPower": 19,
+    "mhMin": 38.9,
+    "mhMax": 56.9,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 2,
+    "meleeCrit": 1.8,
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 5.3,
-    "spellPower": 67,
-    "healing": 74,
-    "spellCrit": 5.1,
+    "spellPower": 68,
+    "healing": 75,
+    "spellCrit": 4.2,
     "spellHit": 0,
-    "manaRegen": 92,
-    "armor": 395,
-    "defense": 157,
-    "dodge": 5,
+    "manaRegen": 102,
+    "armor": 383,
+    "defense": 158,
+    "dodge": 4.9,
     "parry": 0,
     "block": 0,
     "res": {
@@ -760,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:30:53.799Z",
+   "fetched": "2026-12-10T22:30:51.856Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -769,6 +793,10 @@
     {
      "d": "2026-12-09",
      "level": 33
+    },
+    {
+     "d": "2026-12-10",
+     "level": 34
     }
    ],
    "milestones": [
@@ -799,6 +827,10 @@
     {
      "t": 1796856686000,
      "lv": 33.839
+    },
+    {
+     "t": 1796941548000,
+     "lv": 34.683
     }
    ]
   },
@@ -1423,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:30:54.591Z",
+   "fetched": "2026-12-10T22:30:52.347Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2227,7 +2259,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:30:55.185Z",
+   "fetched": "2026-12-10T22:30:52.632Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3016,7 +3048,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:30:55.629Z",
+   "fetched": "2026-12-10T22:30:52.929Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3869,7 +3901,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:30:57.340Z",
+   "fetched": "2026-12-10T22:30:53.670Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3944,6 +3976,7 @@
   "7368": 34,
   "7370": 31,
   "7684": 35,
+  "7711": 38,
   "7714": 39,
   "9362": 31,
   "9395": 34,
@@ -3988,6 +4021,7 @@
   "263412": 10,
   "270028": 27,
   "271719": 33,
+  "271740": 33,
   "273654": 29,
   "276895": 30,
   "279391": 23,
@@ -4033,6 +4067,7 @@
   "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "7684": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+  "7711": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "7714": "https://render.worldofwarcraft.com/forever-eu/icons/56/135643.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
@@ -4078,6 +4113,8 @@
   "270028": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "270043": "https://render.worldofwarcraft.com/forever-eu/icons/56/132716.jpg",
   "271719": "https://render.worldofwarcraft.com/forever-eu/icons/56/133756.jpg",
+  "271740": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
+  "273024": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "273088": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
   "273654": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
@@ -4086,6 +4123,70 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 34
+  },
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Graveyard",
+   "n": 1,
+   "total": 3,
+   "first": false
+  },
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Ragefire Chasm or Hall of Thanes",
+   "n": 2,
+   "total": 2,
+   "first": true
+  },
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Excavation Site: Wetlands",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Library",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796941548000,
+   "slug": "pitrix-ashmaker",
+   "type": "item",
+   "name": "Glinteye Slippers",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+   "slot": "Feet",
+   "ilvl": null,
+   "id": 273024,
+   "itype": "Cloth · Feet",
+   "armor": "33 Armor",
+   "weapon": null,
+   "stats": [
+    "+9 Stamina",
+    "+7 Spell Power",
+    "+6 Spirit"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 26
+  },
   {
    "t": 1796937387000,
    "slug": "happy-todothat",
