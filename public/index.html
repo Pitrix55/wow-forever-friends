@@ -1017,12 +1017,12 @@ function lvMove(ev){
 function lvLeave(){lvTip.style.display="none";const xh=$("lvX");if(xh)xh.style.display="none"}
 svgEl.addEventListener("pointermove",lvMove);svgEl.addEventListener("pointerleave",lvLeave);
 const lvRO=new ResizeObserver(drawLevels);lvRO.observe(svgEl);
-// dungeon level ranges: the nine new Forever dungeons exactly as Blizzard lists them
-// (worldofwarcraft.blizzard.com/en-us/news/24301455), the original ones with their Classic brackets.
-// The Stockade (inside Stormwind) is left out: the party is Horde. 4th value: 1 = new in Forever
+// dungeon level ranges as the in-game Group Finder shows them (for the new dungeons Blizzard first
+// announced slightly different ranges and moved some during the beta). The Stockade (inside Stormwind)
+// is left out: the party is Horde. 4th value: 1 = new in Forever
 const DUNGEONS=[
- ["Ragefire Chasm",13,18],["Hall of Thanes",13,18,1],["Ruins of Lordaeron",15,20,1],["Wailing Caverns",15,24],["The Deadmines",17,26],
- ["Shadowfang Keep",20,30],["Blackfathom Deeps",24,32],["Excavation Site: Wetlands",24,29,1],["City of Dalaran",28,33,1],
+ ["Ragefire Chasm",13,18],["Hall of Thanes",13,20,1],["Ruins of Lordaeron",15,22,1],["Wailing Caverns",15,24],["The Deadmines",17,26],
+ ["Shadowfang Keep",20,30],["Blackfathom Deeps",24,32],["Excavation Site: Wetlands",26,33,1],["City of Dalaran",28,35,1],
  ["Gnomeregan",29,38],["Razorfen Kraul",29,38],["Scarlet Monastery: Graveyard",30,38],["Scarlet Monastery: Library",33,41],
  ["The Drowned City",35,40,1],["Scarlet Monastery: Armory",36,44],["Razorfen Downs",37,46],["Scarlet Monastery: Cathedral",38,46],
  ["Krol'dok Stronghold",40,45,1],["Uldaman",41,51],["Zul'Farrak",44,54],["Maraudon",46,55],["Alcaz Prison",48,53,1],
