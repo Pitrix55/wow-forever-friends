@@ -371,6 +371,7 @@ dialog.cdlg::backdrop{background:rgba(5,4,3,.72);backdrop-filter:blur(3px)}
 .weap .slot:is(:hover,:focus-visible) .tip{transform:translate(-50%,0)}
 .tip b{display:block;font-size:15px;color:var(--qd)}
 .tip .ty{display:flex;justify-content:space-between;color:#cfc6b4}
+.tip .ty.wpn{color:#f0ece2}
 .tip .il{color:#f2c84b}
 .tip .st{color:#fff}
 .tip .gr{color:#1eff00}
@@ -696,7 +697,9 @@ function render(d){
   const t=d.updated?Date.parse(d.updated):0;
   $("updated").textContent=(d.source==="blizzard"?"Blizzard API":d.source||"data")+" · updated "+(ago(t)||"–");
   $("updated").style.setProperty("--dot",Date.now()-t<2*36e5?"#5fd35f":"#d9a33a");
-  CH=Array.isArray(d.chronicle)?d.chronicle:[];
+  // older item events lost their event type (the item's type was stored under the same key)
+  const EVT=new Set(["level","dungeon","rep","item","prof","guild"]);
+  CH=(Array.isArray(d.chronicle)?d.chronicle:[]).map(e=>EVT.has(e.type)?e:{...e,type:"item",itype:e.itype??e.type});
   drawRoad(byLvl);renderCards();renderFame();renderCompare();renderChronicle();renderLevels();renderDungeons();
   if(!render.done){render.done=1;fromHash()}else if(dlg.open)fromHash()
 }
@@ -712,9 +715,12 @@ const REPC={Hated:"#c0392b",Hostile:"#e0482f",Unfriendly:"#e67e22",Neutral:"#e0b
 const QD={POOR:"#9d9d9d",COMMON:"#ffffff",UNCOMMON:"#1eff00",RARE:"#3a9bff",EPIC:"#b56cff",LEGENDARY:"#ff8000"};
 const dlg=$("prof");
 // el="span" for tooltips that sit inside a line of text (a <div> there would break the paragraph)
+// one item tooltip for the whole site: name in its quality colour, slot on the left, armour/weapon kind on the right
 function tipHtml(g,slotLabel,el="div"){const o=c=>`<${el} class="${c}">`,c=`</${el}>`;
-  return `${o("tip")}<b>${esc(g.name)}</b>${o("ty")}<span>${esc(slotLabel||"")}</span><span>${esc(g.type||"")}</span>${c}
-    ${g.ilvl?`${o("il")}Item level ${esc(g.ilvl)}${c}`:""}${g.armor?`${o("st")}${esc(g.armor)}${c}`:""}
+  const raw=g.itype??(g.type&&g.type!=="item"?g.type:""),kind=String(raw||"").split(" · ")[0];
+  slotLabel=String(slotLabel||"").replace(/^Ring\b/,"Finger").replace(/ \d$/,"");
+  return `${o("tip")}<b style="color:${QD[g.quality]||"var(--qd)"}">${esc(g.name)}</b>${o("ty")}<span>${esc(slotLabel||"")}</span><span>${kind&&kind!=="Miscellaneous"?esc(kind):""}</span>${c}
+    ${g.ilvl?`${o("il")}Item level ${esc(g.ilvl)}${c}`:""}${g.weapon?.damage?`${o("ty wpn")}<span>${esc(g.weapon.damage)}</span><span>${esc(g.weapon.speed||"")}</span>${c}`:""}${g.weapon?.dps?`${o("st")}${esc(g.weapon.dps)}${c}`:""}${g.armor?`${o("st")}${esc(g.armor)}${c}`:""}
     ${(g.stats||[]).map(x=>`${o("st")}${esc(x)}${c}`).join("")}${(g.enchant||[]).map(x=>`${o("gr")}${esc(x)}${c}`).join("")}
     ${(g.spells||[]).map(x=>`${o("gr")}${esc(x)}${c}`).join("")}${g.req?`${o("rq")}Requires level ${esc(g.req)}${c}`:""}${c}`;
 }

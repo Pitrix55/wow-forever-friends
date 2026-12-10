@@ -330,6 +330,9 @@ async function fetchOne(full) {
           ilvl: level, icon: await itemIcon(e), id: e.item?.id ?? null,
           type: [name(e.item_subclass), name(e.inventory_type)].filter(Boolean).join(" · "),
           armor: e.armor?.display?.display_string ?? (e.armor?.value ? `${e.armor.value} Armor` : null),
+          // weapons: damage range, speed and damage per second, as the game shows them
+          weapon: e.weapon ? { damage: e.weapon.damage?.display_string ?? null, speed: e.weapon.attack_speed?.display_string ?? null,
+            dps: e.weapon.dps?.display_string ?? null } : null,
           stats: (e.stats || []).map((x) => x.display?.display_string).filter(Boolean),
           spells: (e.spells || []).map((x) => x.description).filter(Boolean),
           enchant: (e.enchantments || []).map((x) => x.display_string).filter(Boolean),

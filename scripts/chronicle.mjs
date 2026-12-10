@@ -40,7 +40,7 @@ export function chronicleEvents(old, rec, now = Date.now()) {
     for (const g of rec.gear)
       if (g.id && !had.has(g.id) && GOOD_LOOT.has(g.quality))
         add("item", { name: g.name, quality: g.quality, icon: g.icon || null, slot: g.slotName || g.slot, ilvl: g.ilvl ?? null,
-          id: g.id, type: g.type || null, armor: g.armor || null, stats: g.stats || [], spells: g.spells || [], enchant: g.enchant || [], req: g.req ?? null });
+          id: g.id, itype: g.type || null, armor: g.armor || null, weapon: g.weapon || null, stats: g.stats || [], spells: g.spells || [], enchant: g.enchant || [], req: g.req ?? null });
   }
 
   // Professions: learned, every 25 points, or reached the current cap.
@@ -62,6 +62,9 @@ export function chronicleEvents(old, rec, now = Date.now()) {
   return ev;
 }
 
+// Older item events stored the item's type under "type" and so lost their event type; repair them.
+const EVENT_TYPES = new Set(["level", "dungeon", "rep", "item", "prof", "guild"]);
+const fixEvent = (e) => (EVENT_TYPES.has(e.type) ? e : { ...e, type: "item", itype: e.itype ?? e.type ?? null });
 export function mergeChronicle(prev = [], fresh = [], keep = 400) {
-  return [...fresh, ...prev].sort((a, b) => b.t - a.t).slice(0, keep);
+  return [...fresh, ...prev].map(fixEvent).sort((a, b) => b.t - a.t).slice(0, keep);
 }
