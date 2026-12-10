@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:22:35.139Z",
+ "updated": "2026-12-10T14:01:23.960Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -760,7 +760,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T07:22:33.216Z",
+   "fetched": "2026-12-10T14:01:21.712Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1423,7 +1423,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T07:22:33.831Z",
+   "fetched": "2026-12-10T14:01:22.349Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1448,25 +1448,25 @@
   {
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
-   "level": 33,
-   "xp": 51482,
-   "xpMax": 58600,
+   "level": 34,
+   "xp": 10932,
+   "xpMax": 62800,
    "race": "Troll",
    "cls": "Warlock",
    "spec": "Destruction",
    "talents": [
     {
      "name": "Destruction",
-     "points": 24
+     "points": 25
     }
    ],
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 30.9,
+   "ilvl": 31.3,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796843069000,
+   "lastLogin": 1796911231000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1675,17 +1675,17 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "name": "Brilliant Gold Ring",
-     "quality": "UNCOMMON",
-     "ilvl": 31,
+     "name": "Nogg's Gold Ring",
+     "quality": "RARE",
+     "ilvl": 35,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
-     "id": 9362,
+     "id": 9588,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+4 Stamina",
-      "+4 Spirit"
+      "+10 Stamina",
+      "+3 Defense"
      ],
      "spells": [],
      "enchant": [],
@@ -1705,6 +1705,24 @@
      "stats": [],
      "spells": [
       "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)"
+     ],
+     "enchant": [],
+     "req": null
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "name": "Satchel of Potions",
+     "quality": "UNCOMMON",
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "id": 280766,
+     "type": "Miscellaneous · Trinket",
+     "armor": null,
+     "weapon": null,
+     "stats": [],
+     "spells": [
+      "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
      ],
      "enchant": [],
      "req": null
@@ -1801,21 +1819,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5655,
+     "value": 5755,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3222,
+     "value": 3247,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1063,
+     "value": 1088,
      "max": 12000
     },
     {
@@ -1829,7 +1847,7 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1255,
+     "value": 1280,
      "max": 6000
     },
     {
@@ -1879,6 +1897,20 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 175,
+     "max": 3000
+    },
+    {
+     "name": "Darkmoon Faire",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
+     "name": "Windshapers",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
      "max": 3000
     },
     {
@@ -1973,7 +2005,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 75,
+     "skill": 79,
      "max": 150,
      "primary": true
     },
@@ -2044,11 +2076,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3594,
+     "v": 3605,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3555,
+     "v": 3566,
      "g": "Combat"
     },
     "Critters killed": {
@@ -2060,11 +2092,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1834,
+     "v": 1843,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 73,
+     "v": 74,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -2072,7 +2104,7 @@
      "g": "Deaths"
     },
     "Deaths from falling": {
-     "v": 4,
+     "v": 5,
      "g": "Deaths"
     },
     "Resurrected by soulstones": {
@@ -2080,7 +2112,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 281,
+     "v": 285,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -2092,7 +2124,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 88,
+     "v": 92,
      "g": "Travel"
     },
     "Hearthstones used": {
@@ -2108,39 +2140,39 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1659,
+     "v": 1301,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1921,
+     "v": 1297,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 32,
+     "v": 8,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 43,
+     "v": 17,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 100,
+     "v": 74,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 98,
+     "v": 55,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 103,
+     "v": 50,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 440,
+     "v": 96,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 28,
+     "v": 6,
      "g": "Attributes"
     },
     "Spell power": {
@@ -2149,46 +2181,46 @@
     }
    },
    "sheet": {
-    "health": 1659,
-    "power": 1921,
+    "health": 1301,
+    "power": 1297,
     "powerType": "Mana",
     "strength": {
-     "base": 32,
-     "value": 32
+     "base": 33,
+     "value": 8
     },
     "agility": {
-     "base": 35,
-     "value": 43
+     "base": 36,
+     "value": 17
     },
     "stamina": {
      "base": 42,
-     "value": 100
+     "value": 74
     },
     "intellect": {
-     "base": 57,
-     "value": 98
+     "base": 59,
+     "value": 55
     },
     "spirit": {
-     "base": 65,
-     "value": 103
+     "base": 66,
+     "value": 50
     },
-    "attackPower": 28,
-    "mhMin": 12.8,
-    "mhMax": 21.8,
+    "attackPower": 6,
+    "mhMin": 2.7,
+    "mhMax": 4.9,
     "mhSpeed": 1.4,
-    "mhDps": 12.4,
-    "meleeCrit": 5,
+    "mhDps": 2.7,
+    "meleeCrit": 2.7,
     "meleeHit": 0,
     "rangedAttackPower": 6,
     "rangedCrit": 0,
     "spellPower": 51,
     "healing": 102,
-    "spellCrit": 4.9,
+    "spellCrit": 3.4,
     "spellHit": 0,
-    "manaRegen": 100,
-    "armor": 440,
-    "defense": 160,
-    "dodge": 5.3,
+    "manaRegen": 67,
+    "armor": 96,
+    "defense": 163,
+    "dodge": 3.1,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2200,7 +2232,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T07:22:34.166Z",
+   "fetched": "2026-12-10T14:01:23.063Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2209,6 +2241,10 @@
     {
      "d": "2026-12-09",
      "level": 33
+    },
+    {
+     "d": "2026-12-10",
+     "level": 34
     }
    ],
    "milestones": [
@@ -2239,6 +2275,10 @@
     {
      "t": 1796841387000,
      "lv": 33.879
+    },
+    {
+     "t": 1796911231000,
+     "lv": 34.174
     }
    ]
   },
@@ -2899,7 +2939,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T07:22:34.519Z",
+   "fetched": "2026-12-10T14:01:23.394Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3735,7 +3775,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T07:22:35.138Z",
+   "fetched": "2026-12-10T14:01:23.959Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3803,6 +3843,7 @@
   "7370": 31,
   "9362": 31,
   "9395": 34,
+  "9588": 35,
   "9623": 37,
   "9795": 26,
   "9799": 26,
@@ -3882,6 +3923,7 @@
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
+  "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9623": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "9795": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
   "9799": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
@@ -3928,6 +3970,33 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796911231000,
+   "slug": "rup-rechtik",
+   "type": "level",
+   "level": 34
+  },
+  {
+   "t": 1796911231000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Nogg's Gold Ring",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+   "slot": "Ring 2",
+   "ilvl": 35,
+   "id": 9588,
+   "itype": "Miscellaneous · Finger",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+10 Stamina",
+    "+3 Defense"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
   {
    "t": 1796852240000,
    "slug": "dadaron-khum",
