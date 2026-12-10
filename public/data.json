@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:01:08.973Z",
+ "updated": "2026-12-10T21:15:46.677Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -760,7 +760,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:01:04.994Z",
+   "fetched": "2026-12-10T21:15:44.809Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1423,7 +1423,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:01:05.470Z",
+   "fetched": "2026-12-10T21:15:45.283Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1449,7 +1449,7 @@
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
    "level": 34,
-   "xp": 26530,
+   "xp": 52685,
    "xpMax": 62800,
    "race": "Troll",
    "cls": "Warlock",
@@ -1463,10 +1463,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.3,
+   "ilvl": 31.8,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796926200000,
+   "lastLogin": 1796937007000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1749,27 +1749,25 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Honed Stiletto of the Physician",
-     "quality": "UNCOMMON",
-     "ilvl": 30,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
-     "id": 15242,
-     "type": "Dagger · One-Hand",
+     "name": "Hypnotic Blade",
+     "quality": "RARE",
+     "ilvl": 39,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135643.jpg",
+     "id": 7714,
+     "type": "Dagger · Main Hand",
      "armor": null,
      "weapon": {
-      "damage": "10 - 19 Damage",
+      "damage": "17 - 32 Damage",
       "speed": "Speed 1.40",
-      "dps": "(10.4 damage per second)"
+      "dps": "(17.5 damage per second)"
      },
      "stats": [
-      "+3 Intellect",
-      "+4 Stamina",
-      "+15 Spell Damage",
-      "+45 Spell Healing"
+      "+8 Intellect",
+      "+3 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 25
+     "req": 34
     },
     {
      "slot": "OFF_HAND",
@@ -1819,28 +1817,28 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5792,
+     "value": 5880,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3285,
+     "value": 3372,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1126,
+     "value": 1213,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1430,
+     "value": 1780,
      "max": 6000
     },
     {
@@ -1909,14 +1907,9 @@
    ],
    "dungeons": [
     {
-     "name": "Ragefire Chasm",
+     "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 1,
-     "bosses": [
-      {
-       "boss": "Bazzalan",
-       "kills": 1
-      }
-     ],
+     "bosses": [],
      "tier": "Novice Spelunker"
     },
     {
@@ -1968,6 +1961,18 @@
       }
      ],
      "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Graveyard",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Library",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -1979,7 +1984,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 2,
+     "done": 4,
      "total": 10
     },
     {
@@ -1991,7 +1996,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 79,
+     "skill": 80,
      "max": 150,
      "primary": true
     },
@@ -2022,7 +2027,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 22,
+     "v": 23,
      "g": "Fun"
     },
     "Bandages used": {
@@ -2030,7 +2035,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 22,
+     "v": 23,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -2038,15 +2043,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 89,
+     "v": 106,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 121,
+     "v": 135,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 49,
+     "v": 51,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2058,19 +2063,19 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 9,
+     "v": 10,
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3621,
+     "v": 3807,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3582,
+     "v": 3765,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 37,
+     "v": 40,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -2078,11 +2083,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1857,
+     "v": 1937,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 75,
+     "v": 80,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -2090,19 +2095,23 @@
      "g": "Deaths"
     },
     "Deaths from falling": {
-     "v": 5,
+     "v": 6,
      "g": "Deaths"
+    },
+    "Spirit returned to body by shamans": {
+     "v": 1,
+     "g": "Other"
     },
     "Resurrected by soulstones": {
      "v": 7,
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 288,
+     "v": 292,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 68,
+     "v": 69,
      "g": "Questing"
     },
     "Fish caught": {
@@ -2110,11 +2119,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 92,
+     "v": 93,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 48,
+     "v": 49,
      "g": "Travel"
     },
     "LOLs": {
@@ -2122,15 +2131,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 5,
+     "v": 4,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1781,
+     "v": 1721,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1972,
+     "v": 2047,
      "g": "Attributes"
     },
     "Strength": {
@@ -2142,15 +2151,15 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 106,
+     "v": 102,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 100,
+     "v": 105,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 100,
+     "v": 103,
      "g": "Attributes"
     },
     "Armor": {
@@ -2162,13 +2171,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 51,
+     "v": 80,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1781,
-    "power": 1972,
+    "health": 1721,
+    "power": 2047,
     "powerType": "Mana",
     "strength": {
      "base": 33,
@@ -2180,33 +2189,33 @@
     },
     "stamina": {
      "base": 42,
-     "value": 106
+     "value": 102
     },
     "intellect": {
      "base": 59,
-     "value": 100
+     "value": 105
     },
     "spirit": {
      "base": 66,
-     "value": 100
+     "value": 103
     },
     "attackPower": 29,
-    "mhMin": 12.9,
-    "mhMax": 21.9,
+    "mhMin": 19.9,
+    "mhMax": 34.9,
     "mhSpeed": 1.4,
-    "mhDps": 12.4,
-    "meleeCrit": 4.9,
+    "mhDps": 19.6,
+    "meleeCrit": 5,
     "meleeHit": 0,
     "rangedAttackPower": 6,
     "rangedCrit": 0,
-    "spellPower": 51,
-    "healing": 102,
-    "spellCrit": 4.8,
+    "spellPower": 80,
+    "healing": 101,
+    "spellCrit": 5,
     "spellHit": 0,
-    "manaRegen": 98,
+    "manaRegen": 100,
     "armor": 442,
-    "defense": 165,
-    "dodge": 5.3,
+    "defense": 167,
+    "dodge": 5.4,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2218,7 +2227,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:01:05.783Z",
+   "fetched": "2026-12-10T21:15:45.882Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2269,6 +2278,10 @@
     {
      "t": 1796926200000,
      "lv": 34.422
+    },
+    {
+     "t": 1796937007000,
+     "lv": 34.839
     }
    ]
   },
@@ -3003,7 +3016,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:01:08.469Z",
+   "fetched": "2026-12-10T21:15:46.188Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3847,7 +3860,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-10T21:01:08.972Z",
+   "fetched": "2026-12-10T21:15:46.676Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3917,6 +3930,7 @@
   "7368": 34,
   "7370": 31,
   "7684": 35,
+  "7714": 39,
   "9362": 31,
   "9395": 34,
   "9588": 35,
@@ -4004,6 +4018,7 @@
   "7368": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
   "7370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
   "7684": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+  "7714": "https://render.worldofwarcraft.com/forever-eu/icons/56/135643.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
@@ -4056,6 +4071,58 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1796937007000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Ragefire Chasm or Hall of Thanes",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796937007000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Graveyard",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796937007000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Library",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1796937007000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Hypnotic Blade",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135643.jpg",
+   "slot": "Main Hand",
+   "ilvl": 39,
+   "id": 7714,
+   "itype": "Dagger · Main Hand",
+   "armor": null,
+   "weapon": {
+    "damage": "17 - 32 Damage",
+    "speed": "Speed 1.40",
+    "dps": "(17.5 damage per second)"
+   },
+   "stats": [
+    "+8 Intellect",
+    "+3 Spirit"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 34
+  },
   {
    "t": 1796936212000,
    "slug": "dadaron-khum",
