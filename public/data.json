@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:45:44.832Z",
+ "updated": "2026-12-11T14:15:38.201Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T09:45:43.076Z",
+   "fetched": "2026-12-11T14:15:36.216Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T09:45:43.559Z",
+   "fetched": "2026-12-11T14:15:36.789Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2259,7 +2259,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T09:45:43.846Z",
+   "fetched": "2026-12-11T14:15:37.090Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2321,7 +2321,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 32,
-   "xp": 18351,
+   "xp": 21002,
    "xpMax": 54500,
    "race": "Undead",
    "cls": "Mage",
@@ -2342,7 +2342,7 @@
    "ilvl": 33.1,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796981462000,
+   "lastLogin": 1796997730000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2702,7 +2702,7 @@
      "name": "Gelkis Clan Centaur",
      "standing": "Friendly",
      "tier": 4,
-     "value": 140,
+     "value": 360,
      "max": 6000
     },
     {
@@ -2755,17 +2755,10 @@
      "max": 3000
     },
     {
-     "name": "Windshapers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
      "name": "Magram Clan Centaur",
      "standing": "Hostile",
      "tier": 1,
-     "value": 2075,
+     "value": 975,
      "max": 3000
     }
    ],
@@ -2883,11 +2876,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 442,
+     "v": 445,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 283,
+     "v": 284,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2903,11 +2896,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2764,
+     "v": 2775,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2721,
+     "v": 2732,
      "g": "Combat"
     },
     "Critters killed": {
@@ -2915,7 +2908,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1811,
+     "v": 1822,
      "g": "Combat"
     },
     "Deaths": {
@@ -3042,7 +3035,7 @@
     "spellHit": 4,
     "manaRegen": 95,
     "armor": 393,
-    "defense": 150,
+    "defense": 151,
     "dodge": 4.5,
     "parry": 0,
     "block": 0,
@@ -3055,7 +3048,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T09:45:44.126Z",
+   "fetched": "2026-12-11T14:15:37.408Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3106,6 +3099,10 @@
     {
      "t": 1796981462000,
      "lv": 32.337
+    },
+    {
+     "t": 1796997730000,
+     "lv": 32.385
     }
    ]
   },
@@ -3912,7 +3909,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T09:45:44.831Z",
+   "fetched": "2026-12-11T14:15:38.200Z",
    "history": [
     {
      "d": "2026-12-08",
