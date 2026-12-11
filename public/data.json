@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:15:38.201Z",
+ "updated": "2026-12-11T16:01:06.801Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T14:15:36.216Z",
+   "fetched": "2026-12-11T16:01:05.067Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T14:15:36.789Z",
+   "fetched": "2026-12-11T16:01:05.555Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2259,7 +2259,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T14:15:37.090Z",
+   "fetched": "2026-12-11T16:01:05.830Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2321,7 +2321,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 32,
-   "xp": 21002,
+   "xp": 46108,
    "xpMax": 54500,
    "race": "Undead",
    "cls": "Mage",
@@ -2342,7 +2342,7 @@
    "ilvl": 33.1,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1796997730000,
+   "lastLogin": 1797004108000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2667,28 +2667,35 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 4101,
+     "value": 4188,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5195,
+     "value": 5395,
+     "max": 6000
+    },
+    {
+     "name": "Gelkis Clan Centaur",
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 5190,
      "max": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4185,
+     "value": 4272,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2795,
+     "value": 3032,
      "max": 6000
     },
     {
@@ -2696,13 +2703,6 @@
      "standing": "Friendly",
      "tier": 4,
      "value": 1473,
-     "max": 6000
-    },
-    {
-     "name": "Gelkis Clan Centaur",
-     "standing": "Friendly",
-     "tier": 4,
-     "value": 360,
      "max": 6000
     },
     {
@@ -2756,10 +2756,10 @@
     },
     {
      "name": "Magram Clan Centaur",
-     "standing": "Hostile",
-     "tier": 1,
-     "value": 975,
-     "max": 3000
+     "standing": "Hated",
+     "tier": 0,
+     "value": 12825,
+     "max": 36000
     }
    ],
    "dungeons": [
@@ -2864,7 +2864,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 40,
+     "v": 45,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -2876,11 +2876,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 445,
+     "v": 454,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 284,
+     "v": 294,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2896,19 +2896,19 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2775,
+     "v": 2811,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2732,
+     "v": 2767,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 43,
+     "v": 44,
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1822,
+     "v": 1859,
      "g": "Combat"
     },
     "Deaths": {
@@ -2924,11 +2924,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 264,
+     "v": 271,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 38,
+     "v": 40,
      "g": "Questing"
     },
     "Fish caught": {
@@ -2944,7 +2944,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 37,
+     "v": 38,
      "g": "Travel"
     },
     "Waves": {
@@ -3035,7 +3035,7 @@
     "spellHit": 4,
     "manaRegen": 95,
     "armor": 393,
-    "defense": 151,
+    "defense": 152,
     "dodge": 4.5,
     "parry": 0,
     "block": 0,
@@ -3048,7 +3048,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T14:15:37.408Z",
+   "fetched": "2026-12-11T16:01:06.109Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3103,6 +3103,10 @@
     {
      "t": 1796997730000,
      "lv": 32.385
+    },
+    {
+     "t": 1797004108000,
+     "lv": 32.846
     }
    ]
   },
@@ -3909,7 +3913,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T14:15:38.200Z",
+   "fetched": "2026-12-11T16:01:06.800Z",
    "history": [
     {
      "d": "2026-12-08",
