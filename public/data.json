@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:45:36.133Z",
+ "updated": "2026-12-12T22:30:51.666Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T21:45:33.316Z",
+   "fetched": "2026-12-12T22:30:49.590Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T21:45:34.010Z",
+   "fetched": "2026-12-12T22:30:50.081Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T21:45:34.495Z",
+   "fetched": "2026-12-12T22:30:50.566Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2402,7 +2402,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 33,
-   "xp": 25416,
+   "xp": 48831,
    "xpMax": 58600,
    "race": "Undead",
    "cls": "Mage",
@@ -2423,7 +2423,7 @@
    "ilvl": 33.9,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797084785000,
+   "lastLogin": 1797114091000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2766,7 +2766,7 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 4476,
+     "value": 4501,
      "max": 12000
     },
     {
@@ -2780,56 +2780,56 @@
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5495,
+     "value": 5595,
      "max": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4522,
+     "value": 4547,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3245,
+     "value": 3270,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1585,
+     "value": 1660,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2561,
+     "value": 2711,
      "max": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2549,
+     "value": 2624,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2549,
+     "value": 2624,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2549,
+     "value": 2624,
      "max": 3000
     },
     {
@@ -2857,7 +2857,7 @@
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
-     "value": 35375,
+     "value": 34625,
      "max": 36000
     },
     {
@@ -2962,7 +2962,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 13,
+     "v": 14,
      "g": "Fun"
     },
     "Bandages used": {
@@ -2970,11 +2970,11 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 46,
+     "v": 51,
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 30,
+     "v": 34,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -2982,11 +2982,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 458,
+     "v": 479,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 300,
+     "v": 315,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3002,11 +3002,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 2825,
+     "v": 2884,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 2781,
+     "v": 2840,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3014,11 +3014,11 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 1873,
+     "v": 1931,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 76,
+     "v": 78,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3030,11 +3030,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 285,
+     "v": 292,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 55,
+     "v": 59,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3042,7 +3042,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 76,
+     "v": 78,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3134,15 +3134,15 @@
     "meleeCrit": 1.2,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.3,
+    "rangedCrit": 4.4,
     "spellPower": 86,
     "healing": 89,
     "spellCrit": 3.9,
     "spellHit": 4,
     "manaRegen": 103,
     "armor": 404,
-    "defense": 153,
-    "dodge": 4.4,
+    "defense": 156,
+    "dodge": 4.5,
     "parry": 0,
     "block": 0,
     "res": {
@@ -3154,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T21:45:34.762Z",
+   "fetched": "2026-12-12T22:30:50.846Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3221,6 +3221,10 @@
     {
      "t": 1797084785000,
      "lv": 33.434
+    },
+    {
+     "t": 1797114091000,
+     "lv": 33.833
     }
    ]
   },
@@ -4032,7 +4036,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T21:45:36.132Z",
+   "fetched": "2026-12-12T22:30:51.665Z",
    "history": [
     {
      "d": "2026-12-08",
