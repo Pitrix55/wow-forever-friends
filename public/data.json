@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:01:07.050Z",
+ "updated": "2026-12-12T20:30:50.808Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:01:04.793Z",
+   "fetched": "2026-12-12T20:30:48.499Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:01:05.354Z",
+   "fetched": "2026-12-12T20:30:49.056Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:01:05.924Z",
+   "fetched": "2026-12-12T20:30:49.613Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3154,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:01:06.228Z",
+   "fetched": "2026-12-12T20:30:49.934Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3228,7 +3228,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 36,
-   "xp": 27595,
+   "xp": 36483,
    "xpMax": 71600,
    "race": "Orc",
    "cls": "Shaman",
@@ -3245,7 +3245,7 @@
    "ilvl": 31.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797105409000,
+   "lastLogin": 1797106855000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3590,35 +3590,35 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 4482,
+     "value": 4645,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 945,
+     "value": 995,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 575,
+     "value": 625,
      "max": 12000
     },
     {
      "name": "Magram Clan Centaur",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4595,
+     "value": 5095,
      "max": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1456,
+     "value": 1543,
      "max": 6000
     },
     {
@@ -3695,7 +3695,7 @@
      "name": "Gelkis Clan Centaur",
      "standing": "Hated",
      "tier": 0,
-     "value": 16025,
+     "value": 13525,
      "max": 36000
     }
    ],
@@ -3835,11 +3835,11 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 21,
+     "v": 22,
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 196,
+     "v": 197,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -3867,11 +3867,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4287,
+     "v": 4293,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4224,
+     "v": 4230,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3883,7 +3883,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2005,
+     "v": 2011,
      "g": "Combat"
     },
     "Deaths": {
@@ -3899,7 +3899,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 274,
+     "v": 277,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4027,7 +4027,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:01:07.049Z",
+   "fetched": "2026-12-12T20:30:50.807Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4070,6 +4070,10 @@
     {
      "t": 1797105409000,
      "lv": 36.385
+    },
+    {
+     "t": 1797106855000,
+     "lv": 36.51
     }
    ]
   }
