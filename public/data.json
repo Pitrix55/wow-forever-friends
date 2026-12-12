@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:01:02.938Z",
+ "updated": "2026-12-12T18:01:12.703Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T16:01:00.227Z",
+   "fetched": "2026-12-12T18:01:09.760Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T16:01:00.783Z",
+   "fetched": "2026-12-12T18:01:10.503Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1481,7 +1481,7 @@
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
    "level": 37,
-   "xp": 52684,
+   "xp": 62366,
    "xpMax": 76100,
    "race": "Troll",
    "cls": "Warlock",
@@ -1499,10 +1499,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 32.7,
+   "ilvl": 32.8,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797090430000,
+   "lastLogin": 1797097928000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1636,22 +1636,21 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Enchanted Sandals",
-     "quality": "RARE",
-     "ilvl": null,
+     "name": "Nightsky Boots",
+     "quality": "UNCOMMON",
+     "ilvl": 34,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
-     "id": 279843,
+     "id": 6406,
      "type": "Cloth · Feet",
-     "armor": "36 Armor",
+     "armor": "32 Armor",
      "weapon": null,
      "stats": [
-      "+10 Stamina",
-      "+9 Spell Power",
-      "+50 Bonus Armor"
+      "+4 Intellect",
+      "+8 Stamina"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 29
     },
     {
      "slot": "WRIST",
@@ -1937,13 +1936,6 @@
      "max": 3000
     },
     {
-     "name": "The Defilers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
-    },
-    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -2110,7 +2102,7 @@
     {
      "name": "First Aid",
      "skill": 60,
-     "max": 75,
+     "max": 150,
      "primary": false
     }
    ],
@@ -2208,7 +2200,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 336,
+     "v": 337,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -2220,11 +2212,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 117,
+     "v": 118,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 56,
+     "v": 57,
      "g": "Travel"
     },
     "LOLs": {
@@ -2236,11 +2228,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1778,
+     "v": 1748,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2035,
+     "v": 2095,
      "g": "Attributes"
     },
     "Strength": {
@@ -2252,11 +2244,11 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 101,
+     "v": 99,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 99,
+     "v": 103,
      "g": "Attributes"
     },
     "Spirit": {
@@ -2264,7 +2256,7 @@
      "g": "Attributes"
     },
     "Armor": {
-     "v": 510,
+     "v": 456,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2272,13 +2264,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 118,
+     "v": 109,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1778,
-    "power": 2035,
+    "health": 1748,
+    "power": 2095,
     "powerType": "Mana",
     "strength": {
      "base": 34,
@@ -2290,11 +2282,11 @@
     },
     "stamina": {
      "base": 45,
-     "value": 101
+     "value": 99
     },
     "intellect": {
      "base": 64,
-     "value": 99
+     "value": 103
     },
     "spirit": {
      "base": 71,
@@ -2309,12 +2301,12 @@
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 0,
-    "spellPower": 118,
-    "healing": 142,
-    "spellCrit": 4.5,
+    "spellPower": 109,
+    "healing": 133,
+    "spellCrit": 4.6,
     "spellHit": 0,
     "manaRegen": 104,
-    "armor": 510,
+    "armor": 456,
     "defense": 174,
     "dodge": 5.1,
     "parry": 0,
@@ -2328,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T16:01:01.830Z",
+   "fetched": "2026-12-12T18:01:11.210Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2399,6 +2391,10 @@
     {
      "t": 1797090430000,
      "lv": 37.692
+    },
+    {
+     "t": 1797097928000,
+     "lv": 37.82
     }
    ]
   },
@@ -3158,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T16:01:02.143Z",
+   "fetched": "2026-12-12T18:01:11.614Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4031,7 +4027,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T16:01:02.937Z",
+   "fetched": "2026-12-12T18:01:12.703Z",
    "history": [
     {
      "d": "2026-12-08",
