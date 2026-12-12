@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:15:40.093Z",
+ "updated": "2026-12-12T16:01:02.938Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T14:15:36.004Z",
+   "fetched": "2026-12-12T16:01:00.227Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T14:15:36.700Z",
+   "fetched": "2026-12-12T16:01:00.783Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1480,9 +1480,9 @@
   {
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
-   "level": 36,
-   "xp": 29060,
-   "xpMax": 71600,
+   "level": 37,
+   "xp": 52684,
+   "xpMax": 76100,
    "race": "Troll",
    "cls": "Warlock",
    "spec": "Destruction",
@@ -1490,15 +1490,19 @@
     {
      "name": "Destruction",
      "points": 27
+    },
+    {
+     "name": "Affliction",
+     "points": 1
     }
    ],
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 32.9,
+   "ilvl": 32.7,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797034660000,
+   "lastLogin": 1797090430000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1580,7 +1584,9 @@
       "+12 Spirit"
      ],
      "spells": [],
-     "enchant": [],
+     "enchant": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "req": null
     },
     {
@@ -1622,27 +1628,30 @@
       "+5 Health Per 5 Sec."
      ],
      "spells": [],
-     "enchant": [],
+     "enchant": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "req": 24
     },
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Nightsky Boots",
-     "quality": "UNCOMMON",
-     "ilvl": 34,
+     "name": "Enchanted Sandals",
+     "quality": "RARE",
+     "ilvl": null,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
-     "id": 6406,
+     "id": 279843,
      "type": "Cloth · Feet",
-     "armor": "32 Armor",
+     "armor": "36 Armor",
      "weapon": null,
      "stats": [
-      "+4 Intellect",
-      "+8 Stamina"
+      "+10 Stamina",
+      "+9 Spell Power",
+      "+50 Bonus Armor"
      ],
      "spells": [],
      "enchant": [],
-     "req": 29
+     "req": null
     },
     {
      "slot": "WRIST",
@@ -1704,17 +1713,18 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "name": "Nogg's Gold Ring",
-     "quality": "RARE",
-     "ilvl": 35,
+     "name": "Solid Gold Band",
+     "quality": "UNCOMMON",
+     "ilvl": null,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
-     "id": 9588,
+     "id": 279845,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+10 Stamina",
-      "+3 Defense"
+      "+4 Spell Damage",
+      "+11 Spell Healing",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -1846,63 +1856,63 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 6192,
+     "value": 6452,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3685,
+     "value": 3831,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 2032,
+     "value": 2103,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2673,
+     "value": 2745,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1524,
+     "value": 1624,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2443,
+     "value": 2643,
      "max": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2356,
+     "value": 2456,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2356,
+     "value": 2456,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2356,
+     "value": 2456,
      "max": 3000
     },
     {
@@ -1927,7 +1937,7 @@
      "max": 3000
     },
     {
-     "name": "Darkspear Raiders",
+     "name": "The Defilers",
      "standing": "Neutral",
      "tier": 3,
      "value": 0,
@@ -1937,7 +1947,7 @@
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
-     "value": 34625,
+     "value": 33625,
      "max": 36000
     }
    ],
@@ -1995,6 +2005,12 @@
      "kills": 1,
      "bosses": [],
      "tier": "Novice Spelunker"
+    },
+    {
+     "name": "City of Dalaran",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Blackfathom Deeps",
@@ -2057,7 +2073,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 7,
+     "done": 8,
      "total": 10
     },
     {
@@ -2075,7 +2091,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 82,
+     "skill": 95,
      "max": 150,
      "primary": true
     },
@@ -2108,23 +2124,27 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 25,
+     "v": 29,
      "g": "Consumables"
     },
     "Mana potions": {
      "v": 7,
      "g": "Consumables"
     },
+    "Elixirs": {
+     "v": 1,
+     "g": "Consumables"
+    },
     "Drinks": {
-     "v": 111,
+     "v": 131,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 149,
+     "v": 166,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 55,
+     "v": 56,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2136,19 +2156,27 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 14,
+     "v": 15,
      "g": "Dungeons"
     },
+    "Shade of the Archmage Kills (City of Dalaran)": {
+     "v": 1,
+     "g": "Other"
+    },
+    "Lyn the Ignored Kills (City of Dalaran)": {
+     "v": 1,
+     "g": "Other"
+    },
     "Total kills": {
-     "v": 4314,
+     "v": 4713,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4270,
+     "v": 4668,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 42,
+     "v": 43,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -2156,11 +2184,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2103,
+     "v": 2269,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 82,
+     "v": 85,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -2168,7 +2196,7 @@
      "g": "Deaths"
     },
     "Deaths from falling": {
-     "v": 6,
+     "v": 7,
      "g": "Deaths"
     },
     "Spirit returned to body by shamans": {
@@ -2180,11 +2208,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 308,
+     "v": 336,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 75,
+     "v": 100,
      "g": "Questing"
     },
     "Fish caught": {
@@ -2192,11 +2220,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 108,
+     "v": 117,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 53,
+     "v": 56,
      "g": "Travel"
     },
     "LOLs": {
@@ -2204,15 +2232,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 7,
+     "v": 9,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1738,
+     "v": 1778,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2044,
+     "v": 2035,
      "g": "Attributes"
     },
     "Strength": {
@@ -2220,23 +2248,23 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 47,
+     "v": 48,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 100,
-     "g": "Attributes"
-    },
-    "Intellect": {
      "v": 101,
      "g": "Attributes"
     },
+    "Intellect": {
+     "v": 99,
+     "g": "Attributes"
+    },
     "Spirit": {
-     "v": 98,
+     "v": 104,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 390,
+     "v": 510,
      "g": "Attributes"
     },
     "Attack power": {
@@ -2244,33 +2272,33 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 105,
+     "v": 118,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1738,
-    "power": 2044,
+    "health": 1778,
+    "power": 2035,
     "powerType": "Mana",
     "strength": {
      "base": 34,
      "value": 34
     },
     "agility": {
-     "base": 37,
-     "value": 47
+     "base": 38,
+     "value": 48
     },
     "stamina": {
-     "base": 44,
-     "value": 100
-    },
-    "intellect": {
-     "base": 62,
+     "base": 45,
      "value": 101
     },
+    "intellect": {
+     "base": 64,
+     "value": 99
+    },
     "spirit": {
-     "base": 70,
-     "value": 98
+     "base": 71,
+     "value": 104
     },
     "attackPower": 24,
     "mhMin": 19.4,
@@ -2281,14 +2309,14 @@
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 0,
-    "spellPower": 105,
-    "healing": 122,
-    "spellCrit": 4.7,
+    "spellPower": 118,
+    "healing": 142,
+    "spellCrit": 4.5,
     "spellHit": 0,
-    "manaRegen": 100,
-    "armor": 390,
-    "defense": 171,
-    "dodge": 5.2,
+    "manaRegen": 104,
+    "armor": 510,
+    "defense": 174,
+    "dodge": 5.1,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2300,7 +2328,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T14:15:37.088Z",
+   "fetched": "2026-12-12T16:01:01.830Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2317,6 +2345,10 @@
     {
      "d": "2026-12-12",
      "level": 36
+    },
+    {
+     "d": "2026-12-12",
+     "level": 37
     }
    ],
    "milestones": [
@@ -2363,6 +2395,10 @@
     {
      "t": 1797034660000,
      "lv": 36.406
+    },
+    {
+     "t": 1797090430000,
+     "lv": 37.692
     }
    ]
   },
@@ -3122,7 +3158,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T14:15:38.961Z",
+   "fetched": "2026-12-12T16:01:02.143Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3995,7 +4031,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T14:15:40.092Z",
+   "fetched": "2026-12-12T16:01:02.937Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4235,10 +4271,48 @@
   "273654": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
+  "279843": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "279845": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797090430000,
+   "slug": "rup-rechtik",
+   "type": "level",
+   "level": 37
+  },
+  {
+   "t": 1797090430000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "City of Dalaran",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797090430000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Enchanted Sandals",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+   "slot": "Feet",
+   "ilvl": null,
+   "id": 279843,
+   "itype": "Cloth · Feet",
+   "armor": "36 Armor",
+   "weapon": null,
+   "stats": [
+    "+10 Stamina",
+    "+9 Spell Power",
+    "+50 Bonus Armor"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
   {
    "t": 1797084785000,
    "slug": "dadaron-khum",
