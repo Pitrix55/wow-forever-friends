@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:30:50.808Z",
+ "updated": "2026-12-12T21:45:36.133Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:30:48.499Z",
+   "fetched": "2026-12-12T21:45:33.316Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:30:49.056Z",
+   "fetched": "2026-12-12T21:45:34.010Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:30:49.613Z",
+   "fetched": "2026-12-12T21:45:34.495Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3154,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:30:49.934Z",
+   "fetched": "2026-12-12T21:45:34.762Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3228,7 +3228,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 36,
-   "xp": 36483,
+   "xp": 61320,
    "xpMax": 71600,
    "race": "Orc",
    "cls": "Shaman",
@@ -3242,10 +3242,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.9,
+   "ilvl": 30.6,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797106855000,
+   "lastLogin": 1797111798000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3409,42 +3409,44 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Resilient Bands",
+     "name": "Silkstream Cuffs",
      "quality": "UNCOMMON",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132600.jpg",
-     "id": 14402,
+     "ilvl": 38,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+     "id": 16791,
      "type": "Cloth · Wrist",
-     "armor": "18 Armor",
+     "armor": "22 Armor",
      "weapon": null,
      "stats": [
+      "+5 Intellect",
       "+4 Stamina",
       "+4 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 24
+     "req": null
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "name": "Dokebi Gloves",
+     "name": "Braidfur Gloves",
      "quality": "UNCOMMON",
-     "ilvl": 32,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
-     "id": 14583,
+     "ilvl": 38,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
+     "id": 16873,
      "type": "Leather · Hands",
-     "armor": "60 Armor",
+     "armor": "66 Armor",
      "weapon": null,
      "stats": [
-      "+6 Intellect",
-      "+6 Stamina"
+      "+7 Intellect",
+      "+5 Stamina",
+      "+4 Spirit"
      ],
      "spells": [],
      "enchant": [
       "Enchanted: Stamina +2 and Armor +16"
      ],
-     "req": 27
+     "req": null
     },
     {
      "slot": "FINGER_1",
@@ -3544,27 +3546,22 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Corpsemaker",
-     "quality": "RARE",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135562.jpg",
-     "id": 6687,
-     "type": "Axe · Two-Hand",
+     "name": "Fishing Pole",
+     "quality": "COMMON",
+     "ilvl": 1,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg",
+     "id": 6256,
+     "type": "Fishing Pole · Two-Hand",
      "armor": null,
      "weapon": {
-      "damage": "88 - 132 Damage",
-      "speed": "Speed 3.80",
-      "dps": "(28.9 damage per second)"
+      "damage": "2 - 4 Damage",
+      "speed": "Speed 3.00",
+      "dps": "(1.0 damage per second)"
      },
-     "stats": [
-      "+15 Strength",
-      "+8 Stamina"
-     ],
+     "stats": [],
      "spells": [],
-     "enchant": [
-      "Windfury 1"
-     ],
-     "req": 29
+     "enchant": [],
+     "req": null
     },
     {
      "slot": "RANGED",
@@ -3590,35 +3587,35 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 4645,
+     "value": 4707,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 995,
+     "value": 1057,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 625,
+     "value": 800,
      "max": 12000
     },
     {
      "name": "Magram Clan Centaur",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5095,
+     "value": 5115,
      "max": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1543,
+     "value": 1681,
      "max": 6000
     },
     {
@@ -3674,7 +3671,7 @@
      "name": "Argent Dawn",
      "standing": "Neutral",
      "tier": 3,
-     "value": 400,
+     "value": 650,
      "max": 3000
     },
     {
@@ -3695,7 +3692,7 @@
      "name": "Gelkis Clan Centaur",
      "standing": "Hated",
      "tier": 0,
-     "value": 13525,
+     "value": 13425,
      "max": 36000
     }
    ],
@@ -3802,7 +3799,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 224,
+     "skill": 225,
      "max": 300,
      "primary": true
     },
@@ -3814,7 +3811,7 @@
     },
     {
      "name": "Fishing",
-     "skill": 4,
+     "skill": 6,
      "max": 75,
      "primary": false
     },
@@ -3846,6 +3843,10 @@
      "v": 24,
      "g": "Consumables"
     },
+    "Killed by players": {
+     "v": 1,
+     "g": "Deaths"
+    },
     "Duels won": {
      "v": 2,
      "g": "PvP"
@@ -3867,11 +3868,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4293,
+     "v": 4326,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4230,
+     "v": 4263,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3883,11 +3884,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2011,
+     "v": 2038,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 20,
+     "v": 21,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3898,20 +3899,24 @@
      "v": 2,
      "g": "Deaths"
     },
+    "Redeemed by paladins": {
+     "v": 1,
+     "g": "Other"
+    },
     "Quests completed": {
-     "v": 277,
+     "v": 283,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 55,
+     "v": 62,
      "g": "Questing"
     },
     "Fish caught": {
-     "v": 3,
+     "v": 5,
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 79,
+     "v": 80,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3935,15 +3940,15 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1877,
+     "v": 1742,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2464,
+     "v": 2569,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 88,
+     "v": 73,
      "g": "Attributes"
     },
     "Agility": {
@@ -3951,37 +3956,37 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 113,
+     "v": 104,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 126,
+     "v": 133,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 98,
+     "v": 102,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 644,
+     "v": 654,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 380,
+     "v": 357,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 54,
+     "v": 56,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1877,
-    "power": 2464,
+    "health": 1742,
+    "power": 2569,
     "powerType": "Mana",
     "strength": {
      "base": 58,
-     "value": 88
+     "value": 73
     },
     "agility": {
      "base": 33,
@@ -3989,35 +3994,35 @@
     },
     "stamina": {
      "base": 60,
-     "value": 113
+     "value": 104
     },
     "intellect": {
      "base": 51,
-     "value": 126
+     "value": 133
     },
     "spirit": {
      "base": 64,
-     "value": 98
+     "value": 102
     },
-    "attackPower": 380,
-    "mhMin": 191.1,
-    "mhMax": 235.1,
-    "mhSpeed": 3.8,
-    "mhDps": 56.1,
-    "meleeCrit": 9,
+    "attackPower": 357,
+    "mhMin": 78.5,
+    "mhMax": 80.5,
+    "mhSpeed": 3,
+    "mhDps": 26.5,
+    "meleeCrit": 5,
     "meleeHit": 0,
     "rangedAttackPower": 26,
     "rangedCrit": 5,
-    "spellPower": 54,
-    "healing": 61,
-    "spellCrit": 11,
+    "spellPower": 56,
+    "healing": 63,
+    "spellCrit": 11.2,
     "spellHit": 0,
-    "manaRegen": 92,
-    "armor": 644,
-    "defense": 172,
-    "dodge": 3.9,
-    "parry": 4.7,
-    "block": 4.7,
+    "manaRegen": 95,
+    "armor": 654,
+    "defense": 174,
+    "dodge": 4,
+    "parry": 4.8,
+    "block": 4.8,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4027,7 +4032,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T20:30:50.807Z",
+   "fetched": "2026-12-12T21:45:36.132Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4074,6 +4079,10 @@
     {
      "t": 1797106855000,
      "lv": 36.51
+    },
+    {
+     "t": 1797111798000,
+     "lv": 36.856
     }
    ]
   }
@@ -4098,6 +4107,7 @@
   "5970": 23,
   "6096": 1,
   "6125": 1,
+  "6256": 1,
   "6392": 29,
   "6394": 27,
   "6406": 34,
@@ -4163,6 +4173,8 @@
   "15690": 41,
   "15697": 38,
   "16740": 31,
+  "16791": 38,
+  "16873": 38,
   "16887": 30,
   "16894": 21,
   "16975": 27,
@@ -4196,6 +4208,7 @@
   "5970": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
   "6096": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg",
   "6125": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
+  "6256": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg",
   "6392": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
   "6394": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "6406": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -4261,6 +4274,8 @@
   "15690": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
   "15697": "https://render.worldofwarcraft.com/forever-eu/icons/56/132543.jpg",
   "16740": "https://render.worldofwarcraft.com/forever-eu/icons/56/132952.jpg",
+  "16791": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+  "16873": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
   "16887": "https://render.worldofwarcraft.com/forever-eu/icons/56/135474.jpg",
   "16894": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "16975": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg",
@@ -4280,6 +4295,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797111798000,
+   "slug": "happy-todothat",
+   "type": "prof",
+   "name": "Skinning",
+   "skill": 225,
+   "max": 300,
+   "capped": false
+  },
   {
    "t": 1797090430000,
    "slug": "rup-rechtik",
