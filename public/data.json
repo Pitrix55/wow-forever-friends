@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:01:12.703Z",
+ "updated": "2026-12-12T18:45:42.010Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:01:09.760Z",
+   "fetched": "2026-12-12T18:45:39.893Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:01:10.503Z",
+   "fetched": "2026-12-12T18:45:40.469Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1502,7 +1502,7 @@
    "ilvl": 32.8,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797097928000,
+   "lastLogin": 1797100720000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:01:11.210Z",
+   "fetched": "2026-12-12T18:45:40.959Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3154,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:01:11.614Z",
+   "fetched": "2026-12-12T18:45:41.258Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4027,7 +4027,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:01:12.703Z",
+   "fetched": "2026-12-12T18:45:42.009Z",
    "history": [
     {
      "d": "2026-12-08",
