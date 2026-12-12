@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:45:42.010Z",
+ "updated": "2026-12-12T20:01:07.050Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:45:39.893Z",
+   "fetched": "2026-12-12T20:01:04.793Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:45:40.469Z",
+   "fetched": "2026-12-12T20:01:05.354Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:45:40.959Z",
+   "fetched": "2026-12-12T20:01:05.924Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3154,7 +3154,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:45:41.258Z",
+   "fetched": "2026-12-12T20:01:06.228Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3228,7 +3228,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 36,
-   "xp": 15883,
+   "xp": 27595,
    "xpMax": 71600,
    "race": "Orc",
    "cls": "Shaman",
@@ -3236,7 +3236,7 @@
    "talents": [
     {
      "name": "Enhancement",
-     "points": 25
+     "points": 27
     }
    ],
    "guild": null,
@@ -3245,7 +3245,7 @@
    "ilvl": 31.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1796981140000,
+   "lastLogin": 1797105409000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3590,35 +3590,35 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 4432,
+     "value": 4482,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 820,
+     "value": 945,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 450,
+     "value": 575,
      "max": 12000
     },
     {
      "name": "Magram Clan Centaur",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4335,
+     "value": 4595,
      "max": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1406,
+     "value": 1456,
      "max": 6000
     },
     {
@@ -3695,7 +3695,7 @@
      "name": "Gelkis Clan Centaur",
      "standing": "Hated",
      "tier": 0,
-     "value": 17325,
+     "value": 16025,
      "max": 36000
     }
    ],
@@ -3839,7 +3839,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 193,
+     "v": 196,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -3867,11 +3867,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4269,
+     "v": 4287,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4206,
+     "v": 4224,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3883,11 +3883,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1987,
+     "v": 2005,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 19,
+     "v": 20,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3899,7 +3899,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 272,
+     "v": 274,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -3911,7 +3911,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 78,
+     "v": 79,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -4014,10 +4014,10 @@
     "spellHit": 0,
     "manaRegen": 92,
     "armor": 644,
-    "defense": 169,
-    "dodge": 3.8,
-    "parry": 4.6,
-    "block": 4.6,
+    "defense": 172,
+    "dodge": 3.9,
+    "parry": 4.7,
+    "block": 4.7,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4027,7 +4027,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-12T18:45:42.009Z",
+   "fetched": "2026-12-12T20:01:07.049Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4066,6 +4066,10 @@
     {
      "t": 1796981140000,
      "lv": 36.222
+    },
+    {
+     "t": 1797105409000,
+     "lv": 36.385
     }
    ]
   }
