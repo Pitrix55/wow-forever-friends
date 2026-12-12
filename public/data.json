@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:01:06.801Z",
+ "updated": "2026-12-12T00:30:53.734Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T16:01:05.067Z",
+   "fetched": "2026-12-12T00:30:50.122Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T16:01:05.555Z",
+   "fetched": "2026-12-12T00:30:50.663Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1480,25 +1480,25 @@
   {
    "slug": "rup-rechtik",
    "name": "Rup Rechtik",
-   "level": 34,
-   "xp": 52685,
-   "xpMax": 62800,
+   "level": 36,
+   "xp": 29060,
+   "xpMax": 71600,
    "race": "Troll",
    "cls": "Warlock",
    "spec": "Destruction",
    "talents": [
     {
      "name": "Destruction",
-     "points": 25
+     "points": 27
     }
    ],
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 31.8,
+   "ilvl": 32.9,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796937007000,
+   "lastLogin": 1797034660000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/136/14132104-main-raw.png",
    "gear": [
@@ -1525,43 +1525,42 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "name": "Crystal Starfire Medallion",
-     "quality": "UNCOMMON",
-     "ilvl": 31,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
-     "id": 5003,
+     "name": "Stygian Bone Amulet",
+     "quality": "RARE",
+     "ilvl": 32,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+     "id": 6695,
      "type": "Miscellaneous · Neck",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+4 Intellect",
       "+4 Stamina",
-      "+3 Spirit"
+      "+5 Spell Power",
+      "+12 Spell Damage Vs Undead"
      ],
      "spells": [],
      "enchant": [],
-     "req": 26
+     "req": 29
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "name": "Elder's Mantle of the Hierophant",
-     "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135057.jpg",
-     "id": 7367,
+     "name": "Berylline Pads",
+     "quality": "RARE",
+     "ilvl": 36,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+     "id": 4197,
      "type": "Cloth · Shoulder",
-     "armor": "34 Armor",
+     "armor": "39 Armor",
      "weapon": null,
      "stats": [
-      "+7 Stamina",
-      "+2 Spell Damage",
-      "+6 Spell Healing",
-      "+4 Spirit"
+      "+10 Intellect",
+      "+5 Stamina",
+      "+7 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": 28
+     "req": null
     },
     {
      "slot": "CHEST",
@@ -1629,42 +1628,40 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Conjurer's Shoes of the Owl",
+     "name": "Nightsky Boots",
      "quality": "UNCOMMON",
-     "ilvl": 35,
+     "ilvl": 34,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
-     "id": 9845,
+     "id": 6406,
      "type": "Cloth · Feet",
      "armor": "32 Armor",
      "weapon": null,
      "stats": [
-      "+7 Intellect",
-      "+7 Spirit"
+      "+4 Intellect",
+      "+8 Stamina"
      ],
      "spells": [],
-     "enchant": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "req": 30
+     "enchant": [],
+     "req": 29
     },
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Gallan Cuffs",
+     "name": "Conjurer's Bracers of the Whale",
      "quality": "UNCOMMON",
-     "ilvl": 36,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
-     "id": 2032,
+     "ilvl": 35,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+     "id": 9846,
      "type": "Cloth · Wrist",
-     "armor": "21 Armor",
+     "armor": "20 Armor",
      "weapon": null,
      "stats": [
-      "+7 Intellect",
-      "+3 Stamina"
+      "+5 Stamina",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 30
     },
     {
      "slot": "HANDS",
@@ -1688,17 +1685,17 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "name": "Seal of Sylvanas",
-     "quality": "RARE",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
-     "id": 6414,
+     "name": "Snake Hoop",
+     "quality": "UNCOMMON",
+     "ilvl": 31,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133348.jpg",
+     "id": 6750,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+8 Stamina",
-      "+6 Attack Power"
+      "+5 Intellect",
+      "+6 Spell Power"
      ],
      "spells": [],
      "enchant": [],
@@ -1762,17 +1759,17 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "name": "Crystal Thread Cloak",
+     "name": "Grimsteel Cape",
      "quality": "UNCOMMON",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
-     "id": 273654,
+     "ilvl": 33,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg",
+     "id": 4643,
      "type": "Cloth · Back",
-     "armor": "21 Armor",
+     "armor": "23 Armor",
      "weapon": null,
      "stats": [
-      "+4 Stamina",
-      "+40 Bonus Armor"
+      "+2 Agility",
+      "+7 Stamina"
      ],
      "spells": [],
      "enchant": [],
@@ -1804,17 +1801,17 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "name": "Witch's Finger",
+     "name": "Omega Orb",
      "quality": "RARE",
-     "ilvl": 30,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135474.jpg",
-     "id": 16887,
+     "ilvl": 41,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg",
+     "id": 7749,
      "type": "Miscellaneous · Held In Off-hand",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+8 Intellect",
-      "+4 Stamina"
+      "+3 Mana Regeneration per 5 sec",
+      "+9 Spell Power"
      ],
      "spells": [],
      "enchant": [],
@@ -1849,63 +1846,63 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5880,
+     "value": 6192,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3372,
+     "value": 3685,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1213,
+     "value": 2032,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1780,
+     "value": 2673,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1374,
+     "value": 1524,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2368,
+     "value": 2443,
      "max": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2281,
+     "value": 2356,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2281,
+     "value": 2356,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2281,
+     "value": 2356,
      "max": 3000
     },
     {
@@ -1930,6 +1927,13 @@
      "max": 3000
     },
     {
+     "name": "Darkspear Raiders",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
@@ -1938,6 +1942,26 @@
     }
    ],
    "dungeons": [
+    {
+     "name": "Scarlet Monastery: Library",
+     "kills": 2,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery",
+     "bosses": [
+      {
+       "boss": "Scarlet Commander Mograine",
+       "kills": 1
+      },
+      {
+       "boss": "High Inquisitor Whitemane",
+       "kills": 1
+      }
+     ],
+     "kills": 2
+    },
     {
      "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 1,
@@ -2001,9 +2025,26 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "Scarlet Monastery: Library",
+     "name": "Scarlet Monastery: Armory",
      "kills": 1,
      "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Cathedral",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Razorfen Kraul",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Charlga Razorflank",
+       "kills": 1
+      }
+     ],
      "tier": "Experienced Spelunker"
     }
    ],
@@ -2016,7 +2057,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 4,
+     "done": 7,
      "total": 10
     },
     {
@@ -2027,15 +2068,15 @@
    ],
    "professions": [
     {
-     "name": "Skinning",
-     "skill": 80,
-     "max": 150,
+     "name": "Tailoring",
+     "skill": 1,
+     "max": 75,
      "primary": true
     },
     {
-     "name": "Herbalism",
-     "skill": 32,
-     "max": 75,
+     "name": "Skinning",
+     "skill": 82,
+     "max": 150,
      "primary": true
     },
     {
@@ -2067,7 +2108,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 23,
+     "v": 25,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -2075,15 +2116,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 106,
+     "v": 111,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 135,
+     "v": 149,
      "g": "Consumables"
     },
     "Healthstones": {
-     "v": 51,
+     "v": 55,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -2095,19 +2136,19 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 10,
+     "v": 14,
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3807,
+     "v": 4314,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3765,
+     "v": 4270,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 40,
+     "v": 42,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -2115,15 +2156,15 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1937,
+     "v": 2103,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 80,
+     "v": 82,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 6,
+     "v": 7,
      "g": "Deaths"
     },
     "Deaths from falling": {
@@ -2139,11 +2180,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 292,
+     "v": 308,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 69,
+     "v": 75,
      "g": "Questing"
     },
     "Fish caught": {
@@ -2151,11 +2192,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 93,
+     "v": 108,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 49,
+     "v": 53,
      "g": "Travel"
     },
     "LOLs": {
@@ -2163,91 +2204,91 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 4,
+     "v": 7,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1721,
+     "v": 1738,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2047,
+     "v": 2044,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 33,
+     "v": 34,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 44,
+     "v": 47,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 102,
+     "v": 100,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 105,
+     "v": 101,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 103,
+     "v": 98,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 442,
+     "v": 390,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 29,
+     "v": 24,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 80,
+     "v": 105,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1721,
-    "power": 2047,
+    "health": 1738,
+    "power": 2044,
     "powerType": "Mana",
     "strength": {
-     "base": 33,
-     "value": 33
+     "base": 34,
+     "value": 34
     },
     "agility": {
-     "base": 36,
-     "value": 44
+     "base": 37,
+     "value": 47
     },
     "stamina": {
-     "base": 42,
-     "value": 102
+     "base": 44,
+     "value": 100
     },
     "intellect": {
-     "base": 59,
-     "value": 105
+     "base": 62,
+     "value": 101
     },
     "spirit": {
-     "base": 66,
-     "value": 103
+     "base": 70,
+     "value": 98
     },
-    "attackPower": 29,
-    "mhMin": 19.9,
-    "mhMax": 34.9,
+    "attackPower": 24,
+    "mhMin": 19.4,
+    "mhMax": 34.4,
     "mhSpeed": 1.4,
-    "mhDps": 19.6,
-    "meleeCrit": 5,
+    "mhDps": 19.2,
+    "meleeCrit": 4.8,
     "meleeHit": 0,
-    "rangedAttackPower": 6,
+    "rangedAttackPower": 0,
     "rangedCrit": 0,
-    "spellPower": 80,
-    "healing": 101,
-    "spellCrit": 5,
+    "spellPower": 105,
+    "healing": 122,
+    "spellCrit": 4.7,
     "spellHit": 0,
     "manaRegen": 100,
-    "armor": 442,
-    "defense": 167,
-    "dodge": 5.4,
+    "armor": 390,
+    "defense": 171,
+    "dodge": 5.2,
     "parry": 0,
     "block": 0,
     "res": {
@@ -2259,7 +2300,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T16:01:05.830Z",
+   "fetched": "2026-12-12T00:30:52.641Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2272,6 +2313,10 @@
     {
      "d": "2026-12-10",
      "level": 34
+    },
+    {
+     "d": "2026-12-12",
+     "level": 36
     }
    ],
    "milestones": [
@@ -2314,6 +2359,10 @@
     {
      "t": 1796937007000,
      "lv": 34.839
+    },
+    {
+     "t": 1797034660000,
+     "lv": 36.406
     }
    ]
   },
@@ -3048,7 +3097,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T16:01:06.109Z",
+   "fetched": "2026-12-12T00:30:52.949Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3913,7 +3962,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-11T16:01:06.800Z",
+   "fetched": "2026-12-12T00:30:53.733Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3967,6 +4016,7 @@
   "4197": 36,
   "4317": 25,
   "4322": 33,
+  "4643": 33,
   "4712": 29,
   "4722": 32,
   "5003": 31,
@@ -3977,6 +4027,7 @@
   "6125": 1,
   "6392": 29,
   "6394": 27,
+  "6406": 34,
   "6409": 34,
   "6414": 29,
   "6505": 24,
@@ -3985,6 +4036,7 @@
   "6599": 29,
   "6687": 34,
   "6690": 34,
+  "6695": 32,
   "6740": 29,
   "6750": 31,
   "6910": 31,
@@ -3998,6 +4050,7 @@
   "7684": 35,
   "7711": 38,
   "7714": 39,
+  "7749": 41,
   "9362": 31,
   "9395": 34,
   "9588": 35,
@@ -4058,6 +4111,7 @@
   "4197": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "4317": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
   "4322": "https://render.worldofwarcraft.com/forever-eu/icons/56/133133.jpg",
+  "4643": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg",
   "4712": "https://render.worldofwarcraft.com/forever-eu/icons/56/132521.jpg",
   "4722": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
   "5003": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
@@ -4068,6 +4122,7 @@
   "6125": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
   "6392": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
   "6394": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+  "6406": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "6409": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
   "6414": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
   "6505": "https://render.worldofwarcraft.com/forever-eu/icons/56/135141.jpg",
@@ -4076,6 +4131,7 @@
   "6599": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg",
   "6687": "https://render.worldofwarcraft.com/forever-eu/icons/56/135562.jpg",
   "6690": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg",
+  "6695": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
   "6740": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
   "6750": "https://render.worldofwarcraft.com/forever-eu/icons/56/133348.jpg",
   "6910": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg",
@@ -4089,6 +4145,7 @@
   "7684": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "7711": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "7714": "https://render.worldofwarcraft.com/forever-eu/icons/56/135643.jpg",
+  "7749": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
@@ -4143,6 +4200,136 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "level",
+   "level": 35
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "level",
+   "level": 36
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Library",
+   "n": 1,
+   "total": 2,
+   "first": false
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery",
+   "n": 2,
+   "total": 2,
+   "first": true
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Armory",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Cathedral",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "dungeon",
+   "name": "Razorfen Kraul",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Stygian Bone Amulet",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+   "slot": "Neck",
+   "ilvl": 32,
+   "id": 6695,
+   "itype": "Miscellaneous · Neck",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+4 Stamina",
+    "+5 Spell Power",
+    "+12 Spell Damage Vs Undead"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 29
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Berylline Pads",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+   "slot": "Shoulders",
+   "ilvl": 36,
+   "id": 4197,
+   "itype": "Cloth · Shoulder",
+   "armor": "39 Armor",
+   "weapon": null,
+   "stats": [
+    "+10 Intellect",
+    "+5 Stamina",
+    "+7 Spell Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "item",
+   "name": "Omega Orb",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg",
+   "slot": "Off Hand",
+   "ilvl": 41,
+   "id": 7749,
+   "itype": "Miscellaneous · Held In Off-hand",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+3 Mana Regeneration per 5 sec",
+    "+9 Spell Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
+  {
+   "t": 1797034660000,
+   "slug": "rup-rechtik",
+   "type": "prof",
+   "name": "Tailoring",
+   "skill": 1,
+   "learned": true
+  },
   {
    "t": 1796981462000,
    "slug": "dadaron-khum",
