@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:15:42.172Z",
+ "updated": "2026-12-13T18:23:46.866Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T11:15:40.231Z",
+   "fetched": "2026-12-13T18:23:44.886Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T11:15:40.703Z",
+   "fetched": "2026-12-13T18:23:45.376Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T11:15:41.192Z",
+   "fetched": "2026-12-13T18:23:45.877Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3158,7 +3158,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T11:15:41.473Z",
+   "fetched": "2026-12-13T18:23:46.152Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3243,25 +3243,25 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 36,
-   "xp": 61320,
-   "xpMax": 71600,
+   "level": 37,
+   "xp": 485,
+   "xpMax": 76100,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
    "talents": [
     {
      "name": "Enhancement",
-     "points": 27
+     "points": 28
     }
    ],
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 30.6,
+   "ilvl": 33,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797111798000,
+   "lastLogin": 1797186119000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3562,22 +3562,27 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Fishing Pole",
-     "quality": "COMMON",
-     "ilvl": 1,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg",
-     "id": 6256,
-     "type": "Fishing Pole · Two-Hand",
+     "name": "Corpsemaker",
+     "quality": "RARE",
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135562.jpg",
+     "id": 6687,
+     "type": "Axe · Two-Hand",
      "armor": null,
      "weapon": {
-      "damage": "2 - 4 Damage",
-      "speed": "Speed 3.00",
-      "dps": "(1.0 damage per second)"
+      "damage": "88 - 132 Damage",
+      "speed": "Speed 3.80",
+      "dps": "(28.9 damage per second)"
      },
-     "stats": [],
+     "stats": [
+      "+15 Strength",
+      "+8 Stamina"
+     ],
      "spells": [],
-     "enchant": [],
-     "req": null
+     "enchant": [
+      "Windfury 1"
+     ],
+     "req": 29
     },
     {
      "slot": "RANGED",
@@ -3815,7 +3820,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 225,
+     "skill": 228,
      "max": 300,
      "primary": true
     },
@@ -3856,7 +3861,7 @@
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 24,
+     "v": 25,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3884,11 +3889,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4326,
+     "v": 4345,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4263,
+     "v": 4282,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3900,11 +3905,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2038,
+     "v": 2054,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 21,
+     "v": 22,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3916,7 +3921,7 @@
      "g": "Deaths"
     },
     "Redeemed by paladins": {
-     "v": 1,
+     "v": 2,
      "g": "Other"
     },
     "Quests completed": {
@@ -3932,7 +3937,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 80,
+     "v": 81,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3956,89 +3961,89 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1742,
+     "v": 1905,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2569,
+     "v": 2618,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 73,
+     "v": 89,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 33,
+     "v": 34,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 104,
+     "v": 113,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 133,
+     "v": 134,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 102,
+     "v": 103,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 654,
+     "v": 656,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 357,
+     "v": 392,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 56,
+     "v": 57,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1742,
-    "power": 2569,
+    "health": 1905,
+    "power": 2618,
     "powerType": "Mana",
     "strength": {
-     "base": 58,
-     "value": 73
+     "base": 59,
+     "value": 89
     },
     "agility": {
-     "base": 33,
-     "value": 33
+     "base": 34,
+     "value": 34
     },
     "stamina": {
-     "base": 60,
-     "value": 104
+     "base": 61,
+     "value": 113
     },
     "intellect": {
-     "base": 51,
-     "value": 133
+     "base": 52,
+     "value": 134
     },
     "spirit": {
-     "base": 64,
-     "value": 102
+     "base": 65,
+     "value": 103
     },
-    "attackPower": 357,
-    "mhMin": 78.5,
-    "mhMax": 80.5,
-    "mhSpeed": 3,
-    "mhDps": 26.5,
-    "meleeCrit": 5,
+    "attackPower": 392,
+    "mhMin": 194.4,
+    "mhMax": 238.4,
+    "mhSpeed": 3.8,
+    "mhDps": 56.9,
+    "meleeCrit": 9,
     "meleeHit": 0,
     "rangedAttackPower": 26,
     "rangedCrit": 5,
-    "spellPower": 56,
-    "healing": 63,
-    "spellCrit": 11.2,
+    "spellPower": 57,
+    "healing": 64,
+    "spellCrit": 11.1,
     "spellHit": 0,
     "manaRegen": 95,
-    "armor": 654,
-    "defense": 174,
-    "dodge": 4,
-    "parry": 4.8,
-    "block": 4.8,
+    "armor": 656,
+    "defense": 175,
+    "dodge": 3.9,
+    "parry": 4.6,
+    "block": 4.6,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4048,7 +4053,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T11:15:42.171Z",
+   "fetched": "2026-12-13T18:23:46.865Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4061,6 +4066,10 @@
     {
      "d": "2026-12-11",
      "level": 36
+    },
+    {
+     "d": "2026-12-13",
+     "level": 37
     }
    ],
    "milestones": [
@@ -4099,6 +4108,10 @@
     {
      "t": 1797111798000,
      "lv": 36.856
+    },
+    {
+     "t": 1797186119000,
+     "lv": 37.006
     }
    ]
   }
@@ -4311,6 +4324,39 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797186119000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 37
+  },
+  {
+   "t": 1797186119000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Corpsemaker",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135562.jpg",
+   "slot": "Main Hand",
+   "ilvl": 34,
+   "id": 6687,
+   "itype": "Axe · Two-Hand",
+   "armor": null,
+   "weapon": {
+    "damage": "88 - 132 Damage",
+    "speed": "Speed 3.80",
+    "dps": "(28.9 damage per second)"
+   },
+   "stats": [
+    "+15 Strength",
+    "+8 Stamina"
+   ],
+   "spells": [],
+   "enchant": [
+    "Windfury 1"
+   ],
+   "req": 29
+  },
   {
    "t": 1797160087000,
    "slug": "dadaron-khum",
