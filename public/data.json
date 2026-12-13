@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:23:46.866Z",
+ "updated": "2026-12-13T21:45:40.337Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -784,7 +784,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T18:23:44.886Z",
+   "fetched": "2026-12-13T21:45:38.250Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1455,7 +1455,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T18:23:45.376Z",
+   "fetched": "2026-12-13T21:45:38.711Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2320,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T18:23:45.877Z",
+   "fetched": "2026-12-13T21:45:39.275Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3158,7 +3158,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T18:23:46.152Z",
+   "fetched": "2026-12-13T21:45:39.632Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3244,7 +3244,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 37,
-   "xp": 485,
+   "xp": 59897,
    "xpMax": 76100,
    "race": "Orc",
    "cls": "Shaman",
@@ -3261,7 +3261,7 @@
    "ilvl": 33,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797186119000,
+   "lastLogin": 1797198018000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3579,9 +3579,7 @@
       "+8 Stamina"
      ],
      "spells": [],
-     "enchant": [
-      "Windfury 1"
-     ],
+     "enchant": [],
      "req": 29
     },
     {
@@ -3608,21 +3606,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 4707,
+     "value": 5257,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 1057,
+     "value": 1663,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 800,
+     "value": 1031,
      "max": 12000
     },
     {
@@ -3636,42 +3634,42 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1681,
+     "value": 1912,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1327,
+     "value": 1480,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2420,
+     "value": 2725,
      "max": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2282,
+     "value": 2435,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2282,
+     "value": 2435,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2282,
+     "value": 2435,
      "max": 3000
     },
     {
@@ -3696,6 +3694,13 @@
      "max": 3000
     },
     {
+     "name": "Windshapers",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 300,
+     "max": 3000
+    },
+    {
      "name": "Darkmoon Faire",
      "standing": "Neutral",
      "tier": 3,
@@ -3706,7 +3711,7 @@
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
-     "value": 34125,
+     "value": 33125,
      "max": 36000
     },
     {
@@ -3820,7 +3825,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 228,
+     "skill": 237,
      "max": 300,
      "primary": true
     },
@@ -3857,11 +3862,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 197,
+     "v": 205,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 25,
+     "v": 28,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3889,11 +3894,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4345,
+     "v": 4474,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4282,
+     "v": 4411,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3905,11 +3910,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2054,
+     "v": 2179,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 22,
+     "v": 24,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3925,11 +3930,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 283,
+     "v": 297,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 62,
+     "v": 64,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3937,7 +3942,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 81,
+     "v": 83,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3945,7 +3950,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 14,
+     "v": 15,
      "g": "Travel"
     },
     "LOLs": {
@@ -3953,7 +3958,7 @@
      "g": "Fun"
     },
     "Waves": {
-     "v": 30,
+     "v": 31,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
@@ -4030,7 +4035,7 @@
     "mhMax": 238.4,
     "mhSpeed": 3.8,
     "mhDps": 56.9,
-    "meleeCrit": 9,
+    "meleeCrit": 9.2,
     "meleeHit": 0,
     "rangedAttackPower": 26,
     "rangedCrit": 5,
@@ -4040,10 +4045,10 @@
     "spellHit": 0,
     "manaRegen": 95,
     "armor": 656,
-    "defense": 175,
-    "dodge": 3.9,
-    "parry": 4.6,
-    "block": 4.6,
+    "defense": 182,
+    "dodge": 4.2,
+    "parry": 4.9,
+    "block": 4.9,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4053,7 +4058,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T18:23:46.865Z",
+   "fetched": "2026-12-13T21:45:40.336Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4112,6 +4117,10 @@
     {
      "t": 1797186119000,
      "lv": 37.006
+    },
+    {
+     "t": 1797198018000,
+     "lv": 37.787
     }
    ]
   }
