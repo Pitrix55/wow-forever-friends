@@ -1,55 +1,54 @@
 {
- "updated": "2026-12-13T21:45:40.337Z",
+ "updated": "2026-12-14T22:45:45.853Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 34,
-   "xp": 42920,
-   "xpMax": 62800,
+   "level": 35,
+   "xp": 29248,
+   "xpMax": 67100,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 24
+     "points": 25
     },
     {
      "name": "Arcane",
      "points": 1
     }
    ],
-   "guild": null,
+   "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 32.2,
+   "ilvl": 32.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1796941548000,
+   "lastLogin": 1797287529000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "name": "Enchanter's Cowl",
+     "name": "Conjurer's Hood of Fiery Wrath",
      "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133133.jpg",
-     "id": 4322,
+     "ilvl": 36,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133134.jpg",
+     "id": 9849,
      "type": "Cloth · Head",
-     "armor": "37 Armor",
+     "armor": "39 Armor",
      "weapon": null,
      "stats": [
-      "+10 Intellect",
-      "+6 Spell Power"
+      "+20 Fire Damage"
      ],
      "spells": [],
      "enchant": [],
-     "req": 28
+     "req": 31
     },
     {
      "slot": "NECK",
@@ -332,7 +331,9 @@
       "+7 Stamina"
      ],
      "spells": [],
-     "enchant": [],
+     "enchant": [
+      "Accuracy"
+     ],
      "req": null
     },
     {
@@ -363,28 +364,28 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5397,
+     "value": 5722,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 1815,
+     "value": 2090,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 442,
+     "value": 567,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2295,
+     "value": 2495,
      "max": 6000
     },
     {
@@ -437,7 +438,7 @@
      "max": 3000
     },
     {
-     "name": "Windshapers",
+     "name": "The Defilers",
      "standing": "Neutral",
      "tier": 3,
      "value": 0,
@@ -541,7 +542,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 218,
+     "skill": 220,
      "max": 300,
      "primary": true
     },
@@ -592,11 +593,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 432,
+     "v": 445,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 238,
+     "v": 247,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -624,15 +625,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3954,
+     "v": 4076,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3857,
+     "v": 3971,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 95,
+     "v": 103,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -640,7 +641,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1786,
+     "v": 1904,
      "g": "Combat"
     },
     "Deaths": {
@@ -664,19 +665,19 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 235,
+     "v": 242,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 74,
+     "v": 82,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 54,
+     "v": 56,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 23,
+     "v": 24,
      "g": "Travel"
     },
     "LOLs": {
@@ -692,11 +693,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1138,
+     "v": 1165,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2247,
+     "v": 2148,
      "g": "Attributes"
     },
     "Strength": {
@@ -712,15 +713,15 @@
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 121,
+     "v": 113,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 114,
+     "v": 115,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 383,
+     "v": 385,
      "g": "Attributes"
     },
     "Attack power": {
@@ -728,13 +729,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 68,
+     "v": 62,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1138,
-    "power": 2247,
+    "health": 1165,
+    "power": 2148,
     "powerType": "Mana",
     "strength": {
      "base": 28,
@@ -749,29 +750,29 @@
      "value": 63
     },
     "intellect": {
-     "base": 67,
-     "value": 121
+     "base": 69,
+     "value": 113
     },
     "spirit": {
-     "base": 71,
-     "value": 114
+     "base": 72,
+     "value": 115
     },
     "attackPower": 19,
     "mhMin": 38.9,
     "mhMax": 56.9,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 1.8,
-    "meleeHit": 0,
+    "meleeCrit": 1.6,
+    "meleeHit": 0.5,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.3,
-    "spellPower": 68,
-    "healing": 75,
-    "spellCrit": 4.2,
-    "spellHit": 0,
-    "manaRegen": 102,
-    "armor": 383,
-    "defense": 158,
+    "rangedCrit": 5.2,
+    "spellPower": 62,
+    "healing": 69,
+    "spellCrit": 3.8,
+    "spellHit": 0.5,
+    "manaRegen": 103,
+    "armor": 385,
+    "defense": 163,
     "dodge": 4.9,
     "parry": 0,
     "block": 0,
@@ -784,7 +785,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T21:45:38.250Z",
+   "fetched": "2026-12-14T22:45:43.905Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -797,6 +798,10 @@
     {
      "d": "2026-12-10",
      "level": 34
+    },
+    {
+     "d": "2026-12-14",
+     "level": 35
     }
    ],
    "milestones": [
@@ -831,6 +836,10 @@
     {
      "t": 1796941548000,
      "lv": 34.683
+    },
+    {
+     "t": 1797287529000,
+     "lv": 35.436
     }
    ]
   },
@@ -1455,7 +1464,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T21:45:38.711Z",
+   "fetched": "2026-12-14T22:45:44.382Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2320,7 +2329,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T21:45:39.275Z",
+   "fetched": "2026-12-14T22:45:44.871Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3158,7 +3167,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T21:45:39.632Z",
+   "fetched": "2026-12-14T22:45:45.162Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4058,7 +4067,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-13T21:45:40.336Z",
+   "fetched": "2026-12-14T22:45:45.852Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4333,6 +4342,18 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797287529000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 35
+  },
+  {
+   "t": 1797287529000,
+   "slug": "pitrix-ashmaker",
+   "type": "guild",
+   "name": "Group of People"
+  },
   {
    "t": 1797186119000,
    "slug": "happy-todothat",
