@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:45:45.853Z",
+ "updated": "2026-12-15T07:30:51.895Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -28,7 +28,7 @@
    "ilvl": 32.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797287529000,
+   "lastLogin": 1797319132000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -436,13 +436,6 @@
      "tier": 3,
      "value": 300,
      "max": 3000
-    },
-    {
-     "name": "The Defilers",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 0,
-     "max": 3000
     }
    ],
    "dungeons": [
@@ -785,7 +778,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-14T22:45:43.905Z",
+   "fetched": "2026-12-15T07:30:49.827Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1464,7 +1457,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-14T22:45:44.382Z",
+   "fetched": "2026-12-15T07:30:50.337Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2329,7 +2322,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-14T22:45:44.871Z",
+   "fetched": "2026-12-15T07:30:50.877Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3167,7 +3160,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-14T22:45:45.162Z",
+   "fetched": "2026-12-15T07:30:51.162Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4067,7 +4060,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-14T22:45:45.852Z",
+   "fetched": "2026-12-15T07:30:51.894Z",
    "history": [
     {
      "d": "2026-12-08",
