@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:45:41.407Z",
+ "updated": "2026-12-15T19:45:30.497Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -778,7 +778,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:45:37.847Z",
+   "fetched": "2026-12-15T19:45:27.356Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1457,7 +1457,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:45:38.852Z",
+   "fetched": "2026-12-15T19:45:27.887Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2322,7 +2322,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:45:39.707Z",
+   "fetched": "2026-12-15T19:45:28.423Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3160,7 +3160,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:45:40.169Z",
+   "fetched": "2026-12-15T19:45:28.755Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3245,45 +3245,47 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 37,
-   "xp": 59897,
-   "xpMax": 76100,
+   "level": 39,
+   "xp": 4288,
+   "xpMax": 85700,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
    "talents": [
     {
      "name": "Enhancement",
-     "points": 28
+     "points": 30
     }
    ],
    "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 33,
+   "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797319957000,
+   "lastLogin": 1797363796000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "name": "Scaled Leather Headband of Intellect",
+     "name": "Saltseer's Helm",
      "quality": "UNCOMMON",
-     "ilvl": 32,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
-     "id": 10406,
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
+     "id": 279930,
      "type": "Leather · Head",
-     "armor": "79 Armor",
+     "armor": "93 Armor",
      "weapon": null,
      "stats": [
-      "+12 Intellect"
+      "+12 Intellect",
+      "+8 Spell Power",
+      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 27
+     "req": null
     },
     {
      "slot": "NECK",
@@ -3365,21 +3367,23 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "name": "Insignia Belt",
-     "quality": "UNCOMMON",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
-     "id": 6409,
-     "type": "Leather · Waist",
-     "armor": "56 Armor",
+     "name": "Briny Sash",
+     "quality": "RARE",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg",
+     "id": 274605,
+     "type": "Cloth · Waist",
+     "armor": "33 Armor",
      "weapon": null,
      "stats": [
-      "+6 Intellect",
-      "+7 Stamina"
+      "+9 Intellect",
+      "+9 Spell Damage",
+      "+26 Spell Healing",
+      "+30 Bonus Armor"
      ],
      "spells": [],
      "enchant": [],
-     "req": 29
+     "req": 35
     },
     {
      "slot": "LEGS",
@@ -3564,27 +3568,28 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Corpsemaker",
+     "name": "Ceremonial Mallet",
      "quality": "RARE",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135562.jpg",
-     "id": 6687,
-     "type": "Axe · Two-Hand",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+     "id": 279885,
+     "type": "Mace · Two-Hand",
      "armor": null,
      "weapon": {
-      "damage": "88 - 132 Damage",
-      "speed": "Speed 3.80",
-      "dps": "(28.9 damage per second)"
+      "damage": "107 - 161 Damage",
+      "speed": "Speed 3.60",
+      "dps": "(37.2 damage per second)"
      },
      "stats": [
-      "+15 Strength",
-      "+8 Stamina"
+      "+15 Stamina",
+      "+22 Attack Power",
+      "+33 Attack Power Vs Undead"
      ],
      "spells": [],
      "enchant": [
       "Windfury 1"
      ],
-     "req": 29
+     "req": null
     },
     {
      "slot": "RANGED",
@@ -3610,21 +3615,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5257,
+     "value": 5695,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 1663,
+     "value": 2101,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1031,
+     "value": 1206,
      "max": 12000
     },
     {
@@ -3638,42 +3643,42 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1912,
+     "value": 2087,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1480,
+     "value": 1780,
      "max": 6000
     },
     {
      "name": "Booty Bay",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 2725,
-     "max": 3000
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 75,
+     "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2435,
+     "value": 2735,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2435,
+     "value": 2735,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2435,
+     "value": 2685,
      "max": 3000
     },
     {
@@ -3796,6 +3801,23 @@
      "tier": "Experienced Spelunker"
     },
     {
+     "name": "Gnomeregan",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Mekgineer Thermaplugg",
+       "kills": 1
+      }
+     ],
+     "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "The Drowned City",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Scarlet Monastery: Library",
      "kills": 1,
      "bosses": [],
@@ -3811,7 +3833,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 5,
+     "done": 7,
      "total": 10
     },
     {
@@ -3854,7 +3876,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 30,
+     "v": 31,
      "g": "Fun"
     },
     "Bandages used": {
@@ -3865,8 +3887,12 @@
      "v": 22,
      "g": "Consumables"
     },
+    "Mana potions": {
+     "v": 2,
+     "g": "Consumables"
+    },
     "Drinks": {
-     "v": 205,
+     "v": 231,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -3886,7 +3912,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 17,
+     "v": 19,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -3898,15 +3924,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4474,
+     "v": 5032,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4411,
+     "v": 4958,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 62,
+     "v": 73,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -3914,7 +3940,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2179,
+     "v": 2273,
      "g": "Combat"
     },
     "Deaths": {
@@ -3934,11 +3960,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 297,
+     "v": 310,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 64,
+     "v": 65,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3946,7 +3972,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 83,
+     "v": 86,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3962,97 +3988,97 @@
      "g": "Fun"
     },
     "Waves": {
-     "v": 31,
+     "v": 33,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 8,
+     "v": 9,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1905,
+     "v": 1999,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2618,
+     "v": 2761,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 89,
+     "v": 76,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 34,
+     "v": 35,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 113,
+     "v": 116,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 134,
+     "v": 140,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 103,
+     "v": 111,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 656,
+     "v": 679,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 392,
+     "v": 398,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 57,
+     "v": 76,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1905,
-    "power": 2618,
+    "health": 1999,
+    "power": 2761,
     "powerType": "Mana",
     "strength": {
-     "base": 59,
-     "value": 89
+     "base": 61,
+     "value": 76
     },
     "agility": {
-     "base": 34,
-     "value": 34
+     "base": 35,
+     "value": 35
     },
     "stamina": {
-     "base": 61,
-     "value": 113
+     "base": 64,
+     "value": 116
     },
     "intellect": {
-     "base": 52,
-     "value": 134
+     "base": 55,
+     "value": 140
     },
     "spirit": {
-     "base": 65,
-     "value": 103
+     "base": 68,
+     "value": 111
     },
-    "attackPower": 392,
-    "mhMin": 194.4,
-    "mhMax": 238.4,
-    "mhSpeed": 3.8,
-    "mhDps": 56.9,
-    "meleeCrit": 9.2,
+    "attackPower": 398,
+    "mhMin": 209.3,
+    "mhMax": 263.3,
+    "mhSpeed": 3.6,
+    "mhDps": 65.7,
+    "meleeCrit": 6,
     "meleeHit": 0,
-    "rangedAttackPower": 26,
+    "rangedAttackPower": 48,
     "rangedCrit": 5,
-    "spellPower": 57,
-    "healing": 64,
+    "spellPower": 76,
+    "healing": 100,
     "spellCrit": 11.1,
     "spellHit": 0,
-    "manaRegen": 95,
-    "armor": 656,
-    "defense": 182,
-    "dodge": 4.2,
-    "parry": 4.9,
-    "block": 4.9,
+    "manaRegen": 100,
+    "armor": 679,
+    "defense": 183,
+    "dodge": 3.8,
+    "parry": 4.5,
+    "block": 4.5,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4062,7 +4088,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:45:41.406Z",
+   "fetched": "2026-12-15T19:45:30.496Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4079,6 +4105,10 @@
     {
      "d": "2026-12-13",
      "level": 37
+    },
+    {
+     "d": "2026-12-15",
+     "level": 39
     }
    ],
    "milestones": [
@@ -4125,6 +4155,10 @@
     {
      "t": 1797198018000,
      "lv": 37.787
+    },
+    {
+     "t": 1797363796000,
+     "lv": 39.05
     }
    ]
   }
@@ -4330,13 +4364,104 @@
   "273024": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "273088": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
   "273654": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
+  "274605": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg",
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "279843": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "279845": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+  "279885": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+  "279930": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 38
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 39
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Gnomeregan",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "The Drowned City",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "rep",
+   "name": "Booty Bay",
+   "standing": "Friendly"
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Briny Sash",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg",
+   "slot": "Waist",
+   "ilvl": null,
+   "id": 274605,
+   "itype": "Cloth · Waist",
+   "armor": "33 Armor",
+   "weapon": null,
+   "stats": [
+    "+9 Intellect",
+    "+9 Spell Damage",
+    "+26 Spell Healing",
+    "+30 Bonus Armor"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 35
+  },
+  {
+   "t": 1797363796000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Ceremonial Mallet",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+   "slot": "Main Hand",
+   "ilvl": null,
+   "id": 279885,
+   "itype": "Mace · Two-Hand",
+   "armor": null,
+   "weapon": {
+    "damage": "107 - 161 Damage",
+    "speed": "Speed 3.60",
+    "dps": "(37.2 damage per second)"
+   },
+   "stats": [
+    "+15 Stamina",
+    "+22 Attack Power",
+    "+33 Attack Power Vs Undead"
+   ],
+   "spells": [],
+   "enchant": [
+    "Windfury 1"
+   ],
+   "req": null
+  },
   {
    "t": 1797319957000,
    "slug": "happy-todothat",
