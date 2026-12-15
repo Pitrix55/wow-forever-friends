@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:30:51.895Z",
+ "updated": "2026-12-15T07:45:41.407Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -778,7 +778,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:30:49.827Z",
+   "fetched": "2026-12-15T07:45:37.847Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1457,7 +1457,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:30:50.337Z",
+   "fetched": "2026-12-15T07:45:38.852Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2322,7 +2322,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:30:50.877Z",
+   "fetched": "2026-12-15T07:45:39.707Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3160,7 +3160,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:30:51.162Z",
+   "fetched": "2026-12-15T07:45:40.169Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3257,13 +3257,13 @@
      "points": 28
     }
    ],
-   "guild": null,
+   "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
    "ilvl": 33,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797198018000,
+   "lastLogin": 1797319957000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3581,7 +3581,9 @@
       "+8 Stamina"
      ],
      "spells": [],
-     "enchant": [],
+     "enchant": [
+      "Windfury 1"
+     ],
      "req": 29
     },
     {
@@ -4060,7 +4062,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-15T07:30:51.894Z",
+   "fetched": "2026-12-15T07:45:41.406Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4335,6 +4337,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797319957000,
+   "slug": "happy-todothat",
+   "type": "guild",
+   "name": "Group of People"
+  },
   {
    "t": 1797287529000,
    "slug": "pitrix-ashmaker",
