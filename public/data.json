@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:30:40.149Z",
+ "updated": "2026-12-17T19:15:58.867Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 35,
-   "xp": 29248,
+   "xp": 48356,
    "xpMax": 67100,
    "race": "Orc",
    "cls": "Mage",
@@ -28,7 +28,7 @@
    "ilvl": 32.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797319132000,
+   "lastLogin": 1797534387000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -331,9 +331,7 @@
       "+7 Stamina"
      ],
      "spells": [],
-     "enchant": [
-      "Accuracy"
-     ],
+     "enchant": [],
      "req": null
     },
     {
@@ -535,7 +533,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 220,
+     "skill": 228,
      "max": 300,
      "primary": true
     },
@@ -574,7 +572,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 27,
+     "v": 30,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -586,11 +584,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 445,
+     "v": 452,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 247,
+     "v": 255,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -618,11 +616,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4076,
+     "v": 4137,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3971,
+     "v": 4032,
      "g": "Combat"
     },
     "Critters killed": {
@@ -634,7 +632,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1904,
+     "v": 1946,
      "g": "Combat"
     },
     "Deaths": {
@@ -658,11 +656,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 242,
+     "v": 243,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 82,
+     "v": 84,
      "g": "Questing"
     },
     "Flight paths taken": {
@@ -756,16 +754,16 @@
     "mhSpeed": 2.9,
     "mhDps": 16.5,
     "meleeCrit": 1.6,
-    "meleeHit": 0.5,
+    "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.2,
+    "rangedCrit": 5.3,
     "spellPower": 62,
     "healing": 69,
     "spellCrit": 3.8,
-    "spellHit": 0.5,
+    "spellHit": 0,
     "manaRegen": 103,
     "armor": 385,
-    "defense": 163,
+    "defense": 165,
     "dodge": 4.9,
     "parry": 0,
     "block": 0,
@@ -778,7 +776,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-16T21:30:35.043Z",
+   "fetched": "2026-12-17T19:15:54.989Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -833,6 +831,10 @@
     {
      "t": 1797287529000,
      "lv": 35.436
+    },
+    {
+     "t": 1797534387000,
+     "lv": 35.721
     }
    ]
   },
@@ -1457,7 +1459,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-16T21:30:35.700Z",
+   "fetched": "2026-12-17T19:15:55.717Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2322,7 +2324,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-16T21:30:36.341Z",
+   "fetched": "2026-12-17T19:15:56.463Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3164,7 +3166,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-16T21:30:38.577Z",
+   "fetched": "2026-12-17T19:15:56.870Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4104,7 +4106,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-16T21:30:40.147Z",
+   "fetched": "2026-12-17T19:15:58.866Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4412,6 +4414,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797534387000,
+   "slug": "pitrix-ashmaker",
+   "type": "prof",
+   "name": "Skinning",
+   "skill": 228,
+   "max": 300,
+   "capped": false
+  },
   {
    "t": 1797456276000,
    "slug": "dadaron-khum",
