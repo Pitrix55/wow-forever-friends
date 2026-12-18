@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:30:44.914Z",
+ "updated": "2026-12-18T17:45:31.075Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -776,7 +776,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T16:30:42.196Z",
+   "fetched": "2026-12-18T17:45:28.487Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1459,7 +1459,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T16:30:42.729Z",
+   "fetched": "2026-12-18T17:45:28.994Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2324,7 +2324,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T16:30:43.293Z",
+   "fetched": "2026-12-18T17:45:29.493Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3166,7 +3166,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T16:30:43.570Z",
+   "fetched": "2026-12-18T17:45:29.796Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3268,7 +3268,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 39,
-   "xp": 13088,
+   "xp": 76133,
    "xpMax": 85700,
    "race": "Orc",
    "cls": "Shaman",
@@ -3285,7 +3285,7 @@
    "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797405562000,
+   "lastLogin": 1797615451000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3637,21 +3637,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5732,
+     "value": 5817,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 2251,
+     "value": 2272,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1243,
+     "value": 1265,
      "max": 12000
     },
     {
@@ -3665,42 +3665,42 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2125,
+     "value": 2146,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1780,
+     "value": 2035,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
      "tier": 4,
-     "value": 75,
+     "value": 330,
+     "max": 6000
+    },
+    {
+     "name": "Powderfuse",
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 195,
      "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2735,
+     "value": 2990,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2735,
-     "max": 3000
-    },
-    {
-     "name": "Powderfuse",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 2685,
+     "value": 2990,
      "max": 3000
     },
     {
@@ -3873,7 +3873,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 237,
+     "skill": 240,
      "max": 300,
      "primary": true
     },
@@ -3898,7 +3898,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 31,
+     "v": 34,
      "g": "Fun"
     },
     "Bandages used": {
@@ -3914,7 +3914,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 231,
+     "v": 241,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -3946,11 +3946,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5035,
+     "v": 5113,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4961,
+     "v": 5039,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3962,7 +3962,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2276,
+     "v": 2355,
      "g": "Combat"
     },
     "Deaths": {
@@ -3982,11 +3982,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 311,
+     "v": 326,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 65,
+     "v": 73,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3994,7 +3994,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 87,
+     "v": 88,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -4087,7 +4087,7 @@
     "mhMax": 263.3,
     "mhSpeed": 3.6,
     "mhDps": 65.7,
-    "meleeCrit": 6,
+    "meleeCrit": 8.8,
     "meleeHit": 0,
     "rangedAttackPower": 48,
     "rangedCrit": 5,
@@ -4097,10 +4097,10 @@
     "spellHit": 0,
     "manaRegen": 100,
     "armor": 679,
-    "defense": 183,
-    "dodge": 3.8,
-    "parry": 4.5,
-    "block": 4.5,
+    "defense": 189,
+    "dodge": 4.1,
+    "parry": 4.8,
+    "block": 4.8,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4110,7 +4110,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T16:30:44.913Z",
+   "fetched": "2026-12-18T17:45:31.074Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4185,6 +4185,10 @@
     {
      "t": 1797405562000,
      "lv": 39.153
+    },
+    {
+     "t": 1797615451000,
+     "lv": 39.888
     }
    ]
   }
@@ -4418,6 +4422,13 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797615451000,
+   "slug": "happy-todothat",
+   "type": "rep",
+   "name": "Powderfuse",
+   "standing": "Friendly"
+  },
   {
    "t": 1797534387000,
    "slug": "pitrix-ashmaker",
