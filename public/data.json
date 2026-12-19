@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-18T17:45:31.075Z",
+ "updated": "2026-12-19T21:15:33.492Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 35,
-   "xp": 48356,
-   "xpMax": 67100,
+   "level": 36,
+   "xp": 22499,
+   "xpMax": 71600,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 25
+     "points": 26
     },
     {
      "name": "Arcane",
@@ -28,7 +28,7 @@
    "ilvl": 32.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797534387000,
+   "lastLogin": 1797714873000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -362,63 +362,63 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5722,
+     "value": 6047,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 2090,
+     "value": 2171,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 567,
+     "value": 648,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2495,
+     "value": 2576,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 1710,
+     "value": 1747,
      "max": 6000
-    },
-    {
-     "name": "Everlook",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 2405,
-     "max": 3000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2405,
+     "value": 2442,
+     "max": 3000
+    },
+    {
+     "name": "Everlook",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 2430,
      "max": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2405,
+     "value": 2430,
      "max": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2405,
+     "value": 2430,
      "max": 3000
     },
     {
@@ -434,6 +434,20 @@
      "tier": 3,
      "value": 300,
      "max": 3000
+    },
+    {
+     "name": "The Defilers",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 0,
+     "max": 3000
+    },
+    {
+     "name": "Bloodsail Buccaneers",
+     "standing": "Hated",
+     "tier": 0,
+     "value": 35375,
+     "max": 36000
     }
    ],
    "dungeons": [
@@ -495,6 +509,17 @@
      "tier": "Experienced Spelunker"
     },
     {
+     "name": "Gnomeregan",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Mekgineer Thermaplugg",
+       "kills": 1
+      }
+     ],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Scarlet Monastery: Library",
      "kills": 1,
      "bosses": [],
@@ -521,7 +546,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 5,
+     "done": 6,
      "total": 10
     },
     {
@@ -533,7 +558,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 228,
+     "skill": 231,
      "max": 300,
      "primary": true
     },
@@ -576,7 +601,7 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 5,
+     "v": 7,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -584,11 +609,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 452,
+     "v": 480,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 255,
+     "v": 267,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -604,7 +629,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 18,
+     "v": 19,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -616,11 +641,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4137,
+     "v": 4477,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4032,
+     "v": 4372,
      "g": "Combat"
     },
     "Critters killed": {
@@ -632,11 +657,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 1946,
+     "v": 2063,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 38,
+     "v": 39,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -655,20 +680,24 @@
      "v": 1,
      "g": "Deaths"
     },
+    "Redeemed by paladins": {
+     "v": 1,
+     "g": "Other"
+    },
     "Quests completed": {
-     "v": 243,
+     "v": 255,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 84,
+     "v": 99,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 56,
+     "v": 57,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 24,
+     "v": 25,
      "g": "Travel"
     },
     "LOLs": {
@@ -680,15 +709,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 7,
+     "v": 8,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1165,
+     "v": 1198,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2148,
+     "v": 2199,
      "g": "Attributes"
     },
     "Strength": {
@@ -696,23 +725,23 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 32,
+     "v": 33,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 63,
+     "v": 64,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 113,
-     "g": "Attributes"
-    },
-    "Spirit": {
      "v": 115,
      "g": "Attributes"
     },
+    "Spirit": {
+     "v": 117,
+     "g": "Attributes"
+    },
     "Armor": {
-     "v": 385,
+     "v": 387,
      "g": "Attributes"
     },
     "Attack power": {
@@ -725,46 +754,46 @@
     }
    },
    "sheet": {
-    "health": 1165,
-    "power": 2148,
+    "health": 1198,
+    "power": 2199,
     "powerType": "Mana",
     "strength": {
      "base": 28,
      "value": 29
     },
     "agility": {
-     "base": 24,
-     "value": 32
+     "base": 25,
+     "value": 33
     },
     "stamina": {
-     "base": 34,
-     "value": 63
+     "base": 35,
+     "value": 64
     },
     "intellect": {
-     "base": 69,
-     "value": 113
+     "base": 71,
+     "value": 115
     },
     "spirit": {
-     "base": 72,
-     "value": 115
+     "base": 74,
+     "value": 117
     },
     "attackPower": 19,
     "mhMin": 38.9,
     "mhMax": 56.9,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 1.6,
+    "meleeCrit": 1.5,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.3,
+    "rangedCrit": 5.2,
     "spellPower": 62,
     "healing": 69,
-    "spellCrit": 3.8,
+    "spellCrit": 3.7,
     "spellHit": 0,
-    "manaRegen": 103,
-    "armor": 385,
-    "defense": 165,
-    "dodge": 4.9,
+    "manaRegen": 104,
+    "armor": 387,
+    "defense": 168,
+    "dodge": 4.8,
     "parry": 0,
     "block": 0,
     "res": {
@@ -776,7 +805,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T17:45:28.487Z",
+   "fetched": "2026-12-19T21:15:29.680Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -793,6 +822,10 @@
     {
      "d": "2026-12-14",
      "level": 35
+    },
+    {
+     "d": "2026-12-19",
+     "level": 36
     }
    ],
    "milestones": [
@@ -835,6 +868,10 @@
     {
      "t": 1797534387000,
      "lv": 35.721
+    },
+    {
+     "t": 1797714873000,
+     "lv": 36.314
     }
    ]
   },
@@ -1459,7 +1496,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T17:45:28.994Z",
+   "fetched": "2026-12-19T21:15:30.394Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2324,7 +2361,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T17:45:29.493Z",
+   "fetched": "2026-12-19T21:15:31.135Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3166,7 +3203,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T17:45:29.796Z",
+   "fetched": "2026-12-19T21:15:31.537Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4110,7 +4147,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-18T17:45:31.074Z",
+   "fetched": "2026-12-19T21:15:33.491Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4422,6 +4459,21 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797714873000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 36
+  },
+  {
+   "t": 1797714873000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Gnomeregan",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
   {
    "t": 1797615451000,
    "slug": "happy-todothat",
