@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:15:33.492Z",
+ "updated": "2026-12-19T21:45:33.732Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -805,7 +805,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T21:15:29.680Z",
+   "fetched": "2026-12-19T21:45:29.808Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1496,7 +1496,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T21:15:30.394Z",
+   "fetched": "2026-12-19T21:45:30.534Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2361,7 +2361,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T21:15:31.135Z",
+   "fetched": "2026-12-19T21:45:31.280Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3203,7 +3203,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T21:15:31.537Z",
+   "fetched": "2026-12-19T21:45:31.685Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3304,16 +3304,16 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 39,
-   "xp": 76133,
-   "xpMax": 85700,
+   "level": 40,
+   "xp": 41841,
+   "xpMax": 90700,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
    "talents": [
     {
      "name": "Enhancement",
-     "points": 30
+     "points": 31
     }
    ],
    "guild": "Group of People",
@@ -3322,7 +3322,7 @@
    "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797615451000,
+   "lastLogin": 1797715944000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3646,7 +3646,7 @@
      ],
      "spells": [],
      "enchant": [
-      "Windfury 1"
+      "Windfury 2"
      ],
      "req": null
     },
@@ -3910,7 +3910,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 240,
+     "skill": 242,
      "max": 300,
      "primary": true
     },
@@ -3947,19 +3947,19 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 2,
+     "v": 3,
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 241,
+     "v": 246,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 28,
+     "v": 29,
      "g": "Consumables"
     },
     "Killed by players": {
-     "v": 1,
+     "v": 2,
      "g": "Deaths"
     },
     "Duels won": {
@@ -3983,11 +3983,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5113,
+     "v": 5213,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5039,
+     "v": 5139,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3999,11 +3999,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2355,
+     "v": 2424,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 24,
+     "v": 25,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -4019,11 +4019,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 326,
+     "v": 335,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 73,
+     "v": 74,
      "g": "Questing"
     },
     "Fish caught": {
@@ -4055,15 +4055,15 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1999,
+     "v": 2045,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2761,
+     "v": 2810,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 76,
+     "v": 77,
      "g": "Attributes"
     },
     "Agility": {
@@ -4071,15 +4071,15 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 116,
+     "v": 117,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 140,
+     "v": 141,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 111,
+     "v": 113,
      "g": "Attributes"
     },
     "Armor": {
@@ -4087,7 +4087,7 @@
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 398,
+     "v": 403,
      "g": "Attributes"
     },
     "Spell power": {
@@ -4096,48 +4096,48 @@
     }
    },
    "sheet": {
-    "health": 1999,
-    "power": 2761,
+    "health": 2045,
+    "power": 2810,
     "powerType": "Mana",
     "strength": {
-     "base": 61,
-     "value": 76
+     "base": 62,
+     "value": 77
     },
     "agility": {
      "base": 35,
      "value": 35
     },
     "stamina": {
-     "base": 64,
-     "value": 116
+     "base": 65,
+     "value": 117
     },
     "intellect": {
-     "base": 55,
-     "value": 140
+     "base": 56,
+     "value": 141
     },
     "spirit": {
-     "base": 68,
-     "value": 111
+     "base": 70,
+     "value": 113
     },
-    "attackPower": 398,
-    "mhMin": 209.3,
-    "mhMax": 263.3,
+    "attackPower": 403,
+    "mhMin": 210.6,
+    "mhMax": 264.6,
     "mhSpeed": 3.6,
-    "mhDps": 65.7,
+    "mhDps": 66,
     "meleeCrit": 8.8,
     "meleeHit": 0,
     "rangedAttackPower": 48,
     "rangedCrit": 5,
     "spellPower": 76,
     "healing": 100,
-    "spellCrit": 11.1,
+    "spellCrit": 11,
     "spellHit": 0,
-    "manaRegen": 100,
+    "manaRegen": 101,
     "armor": 679,
-    "defense": 189,
-    "dodge": 4.1,
-    "parry": 4.8,
-    "block": 4.8,
+    "defense": 193,
+    "dodge": 3.9,
+    "parry": 4.7,
+    "block": 4.7,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4147,7 +4147,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T21:15:33.491Z",
+   "fetched": "2026-12-19T21:45:33.731Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4168,6 +4168,10 @@
     {
      "d": "2026-12-15",
      "level": 39
+    },
+    {
+     "d": "2026-12-19",
+     "level": 40
     }
    ],
    "milestones": [
@@ -4226,6 +4230,10 @@
     {
      "t": 1797615451000,
      "lv": 39.888
+    },
+    {
+     "t": 1797715944000,
+     "lv": 40.461
     }
    ]
   }
@@ -4459,6 +4467,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797715944000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 40
+  },
   {
    "t": 1797714873000,
    "slug": "pitrix-ashmaker",
