@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:00:46.371Z",
+ "updated": "2026-12-20T17:45:48.470Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -798,7 +798,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T23:00:43.700Z",
+   "fetched": "2026-12-20T17:45:44.426Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1493,7 +1493,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T23:00:44.194Z",
+   "fetched": "2026-12-20T17:45:45.284Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2358,7 +2358,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T23:00:44.701Z",
+   "fetched": "2026-12-20T17:45:46.082Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2444,7 +2444,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 35,
-   "xp": 20184,
+   "xp": 30756,
    "xpMax": 67100,
    "race": "Undead",
    "cls": "Mage",
@@ -2465,7 +2465,7 @@
    "ilvl": 35.4,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797611303000,
+   "lastLogin": 1797788130000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -3028,11 +3028,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 554,
+     "v": 566,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 364,
+     "v": 372,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3048,11 +3048,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3180,
+     "v": 3216,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3126,
+     "v": 3162,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3060,11 +3060,11 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2154,
+     "v": 2190,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 82,
+     "v": 83,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3080,7 +3080,7 @@
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 69,
+     "v": 70,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3187,8 +3187,8 @@
     "spellHit": 6,
     "manaRegen": 95,
     "armor": 397,
-    "defense": 164,
-    "dodge": 4.4,
+    "defense": 165,
+    "dodge": 4.5,
     "parry": 0,
     "block": 0,
     "res": {
@@ -3200,7 +3200,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T23:00:45.012Z",
+   "fetched": "2026-12-20T17:45:46.487Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3295,6 +3295,10 @@
     {
      "t": 1797611303000,
      "lv": 35.301
+    },
+    {
+     "t": 1797788130000,
+     "lv": 35.458
     }
    ]
   },
@@ -4144,7 +4148,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-19T23:00:46.370Z",
+   "fetched": "2026-12-20T17:45:48.469Z",
    "history": [
     {
      "d": "2026-12-08",
