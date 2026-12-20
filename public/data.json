@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:45:48.470Z",
+ "updated": "2026-12-20T18:00:52.331Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 36,
-   "xp": 54870,
+   "xp": 55155,
    "xpMax": 71600,
    "race": "Orc",
    "cls": "Mage",
@@ -28,7 +28,7 @@
    "ilvl": 32.4,
    "hk": 2,
    "achievements": null,
-   "lastLogin": 1797720878000,
+   "lastLogin": 1797788892000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -602,11 +602,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 486,
+     "v": 487,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 272,
+     "v": 273,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -654,7 +654,7 @@
      "g": "Combat"
     },
     "Deaths": {
-     "v": 39,
+     "v": 40,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -798,7 +798,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T17:45:44.426Z",
+   "fetched": "2026-12-20T18:00:48.392Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -869,6 +869,10 @@
     {
      "t": 1797720878000,
      "lv": 36.766
+    },
+    {
+     "t": 1797788892000,
+     "lv": 36.77
     }
    ]
   },
@@ -1493,7 +1497,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T17:45:45.284Z",
+   "fetched": "2026-12-20T18:00:49.124Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2358,7 +2362,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T17:45:46.082Z",
+   "fetched": "2026-12-20T18:00:49.853Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3200,7 +3204,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T17:45:46.487Z",
+   "fetched": "2026-12-20T18:00:50.260Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4148,7 +4152,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T17:45:48.469Z",
+   "fetched": "2026-12-20T18:00:52.330Z",
    "history": [
     {
      "d": "2026-12-08",
