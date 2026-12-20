@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:00:52.331Z",
+ "updated": "2026-12-20T18:15:30.015Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -798,7 +798,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T18:00:48.392Z",
+   "fetched": "2026-12-20T18:15:27.437Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1497,7 +1497,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T18:00:49.124Z",
+   "fetched": "2026-12-20T18:15:27.928Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2362,7 +2362,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T18:00:49.853Z",
+   "fetched": "2026-12-20T18:15:28.436Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2448,7 +2448,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 35,
-   "xp": 30756,
+   "xp": 35040,
    "xpMax": 67100,
    "race": "Undead",
    "cls": "Mage",
@@ -2469,7 +2469,7 @@
    "ilvl": 35.4,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797788130000,
+   "lastLogin": 1797789874000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2805,14 +2805,14 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 5176,
+     "value": 5276,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5801,
+     "value": 5826,
      "max": 6000
     },
     {
@@ -2826,14 +2826,14 @@
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4753,
+     "value": 4778,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3626,
+     "value": 3651,
      "max": 6000
     },
     {
@@ -3032,15 +3032,15 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 566,
+     "v": 568,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 372,
+     "v": 375,
      "g": "Consumables"
     },
     "Killed by players": {
-     "v": 1,
+     "v": 3,
      "g": "Deaths"
     },
     "Duels lost": {
@@ -3052,11 +3052,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3216,
+     "v": 3221,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3162,
+     "v": 3167,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3064,11 +3064,11 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2190,
+     "v": 2194,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 83,
+     "v": 85,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3080,11 +3080,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 309,
+     "v": 310,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 70,
+     "v": 71,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3100,7 +3100,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 45,
+     "v": 46,
      "g": "Travel"
     },
     "Waves": {
@@ -3191,7 +3191,7 @@
     "spellHit": 6,
     "manaRegen": 95,
     "armor": 397,
-    "defense": 165,
+    "defense": 166,
     "dodge": 4.5,
     "parry": 0,
     "block": 0,
@@ -3204,7 +3204,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T18:00:50.260Z",
+   "fetched": "2026-12-20T18:15:28.712Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3303,6 +3303,10 @@
     {
      "t": 1797788130000,
      "lv": 35.458
+    },
+    {
+     "t": 1797789874000,
+     "lv": 35.522
     }
    ]
   },
@@ -4152,7 +4156,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T18:00:52.330Z",
+   "fetched": "2026-12-20T18:15:30.015Z",
    "history": [
     {
      "d": "2026-12-08",
