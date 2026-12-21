@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:45:35.865Z",
+ "updated": "2026-12-21T22:15:32.022Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T19:45:32.138Z",
+   "fetched": "2026-12-21T22:15:28.311Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T19:45:32.840Z",
+   "fetched": "2026-12-21T22:15:28.803Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T19:45:33.535Z",
+   "fetched": "2026-12-21T22:15:29.292Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2461,7 +2461,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 36,
-   "xp": 6990,
+   "xp": 49074,
    "xpMax": 71600,
    "race": "Undead",
    "cls": "Mage",
@@ -2479,10 +2479,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 35.4,
+   "ilvl": 35.9,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797882014000,
+   "lastLogin": 1797890479000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2526,21 +2526,20 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "name": "Azure Shoulders",
+     "name": "Sorcerer Mantle of Frozen Wrath",
      "quality": "UNCOMMON",
-     "ilvl": 38,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135058.jpg",
-     "id": 7060,
+     "ilvl": 41,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
+     "id": 9881,
      "type": "Cloth · Shoulder",
-     "armor": "38 Armor",
+     "armor": "40 Armor",
      "weapon": null,
      "stats": [
-      "+5 Stamina",
-      "+13 Frost Damage"
+      "+17 Frost Damage"
      ],
      "spells": [],
      "enchant": [],
-     "req": 33
+     "req": 36
     },
     {
      "slot": "SHIRT",
@@ -2561,20 +2560,26 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "name": "Durable Robe of Frozen Wrath",
-     "quality": "UNCOMMON",
-     "ilvl": 34,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg",
-     "id": 9826,
+     "name": "Elemental Raiment",
+     "quality": "RARE",
+     "ilvl": 41,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+     "id": 9434,
      "type": "Cloth · Chest",
-     "armor": "46 Armor",
+     "armor": "59 Armor",
      "weapon": null,
      "stats": [
-      "+19 Frost Damage"
+      "+21 Spell Power",
+      "+5 to All Resistances",
+      "+5 Fire Resistance",
+      "+5 Frost Resistance",
+      "+5 Shadow Resistance",
+      "+5 Nature Resistance",
+      "+5 Arcane Resistance"
      ],
      "spells": [],
      "enchant": [],
-     "req": 29
+     "req": 36
     },
     {
      "slot": "WAIST",
@@ -2616,22 +2621,22 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "name": "Sorcerer Slippers of the Channeler",
-     "quality": "UNCOMMON",
-     "ilvl": 40,
+     "name": "Enchanted Sandals",
+     "quality": "RARE",
+     "ilvl": null,
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
-     "id": 9876,
+     "id": 279843,
      "type": "Cloth · Feet",
      "armor": "36 Armor",
      "weapon": null,
      "stats": [
-      "+9 Stamina",
-      "+4 Spell Power",
-      "+5 Spirit"
+      "+10 Stamina",
+      "+9 Spell Power",
+      "+50 Bonus Armor"
      ],
      "spells": [],
      "enchant": [],
-     "req": 35
+     "req": null
     },
     {
      "slot": "WRIST",
@@ -2672,6 +2677,26 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
+     "name": "Solid Gold Band",
+     "quality": "UNCOMMON",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "id": 279845,
+     "type": "Miscellaneous · Finger",
+     "armor": null,
+     "weapon": null,
+     "stats": [
+      "+4 Spell Damage",
+      "+11 Spell Healing",
+      "+5 Spirit"
+     ],
+     "spells": [],
+     "enchant": [],
+     "req": null
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
      "name": "Jacinth Circle of the Physician",
      "quality": "UNCOMMON",
      "ilvl": 29,
@@ -2689,25 +2714,6 @@
      "spells": [],
      "enchant": [],
      "req": 24
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
-     "name": "Bloodbone Band",
-     "quality": "UNCOMMON",
-     "ilvl": 35,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133722.jpg",
-     "id": 4135,
-     "type": "Miscellaneous · Finger",
-     "armor": null,
-     "weapon": null,
-     "stats": [
-      "+7 Stamina",
-      "+2 Spirit"
-     ],
-     "spells": [],
-     "enchant": [],
-     "req": null
     },
     {
      "slot": "TRINKET_1",
@@ -2950,6 +2956,12 @@
      "tier": "Novice Spelunker"
     },
     {
+     "name": "City of Dalaran",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Blackfathom Deeps",
      "kills": 1,
      "bosses": [
@@ -2982,7 +2994,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 3,
+     "done": 4,
      "total": 10
     },
     {
@@ -3025,7 +3037,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 16,
+     "v": 21,
      "g": "Fun"
     },
     "Bandages used": {
@@ -3037,7 +3049,7 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 42,
+     "v": 45,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -3045,16 +3057,12 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 594,
+     "v": 607,
      "g": "Consumables"
     },
     "Food eaten": {
      "v": 393,
      "g": "Consumables"
-    },
-    "Vanity pets owned": {
-     "v": 1,
-     "g": "Other"
     },
     "Killed by players": {
      "v": 3,
@@ -3065,15 +3073,19 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 11,
+     "v": 12,
      "g": "Dungeons"
     },
+    "Shade of the Archmage Kills (City of Dalaran)": {
+     "v": 1,
+     "g": "Other"
+    },
     "Total kills": {
-     "v": 3306,
+     "v": 3446,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3252,
+     "v": 3392,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3081,7 +3093,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2277,
+     "v": 2312,
      "g": "Combat"
     },
     "Deaths": {
@@ -3097,7 +3109,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 317,
+     "v": 322,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -3117,19 +3129,19 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 48,
+     "v": 49,
      "g": "Travel"
     },
     "Waves": {
-     "v": 19,
+     "v": 20,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 3,
+     "v": 4,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1258,
+     "v": 1093,
      "g": "Attributes"
     },
     "Mana": {
@@ -3145,7 +3157,7 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 68,
+     "v": 57,
      "g": "Attributes"
     },
     "Intellect": {
@@ -3153,11 +3165,11 @@
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 104,
+     "v": 102,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 400,
+     "v": 465,
      "g": "Attributes"
     },
     "Attack power": {
@@ -3165,12 +3177,12 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 84,
+     "v": 114,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1258,
+    "health": 1093,
     "power": 1584,
     "powerType": "Mana",
     "strength": {
@@ -3183,7 +3195,7 @@
     },
     "stamina": {
      "base": 34,
-     "value": 68
+     "value": 57
     },
     "intellect": {
      "base": 72,
@@ -3191,37 +3203,37 @@
     },
     "spirit": {
      "base": 76,
-     "value": 104
+     "value": 102
     },
     "attackPower": 14,
     "mhMin": 41.8,
     "mhMax": 62.8,
     "mhSpeed": 2.8,
     "mhDps": 18.7,
-    "meleeCrit": 0.7,
+    "meleeCrit": 0.8,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.3,
-    "spellPower": 84,
-    "healing": 110,
+    "rangedCrit": 4.4,
+    "spellPower": 114,
+    "healing": 147,
     "spellCrit": 2.5,
     "spellHit": 6,
-    "manaRegen": 96,
-    "armor": 400,
-    "defense": 168,
+    "manaRegen": 95,
+    "armor": 465,
+    "defense": 169,
     "dodge": 4.4,
     "parry": 0,
     "block": 0,
     "res": {
-     "Fire": 0,
-     "Frost": 0,
-     "Nature": 0,
-     "Shadow": 5,
-     "Arcane": 0
+     "Fire": 5,
+     "Frost": 5,
+     "Nature": 5,
+     "Shadow": 10,
+     "Arcane": 5
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T19:45:33.926Z",
+   "fetched": "2026-12-21T22:15:30.691Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3340,6 +3352,10 @@
     {
      "t": 1797882014000,
      "lv": 36.098
+    },
+    {
+     "t": 1797890479000,
+     "lv": 36.685
     }
    ]
   },
@@ -4189,7 +4205,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T19:45:35.864Z",
+   "fetched": "2026-12-21T22:15:32.022Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4336,6 +4352,7 @@
   "7749": 41,
   "9362": 31,
   "9395": 34,
+  "9434": 41,
   "9588": 35,
   "9623": 37,
   "9795": 26,
@@ -4354,6 +4371,7 @@
   "9876": 40,
   "9879": 39,
   "9880": 40,
+  "9881": 41,
   "10289": 32,
   "10406": 32,
   "11969": 29,
@@ -4447,6 +4465,7 @@
   "7749": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg",
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
+  "9434": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
   "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9623": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "9795": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
@@ -4465,6 +4484,7 @@
   "9876": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "9879": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
   "9880": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
+  "9881": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "10289": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "10406": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
   "11969": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
@@ -4511,6 +4531,63 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797890479000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "City of Dalaran",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797890479000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Elemental Raiment",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+   "slot": "Chest",
+   "ilvl": 41,
+   "id": 9434,
+   "itype": "Cloth · Chest",
+   "armor": "59 Armor",
+   "weapon": null,
+   "stats": [
+    "+21 Spell Power",
+    "+5 to All Resistances",
+    "+5 Fire Resistance",
+    "+5 Frost Resistance",
+    "+5 Shadow Resistance",
+    "+5 Nature Resistance",
+    "+5 Arcane Resistance"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 36
+  },
+  {
+   "t": 1797890479000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Enchanted Sandals",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+   "slot": "Feet",
+   "ilvl": null,
+   "id": 279843,
+   "itype": "Cloth · Feet",
+   "armor": "36 Armor",
+   "weapon": null,
+   "stats": [
+    "+10 Stamina",
+    "+9 Spell Power",
+    "+50 Bonus Armor"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
   {
    "t": 1797882014000,
    "slug": "dadaron-khum",
