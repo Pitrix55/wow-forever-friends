@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:30:40.112Z",
+ "updated": "2026-12-21T08:01:04.533Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T23:30:37.315Z",
+   "fetched": "2026-12-21T08:01:00.683Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T23:30:37.848Z",
+   "fetched": "2026-12-21T08:01:01.409Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T23:30:38.390Z",
+   "fetched": "2026-12-21T08:01:02.135Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3217,7 +3217,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T23:30:38.691Z",
+   "fetched": "2026-12-21T08:01:02.533Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3344,7 +3344,7 @@
    "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797715944000,
+   "lastLogin": 1797839212000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3926,7 +3926,7 @@
    "professions": [
     {
      "name": "Leatherworking",
-     "skill": 94,
+     "skill": 138,
      "max": 150,
      "primary": true
     },
@@ -4169,7 +4169,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-20T23:30:40.111Z",
+   "fetched": "2026-12-21T08:01:04.532Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4491,6 +4491,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797839212000,
+   "slug": "happy-todothat",
+   "type": "prof",
+   "name": "Leatherworking",
+   "skill": 138,
+   "max": 150,
+   "capped": false
+  },
   {
    "t": 1797805366000,
    "slug": "pitrix-ashmaker",
