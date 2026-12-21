@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:01:04.533Z",
+ "updated": "2026-12-21T08:30:43.349Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:01:00.683Z",
+   "fetched": "2026-12-21T08:30:40.576Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:01:01.409Z",
+   "fetched": "2026-12-21T08:30:41.154Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:01:02.135Z",
+   "fetched": "2026-12-21T08:30:41.674Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2461,7 +2461,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 35,
-   "xp": 35040,
+   "xp": 46304,
    "xpMax": 67100,
    "race": "Undead",
    "cls": "Mage",
@@ -2482,7 +2482,7 @@
    "ilvl": 35.4,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797789874000,
+   "lastLogin": 1797840975000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -3037,7 +3037,7 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 34,
+     "v": 39,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -3045,11 +3045,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 568,
+     "v": 581,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 375,
+     "v": 387,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3065,11 +3065,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3221,
+     "v": 3259,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3167,
+     "v": 3205,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3077,7 +3077,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2194,
+     "v": 2229,
      "g": "Combat"
     },
     "Deaths": {
@@ -3204,7 +3204,7 @@
     "spellHit": 6,
     "manaRegen": 95,
     "armor": 397,
-    "defense": 166,
+    "defense": 167,
     "dodge": 4.5,
     "parry": 0,
     "block": 0,
@@ -3217,7 +3217,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:01:02.533Z",
+   "fetched": "2026-12-21T08:30:41.987Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3320,6 +3320,10 @@
     {
      "t": 1797789874000,
      "lv": 35.522
+    },
+    {
+     "t": 1797840975000,
+     "lv": 35.69
     }
    ]
   },
@@ -4169,7 +4173,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:01:04.532Z",
+   "fetched": "2026-12-21T08:30:43.349Z",
    "history": [
     {
      "d": "2026-12-08",
