@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:30:43.349Z",
+ "updated": "2026-12-21T15:00:50.422Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:30:40.576Z",
+   "fetched": "2026-12-21T15:00:47.794Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:30:41.154Z",
+   "fetched": "2026-12-21T15:00:48.301Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:30:41.674Z",
+   "fetched": "2026-12-21T15:00:48.784Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2461,7 +2461,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 35,
-   "xp": 46304,
+   "xp": 50620,
    "xpMax": 67100,
    "race": "Undead",
    "cls": "Mage",
@@ -2482,7 +2482,7 @@
    "ilvl": 35.4,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797840975000,
+   "lastLogin": 1797864628000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2818,14 +2818,14 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 5276,
+     "value": 5376,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5826,
+     "value": 5851,
      "max": 6000
     },
     {
@@ -2839,14 +2839,14 @@
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4778,
+     "value": 4803,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3651,
+     "value": 3676,
      "max": 6000
     },
     {
@@ -3065,11 +3065,11 @@
      "g": "Dungeons"
     },
     "Total kills": {
-     "v": 3259,
+     "v": 3270,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3205,
+     "v": 3216,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3077,7 +3077,7 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2229,
+     "v": 2241,
      "g": "Combat"
     },
     "Deaths": {
@@ -3093,7 +3093,7 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 310,
+     "v": 311,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -3113,7 +3113,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 46,
+     "v": 47,
      "g": "Travel"
     },
     "Waves": {
@@ -3197,7 +3197,7 @@
     "meleeCrit": 0.9,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.4,
+    "rangedCrit": 4.5,
     "spellPower": 84,
     "healing": 110,
     "spellCrit": 2.5,
@@ -3217,7 +3217,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:30:41.987Z",
+   "fetched": "2026-12-21T15:00:49.080Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3324,6 +3324,10 @@
     {
      "t": 1797840975000,
      "lv": 35.69
+    },
+    {
+     "t": 1797864628000,
+     "lv": 35.754
     }
    ]
   },
@@ -4173,7 +4177,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-21T08:30:43.349Z",
+   "fetched": "2026-12-21T15:00:50.421Z",
    "history": [
     {
      "d": "2026-12-08",
