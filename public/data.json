@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:45:32.832Z",
+ "updated": "2026-12-22T15:30:52.452Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T11:45:29.019Z",
+   "fetched": "2026-12-22T15:30:48.136Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T11:45:29.643Z",
+   "fetched": "2026-12-22T15:30:48.765Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T11:45:30.287Z",
+   "fetched": "2026-12-22T15:30:49.377Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2460,16 +2460,16 @@
   {
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
-   "level": 36,
-   "xp": 49074,
-   "xpMax": 71600,
+   "level": 37,
+   "xp": 8816,
+   "xpMax": 76100,
    "race": "Undead",
    "cls": "Mage",
    "spec": "Frost",
    "talents": [
     {
      "name": "Frost",
-     "points": 25
+     "points": 26
     },
     {
      "name": "Arcane",
@@ -2479,10 +2479,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 35.9,
+   "ilvl": 36.2,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1797939310000,
+   "lastLogin": 1797952857000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2697,23 +2697,23 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "name": "Jacinth Circle of the Physician",
-     "quality": "UNCOMMON",
-     "ilvl": 29,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
-     "id": 11969,
+     "name": "Electrocutioner Lagnut",
+     "quality": "RARE",
+     "ilvl": 34,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134066.jpg",
+     "id": 9447,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+2 Intellect",
       "+4 Stamina",
-      "+1 Spell Damage",
-      "+4 Spell Healing"
+      "+3 Spell Damage",
+      "+9 Spell Healing",
+      "+7 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 24
+     "req": 29
     },
     {
      "slot": "TRINKET_1",
@@ -2824,15 +2824,15 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 5851,
+     "value": 6088,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
-     "standing": "Friendly",
-     "tier": 4,
-     "value": 5970,
-     "max": 6000
+     "standing": "Honored",
+     "tier": 5,
+     "value": 113,
+     "max": 12000
     },
     {
      "name": "Gelkis Clan Centaur",
@@ -2845,14 +2845,14 @@
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4922,
+     "value": 5197,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3795,
+     "value": 4013,
      "max": 6000
     },
     {
@@ -2973,6 +2973,17 @@
      "tier": "Experienced Spelunker"
     },
     {
+     "name": "Gnomeregan",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Mekgineer Thermaplugg",
+       "kills": 1
+      }
+     ],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Scarlet Monastery: Graveyard",
      "kills": 1,
      "bosses": [],
@@ -2994,7 +3005,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 4,
+     "done": 5,
      "total": 10
     },
     {
@@ -3045,7 +3056,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 52,
+     "v": 54,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -3057,11 +3068,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 607,
+     "v": 639,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 393,
+     "v": 404,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3073,7 +3084,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 12,
+     "v": 14,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -3081,11 +3092,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3446,
+     "v": 3668,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3392,
+     "v": 3614,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3093,15 +3104,15 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2312,
+     "v": 2410,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 87,
+     "v": 89,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 4,
+     "v": 5,
      "g": "Deaths"
     },
     "Deaths from falling": {
@@ -3109,11 +3120,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 322,
+     "v": 332,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 71,
+     "v": 73,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3121,7 +3132,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 84,
+     "v": 87,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3129,7 +3140,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 49,
+     "v": 51,
      "g": "Travel"
     },
     "Waves": {
@@ -3137,15 +3148,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 4,
+     "v": 5,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1093,
+     "v": 1122,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1584,
+     "v": 1620,
      "g": "Attributes"
     },
     "Strength": {
@@ -3165,7 +3176,7 @@
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 102,
+     "v": 111,
      "g": "Attributes"
     },
     "Armor": {
@@ -3177,13 +3188,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 114,
+     "v": 116,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1093,
-    "power": 1584,
+    "health": 1122,
+    "power": 1620,
     "powerType": "Mana",
     "strength": {
      "base": 24,
@@ -3198,30 +3209,30 @@
      "value": 57
     },
     "intellect": {
-     "base": 72,
+     "base": 74,
      "value": 74
     },
     "spirit": {
-     "base": 76,
-     "value": 102
+     "base": 78,
+     "value": 111
     },
     "attackPower": 14,
     "mhMin": 41.8,
     "mhMax": 62.8,
     "mhSpeed": 2.8,
     "mhDps": 18.7,
-    "meleeCrit": 0.8,
+    "meleeCrit": 0.6,
     "meleeHit": 0,
     "rangedAttackPower": 0,
     "rangedCrit": 4.4,
-    "spellPower": 114,
-    "healing": 147,
-    "spellCrit": 2.5,
+    "spellPower": 116,
+    "healing": 152,
+    "spellCrit": 2.4,
     "spellHit": 6,
-    "manaRegen": 95,
+    "manaRegen": 100,
     "armor": 465,
-    "defense": 169,
-    "dodge": 4.4,
+    "defense": 171,
+    "dodge": 4.3,
     "parry": 0,
     "block": 0,
     "res": {
@@ -3233,7 +3244,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T11:45:31.158Z",
+   "fetched": "2026-12-22T15:30:50.768Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3262,6 +3273,10 @@
     {
      "d": "2026-12-21",
      "level": 36
+    },
+    {
+     "d": "2026-12-22",
+     "level": 37
     }
    ],
    "milestones": [
@@ -3356,6 +3371,10 @@
     {
      "t": 1797890479000,
      "lv": 36.685
+    },
+    {
+     "t": 1797952857000,
+     "lv": 37.116
     }
    ]
   },
@@ -4205,7 +4224,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T11:45:32.831Z",
+   "fetched": "2026-12-22T15:30:52.450Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4353,6 +4372,7 @@
   "9362": 31,
   "9395": 34,
   "9434": 41,
+  "9447": 34,
   "9588": 35,
   "9623": 37,
   "9795": 26,
@@ -4466,6 +4486,7 @@
   "9362": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9395": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "9434": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+  "9447": "https://render.worldofwarcraft.com/forever-eu/icons/56/134066.jpg",
   "9588": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "9623": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "9795": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
@@ -4531,6 +4552,51 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797952857000,
+   "slug": "dadaron-khum",
+   "type": "level",
+   "level": 37
+  },
+  {
+   "t": 1797952857000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Gnomeregan",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797952857000,
+   "slug": "dadaron-khum",
+   "type": "rep",
+   "name": "Orgrimmar",
+   "standing": "Honored"
+  },
+  {
+   "t": 1797952857000,
+   "slug": "dadaron-khum",
+   "type": "item",
+   "name": "Electrocutioner Lagnut",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134066.jpg",
+   "slot": "Ring 2",
+   "ilvl": 34,
+   "id": 9447,
+   "itype": "Miscellaneous · Finger",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+4 Stamina",
+    "+3 Spell Damage",
+    "+9 Spell Healing",
+    "+7 Spirit"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 29
+  },
   {
    "t": 1797890479000,
    "slug": "dadaron-khum",
