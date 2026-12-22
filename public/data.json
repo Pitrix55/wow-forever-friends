@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:15:32.022Z",
+ "updated": "2026-12-22T01:45:36.364Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -802,8 +802,8 @@
      "Arcane": 1
     }
    },
-   "status": "error",
-   "fetched": "2026-12-21T22:15:28.311Z",
+   "status": "ok",
+   "fetched": "2026-12-22T01:45:31.882Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1509,8 +1509,8 @@
      "Arcane": 1
     }
    },
-   "status": "error",
-   "fetched": "2026-12-21T22:15:28.803Z",
+   "status": "ok",
+   "fetched": "2026-12-22T01:45:32.593Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2374,8 +2374,8 @@
      "Arcane": 0
     }
    },
-   "status": "error",
-   "fetched": "2026-12-21T22:15:29.292Z",
+   "status": "ok",
+   "fetched": "2026-12-22T01:45:33.382Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3232,8 +3232,8 @@
      "Arcane": 5
     }
    },
-   "status": "error",
-   "fetched": "2026-12-21T22:15:30.691Z",
+   "status": "ok",
+   "fetched": "2026-12-22T01:45:34.408Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4204,8 +4204,8 @@
      "Arcane": 0
     }
    },
-   "status": "error",
-   "fetched": "2026-12-21T22:15:32.022Z",
+   "status": "ok",
+   "fetched": "2026-12-22T01:45:36.362Z",
    "history": [
     {
      "d": "2026-12-08",
