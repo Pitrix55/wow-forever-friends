@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:30:52.452Z",
+ "updated": "2026-12-22T23:45:38.014Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T15:30:48.136Z",
+   "fetched": "2026-12-22T23:45:34.973Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T15:30:48.765Z",
+   "fetched": "2026-12-22T23:45:35.463Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T15:30:49.377Z",
+   "fetched": "2026-12-22T23:45:35.983Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3244,7 +3244,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T15:30:50.768Z",
+   "fetched": "2026-12-22T23:45:36.676Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3382,7 +3382,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 40,
-   "xp": 41841,
+   "xp": 50941,
    "xpMax": 90700,
    "race": "Orc",
    "cls": "Shaman",
@@ -3399,7 +3399,7 @@
    "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1797839212000,
+   "lastLogin": 1797982712000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3958,6 +3958,12 @@
      "kills": 1,
      "bosses": [],
      "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Scarlet Monastery: Armory",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -3969,7 +3975,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 7,
+     "done": 8,
      "total": 10
     },
     {
@@ -3981,8 +3987,8 @@
    "professions": [
     {
      "name": "Leatherworking",
-     "skill": 138,
-     "max": 150,
+     "skill": 150,
+     "max": 225,
      "primary": true
     },
     {
@@ -4028,7 +4034,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 246,
+     "v": 249,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -4048,7 +4054,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 19,
+     "v": 20,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -4060,11 +4066,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5213,
+     "v": 5284,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5139,
+     "v": 5210,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4076,7 +4082,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2424,
+     "v": 2444,
      "g": "Combat"
     },
     "Deaths": {
@@ -4108,7 +4114,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 88,
+     "v": 89,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -4120,11 +4126,11 @@
      "g": "Travel"
     },
     "LOLs": {
-     "v": 1,
+     "v": 2,
      "g": "Fun"
     },
     "Waves": {
-     "v": 33,
+     "v": 34,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
@@ -4201,7 +4207,7 @@
     "mhMax": 264.6,
     "mhSpeed": 3.6,
     "mhDps": 66,
-    "meleeCrit": 8.8,
+    "meleeCrit": 8.9,
     "meleeHit": 0,
     "rangedAttackPower": 48,
     "rangedCrit": 5,
@@ -4224,7 +4230,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-22T15:30:52.450Z",
+   "fetched": "2026-12-22T23:45:38.014Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4311,6 +4317,10 @@
     {
      "t": 1797715944000,
      "lv": 40.461
+    },
+    {
+     "t": 1797982712000,
+     "lv": 40.562
     }
    ]
   }
@@ -4552,6 +4562,24 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1797982712000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Armory",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1797982712000,
+   "slug": "happy-todothat",
+   "type": "prof",
+   "name": "Leatherworking",
+   "skill": 150,
+   "max": 225,
+   "capped": false
+  },
   {
    "t": 1797952857000,
    "slug": "dadaron-khum",
