@@ -802,7 +802,7 @@
      "Arcane": 1
     }
    },
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-22T23:45:34.973Z",
    "history": [
     {
@@ -1509,7 +1509,7 @@
      "Arcane": 1
     }
    },
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-22T23:45:35.463Z",
    "history": [
     {
@@ -2374,7 +2374,7 @@
      "Arcane": 0
     }
    },
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-22T23:45:35.983Z",
    "history": [
     {
@@ -3243,7 +3243,7 @@
      "Arcane": 5
     }
    },
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-22T23:45:36.676Z",
    "history": [
     {
@@ -4229,7 +4229,7 @@
      "Arcane": 0
     }
    },
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-22T23:45:38.014Z",
    "history": [
     {
