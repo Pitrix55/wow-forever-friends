@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:30:48.780Z",
+ "updated": "2026-12-23T12:15:32.745Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T08:30:44.398Z",
+   "fetched": "2026-12-23T12:15:28.951Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T08:30:45.092Z",
+   "fetched": "2026-12-23T12:15:29.569Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T08:30:45.791Z",
+   "fetched": "2026-12-23T12:15:30.181Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2461,7 +2461,7 @@
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
    "level": 37,
-   "xp": 8816,
+   "xp": 44407,
    "xpMax": 76100,
    "race": "Undead",
    "cls": "Mage",
@@ -2482,7 +2482,7 @@
    "ilvl": 36.2,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1798014030000,
+   "lastLogin": 1798027556000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2824,14 +2824,14 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 6088,
+     "value": 6238,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 113,
+     "value": 338,
      "max": 12000
     },
     {
@@ -2845,14 +2845,14 @@
      "name": "Thunder Bluff",
      "standing": "Friendly",
      "tier": 4,
-     "value": 5197,
+     "value": 5272,
      "max": 6000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4013,
+     "value": 4088,
      "max": 6000
     },
     {
@@ -2928,6 +2928,17 @@
    ],
    "dungeons": [
     {
+     "name": "Gnomeregan",
+     "kills": 2,
+     "bosses": [
+      {
+       "boss": "Mekgineer Thermaplugg",
+       "kills": 2
+      }
+     ],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Ragefire Chasm or Hall of Thanes",
      "kills": 1,
      "bosses": [],
@@ -2967,17 +2978,6 @@
      "bosses": [
       {
        "boss": "Aku'mai",
-       "kills": 1
-      }
-     ],
-     "tier": "Experienced Spelunker"
-    },
-    {
-     "name": "Gnomeregan",
-     "kills": 1,
-     "bosses": [
-      {
-       "boss": "Mekgineer Thermaplugg",
        "kills": 1
       }
      ],
@@ -3056,7 +3056,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 54,
+     "v": 56,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -3068,11 +3068,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 639,
+     "v": 664,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 404,
+     "v": 410,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3084,7 +3084,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 14,
+     "v": 15,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -3092,11 +3092,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 3668,
+     "v": 3918,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 3614,
+     "v": 3864,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3104,15 +3104,15 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2410,
+     "v": 2468,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 89,
+     "v": 91,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 5,
+     "v": 7,
      "g": "Deaths"
     },
     "Deaths from falling": {
@@ -3120,11 +3120,11 @@
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 332,
+     "v": 339,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 73,
+     "v": 77,
      "g": "Questing"
     },
     "Fish caught": {
@@ -3132,7 +3132,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 87,
+     "v": 89,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3144,11 +3144,11 @@
      "g": "Travel"
     },
     "Waves": {
-     "v": 20,
+     "v": 21,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 5,
+     "v": 6,
      "g": "Dungeons"
     },
     "Health": {
@@ -3221,18 +3221,18 @@
     "mhMax": 62.8,
     "mhSpeed": 2.8,
     "mhDps": 18.7,
-    "meleeCrit": 0.6,
+    "meleeCrit": 0.7,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.4,
+    "rangedCrit": 4.5,
     "spellPower": 116,
     "healing": 152,
     "spellCrit": 2.4,
     "spellHit": 6,
     "manaRegen": 100,
     "armor": 465,
-    "defense": 171,
-    "dodge": 4.3,
+    "defense": 172,
+    "dodge": 4.4,
     "parry": 0,
     "block": 0,
     "res": {
@@ -3244,7 +3244,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T08:30:46.819Z",
+   "fetched": "2026-12-23T12:15:31.060Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3375,6 +3375,10 @@
     {
      "t": 1797952857000,
      "lv": 37.116
+    },
+    {
+     "t": 1798027556000,
+     "lv": 37.584
     }
    ]
   },
@@ -4230,7 +4234,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T08:30:48.779Z",
+   "fetched": "2026-12-23T12:15:32.744Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4562,6 +4566,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798027556000,
+   "slug": "dadaron-khum",
+   "type": "dungeon",
+   "name": "Gnomeregan",
+   "n": 1,
+   "total": 2,
+   "first": false
+  },
   {
    "t": 1797982712000,
    "slug": "happy-todothat",
