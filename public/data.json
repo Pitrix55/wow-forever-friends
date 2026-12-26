@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:00:56.231Z",
+ "updated": "2026-12-26T23:30:42.681Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T19:00:51.507Z",
+   "fetched": "2026-12-26T23:30:39.156Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T19:00:52.239Z",
+   "fetched": "2026-12-26T23:30:39.652Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T19:00:53.164Z",
+   "fetched": "2026-12-26T23:30:40.164Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3255,7 +3255,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T19:00:54.253Z",
+   "fetched": "2026-12-26T23:30:40.867Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3400,9 +3400,9 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 40,
-   "xp": 88819,
-   "xpMax": 90700,
+   "level": 41,
+   "xp": 78168,
+   "xpMax": 95800,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
@@ -3415,10 +3415,10 @@
    "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 32.9,
+   "ilvl": 34.1,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798310957000,
+   "lastLogin": 1798327047000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3500,24 +3500,24 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "name": "Dreamer's Chestguard",
+     "name": "Deathchill Armor",
      "quality": "RARE",
-     "ilvl": null,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132716.jpg",
-     "id": 270043,
-     "type": "Leather · Chest",
-     "armor": "106 Armor",
+     "ilvl": 44,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
+     "id": 10764,
+     "type": "Mail · Chest",
+     "armor": "266 Armor",
      "weapon": null,
      "stats": [
-      "+10 Strength",
-      "+5 Stamina",
-      "+11 Spirit"
+      "+9 Intellect",
+      "+3 Stamina",
+      "+7 Spell Damage",
+      "+20 Spell Healing",
+      "+15 Spirit"
      ],
      "spells": [],
-     "enchant": [
-      "Enchanted: Stamina +2 and Armor +16"
-     ],
-     "req": null
+     "enchant": [],
+     "req": 39
     },
     {
      "slot": "WAIST",
@@ -3628,17 +3628,17 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "name": "Snake Hoop",
-     "quality": "UNCOMMON",
-     "ilvl": 31,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133348.jpg",
-     "id": 6750,
+     "name": "Purified Ring",
+     "quality": "RARE",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+     "id": 270081,
      "type": "Miscellaneous · Finger",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+5 Intellect",
-      "+6 Spell Power"
+      "+12 Intellect",
+      "+5 Spell Power"
      ],
      "spells": [],
      "enchant": [],
@@ -3770,21 +3770,21 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 5867,
+     "value": 5942,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 2322,
+     "value": 2397,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1315,
+     "value": 1502,
      "max": 12000
     },
     {
@@ -3798,7 +3798,7 @@
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2346,
+     "value": 2533,
      "max": 6000
     },
     {
@@ -3847,7 +3847,7 @@
      "name": "Earthen Ring",
      "standing": "Neutral",
      "tier": 3,
-     "value": 1000,
+     "value": 1300,
      "max": 3000
     },
     {
@@ -4003,6 +4003,17 @@
      "kills": 1,
      "bosses": [],
      "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Razorfen Downs",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Amnennar the Coldbringer",
+       "kills": 1
+      }
+     ],
+     "tier": "Master Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -4019,7 +4030,7 @@
     },
     {
      "name": "Master Spelunker",
-     "done": 0,
+     "done": 1,
      "total": 17
     }
    ],
@@ -4032,7 +4043,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 243,
+     "skill": 244,
      "max": 300,
      "primary": true
     },
@@ -4073,7 +4084,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 264,
+     "v": 270,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -4093,7 +4104,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 21,
+     "v": 23,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -4105,15 +4116,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5389,
+     "v": 5802,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5311,
+     "v": 5697,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 77,
+     "v": 104,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -4121,7 +4132,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2497,
+     "v": 2612,
      "g": "Combat"
     },
     "Deaths": {
@@ -4141,7 +4152,7 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 336,
+     "v": 342,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4153,11 +4164,11 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 92,
+     "v": 94,
      "g": "Travel"
     },
     "Summons accepted": {
-     "v": 1,
+     "v": 2,
      "g": "Travel"
     },
     "Mage Portals taken": {
@@ -4177,93 +4188,93 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 11,
+     "v": 12,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 2045,
+     "v": 2037,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2810,
+     "v": 3129,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 77,
+     "v": 69,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 35,
+     "v": 36,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 117,
+     "v": 115,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 141,
+     "v": 160,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 113,
+     "v": 118,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 679,
+     "v": 825,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 403,
+     "v": 408,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 76,
+     "v": 88,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 2045,
-    "power": 2810,
+    "health": 2037,
+    "power": 3129,
     "powerType": "Mana",
     "strength": {
-     "base": 62,
-     "value": 77
+     "base": 64,
+     "value": 69
     },
     "agility": {
-     "base": 35,
-     "value": 35
+     "base": 36,
+     "value": 36
     },
     "stamina": {
-     "base": 65,
-     "value": 117
+     "base": 67,
+     "value": 115
     },
     "intellect": {
-     "base": 56,
-     "value": 141
+     "base": 57,
+     "value": 160
     },
     "spirit": {
-     "base": 70,
-     "value": 113
+     "base": 71,
+     "value": 118
     },
-    "attackPower": 403,
-    "mhMin": 210.6,
-    "mhMax": 264.6,
+    "attackPower": 408,
+    "mhMin": 211.9,
+    "mhMax": 265.9,
     "mhSpeed": 3.6,
-    "mhDps": 66,
+    "mhDps": 66.4,
     "meleeCrit": 9.1,
     "meleeHit": 0,
     "rangedAttackPower": 48,
     "rangedCrit": 5,
-    "spellPower": 76,
-    "healing": 100,
-    "spellCrit": 11,
+    "spellPower": 88,
+    "healing": 125,
+    "spellCrit": 11.4,
     "spellHit": 0,
-    "manaRegen": 101,
-    "armor": 679,
-    "defense": 194,
-    "dodge": 4,
-    "parry": 4.8,
-    "block": 4.8,
+    "manaRegen": 105,
+    "armor": 825,
+    "defense": 197,
+    "dodge": 3.9,
+    "parry": 4.7,
+    "block": 4.7,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4273,7 +4284,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T19:00:56.230Z",
+   "fetched": "2026-12-26T23:30:42.680Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4298,6 +4309,10 @@
     {
      "d": "2026-12-19",
      "level": 40
+    },
+    {
+     "d": "2026-12-26",
+     "level": 41
     }
    ],
    "milestones": [
@@ -4372,6 +4387,10 @@
     {
      "t": 1798310957000,
      "lv": 40.979
+    },
+    {
+     "t": 1798327047000,
+     "lv": 41.816
     }
    ]
   }
@@ -4455,6 +4474,7 @@
   "9881": 41,
   "10289": 32,
   "10406": 32,
+  "10764": 44,
   "11969": 29,
   "12054": 24,
   "12998": 25,
@@ -4569,6 +4589,7 @@
   "9881": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "10289": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "10406": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
+  "10764": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
   "11969": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
   "12054": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
   "12998": "https://render.worldofwarcraft.com/forever-eu/icons/56/135044.jpg",
@@ -4598,6 +4619,7 @@
   "263412": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
   "270028": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "270043": "https://render.worldofwarcraft.com/forever-eu/icons/56/132716.jpg",
+  "270081": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
   "271719": "https://render.worldofwarcraft.com/forever-eu/icons/56/133756.jpg",
   "271740": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
   "273024": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -4613,6 +4635,66 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798327047000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 41
+  },
+  {
+   "t": 1798327047000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Razorfen Downs",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1798327047000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Deathchill Armor",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
+   "slot": "Chest",
+   "ilvl": 44,
+   "id": 10764,
+   "itype": "Mail · Chest",
+   "armor": "266 Armor",
+   "weapon": null,
+   "stats": [
+    "+9 Intellect",
+    "+3 Stamina",
+    "+7 Spell Damage",
+    "+20 Spell Healing",
+    "+15 Spirit"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 39
+  },
+  {
+   "t": 1798327047000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Purified Ring",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+   "slot": "Ring 1",
+   "ilvl": null,
+   "id": 270081,
+   "itype": "Miscellaneous · Finger",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+12 Intellect",
+    "+5 Spell Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
   {
    "t": 1798060325000,
    "slug": "happy-todothat",
