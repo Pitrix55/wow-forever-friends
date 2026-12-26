@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:15:36.804Z",
+ "updated": "2026-12-26T19:00:56.231Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T21:15:32.262Z",
+   "fetched": "2026-12-26T19:00:51.507Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T21:15:32.976Z",
+   "fetched": "2026-12-26T19:00:52.239Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T21:15:33.723Z",
+   "fetched": "2026-12-26T19:00:53.164Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3255,7 +3255,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T21:15:34.776Z",
+   "fetched": "2026-12-26T19:00:54.253Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3401,7 +3401,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 40,
-   "xp": 83896,
+   "xp": 88819,
    "xpMax": 90700,
    "race": "Orc",
    "cls": "Shaman",
@@ -3418,7 +3418,7 @@
    "ilvl": 32.9,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798060325000,
+   "lastLogin": 1798310957000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3741,7 +3741,9 @@
       "+33 Attack Power Vs Undead"
      ],
      "spells": [],
-     "enchant": [],
+     "enchant": [
+      "Windfury 2"
+     ],
      "req": null
     },
     {
@@ -4030,7 +4032,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 242,
+     "skill": 243,
      "max": 300,
      "primary": true
     },
@@ -4103,11 +4105,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5382,
+     "v": 5389,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5304,
+     "v": 5311,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4119,7 +4121,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2490,
+     "v": 2497,
      "g": "Combat"
     },
     "Deaths": {
@@ -4151,7 +4153,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 91,
+     "v": 92,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -4248,7 +4250,7 @@
     "mhMax": 264.6,
     "mhSpeed": 3.6,
     "mhDps": 66,
-    "meleeCrit": 9,
+    "meleeCrit": 9.1,
     "meleeHit": 0,
     "rangedAttackPower": 48,
     "rangedCrit": 5,
@@ -4271,7 +4273,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-23T21:15:36.803Z",
+   "fetched": "2026-12-26T19:00:56.230Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4366,6 +4368,10 @@
     {
      "t": 1798060325000,
      "lv": 40.925
+    },
+    {
+     "t": 1798310957000,
+     "lv": 40.979
     }
    ]
   }
