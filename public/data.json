@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:30:42.681Z",
+ "updated": "2026-12-27T17:15:33.086Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T23:30:39.156Z",
+   "fetched": "2026-12-27T17:15:29.519Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T23:30:39.652Z",
+   "fetched": "2026-12-27T17:15:30.033Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T23:30:40.164Z",
+   "fetched": "2026-12-27T17:15:30.561Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3255,7 +3255,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T23:30:40.867Z",
+   "fetched": "2026-12-27T17:15:31.304Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3400,9 +3400,9 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 41,
-   "xp": 78168,
-   "xpMax": 95800,
+   "level": 42,
+   "xp": 310,
+   "xpMax": 101000,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
@@ -3410,15 +3410,19 @@
     {
      "name": "Enhancement",
      "points": 31
+    },
+    {
+     "name": "Restoration",
+     "points": 2
     }
    ],
    "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 34.1,
+   "ilvl": 34.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798327047000,
+   "lastLogin": 1798391008000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3586,22 +3590,21 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Silkstream Cuffs",
-     "quality": "UNCOMMON",
-     "ilvl": 38,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
-     "id": 16791,
-     "type": "Cloth · Wrist",
-     "armor": "22 Armor",
+     "name": "Branded Leather Bracers",
+     "quality": "RARE",
+     "ilvl": 41,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
+     "id": 19508,
+     "type": "Leather · Wrist",
+     "armor": "55 Armor",
      "weapon": null,
      "stats": [
-      "+5 Intellect",
-      "+4 Stamina",
-      "+4 Spirit"
+      "+6 Stamina",
+      "+20 Attack Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": null
+     "req": 37
     },
     {
      "slot": "HANDS",
@@ -3888,6 +3891,20 @@
    ],
    "dungeons": [
     {
+     "name": "Scarlet Monastery",
+     "bosses": [
+      {
+       "boss": "Scarlet Commander Mograine",
+       "kills": 2
+      },
+      {
+       "boss": "High Inquisitor Whitemane",
+       "kills": 2
+      }
+     ],
+     "kills": 4
+    },
+    {
      "name": "Razorfen Kraul",
      "kills": 3,
      "bosses": [
@@ -3911,18 +3928,10 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "Scarlet Monastery",
-     "bosses": [
-      {
-       "boss": "Scarlet Commander Mograine",
-       "kills": 1
-      },
-      {
-       "boss": "High Inquisitor Whitemane",
-       "kills": 1
-      }
-     ],
-     "kills": 2
+     "name": "Scarlet Monastery: Cathedral",
+     "kills": 2,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
     },
     {
      "name": "Wailing Caverns",
@@ -3999,12 +4008,6 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "Scarlet Monastery: Cathedral",
-     "kills": 1,
-     "bosses": [],
-     "tier": "Experienced Spelunker"
-    },
-    {
      "name": "Razorfen Downs",
      "kills": 1,
      "bosses": [
@@ -4068,7 +4071,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 37,
+     "v": 39,
      "g": "Fun"
     },
     "Bandages used": {
@@ -4084,7 +4087,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 270,
+     "v": 281,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -4104,7 +4107,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 23,
+     "v": 24,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -4116,11 +4119,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5802,
+     "v": 5893,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5697,
+     "v": 5788,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4132,7 +4135,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2612,
+     "v": 2653,
      "g": "Combat"
     },
     "Deaths": {
@@ -4184,97 +4187,97 @@
      "g": "Fun"
     },
     "Waves": {
-     "v": 34,
+     "v": 35,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 12,
+     "v": 14,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 2037,
+     "v": 2115,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 3129,
+     "v": 3088,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 69,
+     "v": 70,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 36,
+     "v": 37,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 115,
-     "g": "Attributes"
-    },
-    "Intellect": {
-     "v": 160,
-     "g": "Attributes"
-    },
-    "Spirit": {
      "v": 118,
      "g": "Attributes"
     },
+    "Intellect": {
+     "v": 156,
+     "g": "Attributes"
+    },
+    "Spirit": {
+     "v": 116,
+     "g": "Attributes"
+    },
     "Armor": {
-     "v": 825,
+     "v": 860,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 408,
+     "v": 428,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 88,
+     "v": 86,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 2037,
-    "power": 3129,
+    "health": 2115,
+    "power": 3088,
     "powerType": "Mana",
     "strength": {
-     "base": 64,
-     "value": 69
+     "base": 65,
+     "value": 70
     },
     "agility": {
-     "base": 36,
-     "value": 36
+     "base": 37,
+     "value": 37
     },
     "stamina": {
-     "base": 67,
-     "value": 115
-    },
-    "intellect": {
-     "base": 57,
-     "value": 160
-    },
-    "spirit": {
-     "base": 71,
+     "base": 68,
      "value": 118
     },
-    "attackPower": 408,
-    "mhMin": 211.9,
-    "mhMax": 265.9,
+    "intellect": {
+     "base": 58,
+     "value": 156
+    },
+    "spirit": {
+     "base": 73,
+     "value": 116
+    },
+    "attackPower": 428,
+    "mhMin": 217.1,
+    "mhMax": 271.1,
     "mhSpeed": 3.6,
-    "mhDps": 66.4,
+    "mhDps": 67.8,
     "meleeCrit": 9.1,
-    "meleeHit": 0,
-    "rangedAttackPower": 48,
+    "meleeHit": 2,
+    "rangedAttackPower": 68,
     "rangedCrit": 5,
-    "spellPower": 88,
-    "healing": 125,
-    "spellCrit": 11.4,
-    "spellHit": 0,
-    "manaRegen": 105,
-    "armor": 825,
-    "defense": 197,
-    "dodge": 3.9,
-    "parry": 4.7,
-    "block": 4.7,
+    "spellPower": 86,
+    "healing": 123,
+    "spellCrit": 11.2,
+    "spellHit": 2,
+    "manaRegen": 103,
+    "armor": 860,
+    "defense": 198,
+    "dodge": 3.8,
+    "parry": 4.5,
+    "block": 4.5,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4284,7 +4287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-26T23:30:42.680Z",
+   "fetched": "2026-12-27T17:15:33.085Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4313,6 +4316,10 @@
     {
      "d": "2026-12-26",
      "level": 41
+    },
+    {
+     "d": "2026-12-27",
+     "level": 42
     }
    ],
    "milestones": [
@@ -4391,6 +4398,10 @@
     {
      "t": 1798327047000,
      "lv": 41.816
+    },
+    {
+     "t": 1798391008000,
+     "lv": 42.003
     }
    ]
   }
@@ -4500,6 +4511,7 @@
   "16887": 30,
   "16894": 21,
   "16975": 27,
+  "19508": 41,
   "217287": 35,
   "263412": 10,
   "270028": 27,
@@ -4615,6 +4627,7 @@
   "16887": "https://render.worldofwarcraft.com/forever-eu/icons/56/135474.jpg",
   "16894": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "16975": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg",
+  "19508": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "217287": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "263412": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
   "270028": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
@@ -4635,6 +4648,51 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798391008000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 42
+  },
+  {
+   "t": 1798391008000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Scarlet Monastery",
+   "n": 2,
+   "total": 4,
+   "first": false
+  },
+  {
+   "t": 1798391008000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Scarlet Monastery: Cathedral",
+   "n": 1,
+   "total": 2,
+   "first": false
+  },
+  {
+   "t": 1798391008000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Branded Leather Bracers",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
+   "slot": "Wrist",
+   "ilvl": 41,
+   "id": 19508,
+   "itype": "Leather · Wrist",
+   "armor": "55 Armor",
+   "weapon": null,
+   "stats": [
+    "+6 Stamina",
+    "+20 Attack Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": 37
+  },
   {
    "t": 1798327047000,
    "slug": "happy-todothat",
