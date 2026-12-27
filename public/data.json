@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:15:33.086Z",
+ "updated": "2026-12-27T22:30:40.124Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -803,7 +803,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T17:15:29.519Z",
+   "fetched": "2026-12-27T22:30:37.093Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1510,7 +1510,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T17:15:30.033Z",
+   "fetched": "2026-12-27T22:30:37.586Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2375,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T17:15:30.561Z",
+   "fetched": "2026-12-27T22:30:38.143Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3255,7 +3255,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T17:15:31.304Z",
+   "fetched": "2026-12-27T22:30:38.824Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3401,7 +3401,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 42,
-   "xp": 310,
+   "xp": 33706,
    "xpMax": 101000,
    "race": "Orc",
    "cls": "Shaman",
@@ -3422,7 +3422,7 @@
    "ilvl": 34.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798391008000,
+   "lastLogin": 1798410149000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -4046,7 +4046,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 244,
+     "skill": 249,
      "max": 300,
      "primary": true
     },
@@ -4087,7 +4087,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 281,
+     "v": 284,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -4119,11 +4119,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5893,
+     "v": 5951,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5788,
+     "v": 5846,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4135,7 +4135,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2653,
+     "v": 2710,
      "g": "Combat"
     },
     "Deaths": {
@@ -4155,11 +4155,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 342,
+     "v": 348,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 74,
+     "v": 85,
      "g": "Questing"
     },
     "Fish caught": {
@@ -4167,7 +4167,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 94,
+     "v": 95,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -4274,10 +4274,10 @@
     "spellHit": 2,
     "manaRegen": 103,
     "armor": 860,
-    "defense": 198,
-    "dodge": 3.8,
-    "parry": 4.5,
-    "block": 4.5,
+    "defense": 202,
+    "dodge": 4,
+    "parry": 4.7,
+    "block": 4.7,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4287,7 +4287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T17:15:33.085Z",
+   "fetched": "2026-12-27T22:30:40.123Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4402,6 +4402,10 @@
     {
      "t": 1798391008000,
      "lv": 42.003
+    },
+    {
+     "t": 1798410149000,
+     "lv": 42.334
     }
    ]
   }
