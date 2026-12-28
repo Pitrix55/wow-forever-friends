@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-28T13:30:47.935Z",
+ "updated": "2026-12-28T14:30:42.495Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 38,
-   "xp": 71935,
-   "xpMax": 80800,
+   "level": 39,
+   "xp": 27269,
+   "xpMax": 85700,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 28
+     "points": 29
     },
     {
      "name": "Arcane",
@@ -28,7 +28,7 @@
    "ilvl": 34.8,
    "hk": 4,
    "achievements": null,
-   "lastLogin": 1798456592000,
+   "lastLogin": 1798467860000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -355,28 +355,28 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 6910,
+     "value": 6997,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3183,
+     "value": 3346,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1023,
+     "value": 1073,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2951,
+     "value": 3001,
      "max": 6000
     },
     {
@@ -527,6 +527,17 @@
       }
      ],
      "tier": "Experienced Spelunker"
+    },
+    {
+     "name": "Razorfen Downs",
+     "kills": 1,
+     "bosses": [
+      {
+       "boss": "Amnennar the Coldbringer",
+       "kills": 1
+      }
+     ],
+     "tier": "Master Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -543,14 +554,14 @@
     },
     {
      "name": "Master Spelunker",
-     "done": 0,
+     "done": 1,
      "total": 17
     }
    ],
    "professions": [
     {
      "name": "Skinning",
-     "skill": 243,
+     "skill": 245,
      "max": 300,
      "primary": true
     },
@@ -581,7 +592,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 14,
+     "v": 15,
      "g": "Fun"
     },
     "Bandages used": {
@@ -601,11 +612,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 546,
+     "v": 564,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 314,
+     "v": 322,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -621,7 +632,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 20,
+     "v": 21,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -633,15 +644,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4924,
+     "v": 5216,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4799,
+     "v": 5068,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 121,
+     "v": 144,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -649,7 +660,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2332,
+     "v": 2416,
      "g": "Combat"
     },
     "Deaths": {
@@ -677,15 +688,15 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 294,
+     "v": 296,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 119,
+     "v": 122,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 63,
+     "v": 66,
      "g": "Travel"
     },
     "Hearthstones used": {
@@ -701,19 +712,19 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 8,
+     "v": 9,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1527,
+     "v": 1563,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2406,
+     "v": 2457,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 28,
+     "v": 29,
      "g": "Attributes"
     },
     "Agility": {
@@ -721,15 +732,15 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 82,
+     "v": 83,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 125,
+     "v": 127,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 115,
+     "v": 116,
      "g": "Attributes"
     },
     "Armor": {
@@ -737,7 +748,7 @@
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 18,
+     "v": 19,
      "g": "Attributes"
     },
     "Spell power": {
@@ -746,38 +757,38 @@
     }
    },
    "sheet": {
-    "health": 1527,
-    "power": 2406,
+    "health": 1563,
+    "power": 2457,
     "powerType": "Mana",
     "strength": {
-     "base": 28,
-     "value": 28
+     "base": 29,
+     "value": 29
     },
     "agility": {
      "base": 25,
      "value": 32
     },
     "stamina": {
-     "base": 35,
-     "value": 82
+     "base": 36,
+     "value": 83
     },
     "intellect": {
-     "base": 75,
-     "value": 125
+     "base": 77,
+     "value": 127
     },
     "spirit": {
-     "base": 78,
-     "value": 115
+     "base": 79,
+     "value": 116
     },
-    "attackPower": 18,
-    "mhMin": 38.7,
-    "mhMax": 56.7,
+    "attackPower": 19,
+    "mhMin": 38.9,
+    "mhMax": 56.9,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 1.1,
+    "meleeCrit": 0.9,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.2,
+    "rangedCrit": 5.1,
     "spellPower": 69,
     "healing": 76,
     "spellCrit": 3.8,
@@ -785,7 +796,7 @@
     "manaRegen": 103,
     "armor": 445,
     "defense": 177,
-    "dodge": 4.7,
+    "dodge": 4.5,
     "parry": 0,
     "block": 0,
     "res": {
@@ -797,7 +808,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T13:30:43.502Z",
+   "fetched": "2026-12-28T14:30:38.617Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -822,6 +833,10 @@
     {
      "d": "2026-12-20",
      "level": 38
+    },
+    {
+     "d": "2026-12-28",
+     "level": 39
     }
    ],
    "milestones": [
@@ -884,6 +899,10 @@
     {
      "t": 1798456592000,
      "lv": 38.89
+    },
+    {
+     "t": 1798467860000,
+     "lv": 39.318
     }
    ]
   },
@@ -1508,7 +1527,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T13:30:44.209Z",
+   "fetched": "2026-12-28T14:30:39.313Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2373,7 +2392,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T13:30:44.907Z",
+   "fetched": "2026-12-28T14:30:39.914Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3253,7 +3272,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T13:30:45.960Z",
+   "fetched": "2026-12-28T14:30:40.816Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4285,7 +4304,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T13:30:47.934Z",
+   "fetched": "2026-12-28T14:30:42.494Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4653,6 +4672,21 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798467860000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 39
+  },
+  {
+   "t": 1798467860000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Razorfen Downs",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
   {
    "t": 1798456592000,
    "slug": "pitrix-ashmaker",
