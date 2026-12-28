@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30:40.124Z",
+ "updated": "2026-12-28T11:30:44.514Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 38,
-   "xp": 63,
+   "xp": 71935,
    "xpMax": 80800,
    "race": "Orc",
    "cls": "Mage",
@@ -25,10 +25,10 @@
    "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 34.3,
+   "ilvl": 34.8,
    "hk": 4,
    "achievements": null,
-   "lastLogin": 1797805366000,
+   "lastLogin": 1798456592000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -53,30 +53,22 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "name": "Snake Eye Kaleidoscope",
-     "quality": "RARE",
-     "ilvl": null,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
-     "id": 273088,
+     "name": "Forest Pendant of the Elder",
+     "quality": "UNCOMMON",
+     "ilvl": 38,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg",
+     "id": 12040,
      "type": "Miscellaneous · Neck",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+1 Intellect",
-      "+1 Agility",
-      "+1 Strength",
-      "+1 Stamina",
-      "+1 to All Resistances",
-      "+1 Fire Resistance",
-      "+1 Frost Resistance",
-      "+1 Shadow Resistance",
-      "+1 Nature Resistance",
-      "+1 Arcane Resistance",
-      "+1 Spirit"
+      "+6 Intellect",
+      "+3 Spell Power",
+      "+3 Spirit"
      ],
      "spells": [],
      "enchant": [],
-     "req": 17
+     "req": 33
     },
     {
      "slot": "SHOULDER",
@@ -197,17 +189,17 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "name": "Knife-Polishing Rag",
+     "name": "Mutinous Cuffs",
      "quality": "UNCOMMON",
-     "ilvl": 33,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
-     "id": 271740,
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
+     "id": 279883,
      "type": "Cloth · Wrist",
-     "armor": "20 Armor",
+     "armor": "24 Armor",
      "weapon": null,
      "stats": [
-      "+6 Spell Power",
-      "+4 Spirit"
+      "+7 Stamina",
+      "+7 Spell Power"
      ],
      "spells": [],
      "enchant": [],
@@ -363,63 +355,70 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 6747,
+     "value": 6910,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 2908,
+     "value": 3183,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 936,
+     "value": 1023,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2863,
+     "value": 2951,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2127,
+     "value": 2427,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
      "tier": 4,
-     "value": 202,
+     "value": 552,
      "max": 6000
     },
     {
      "name": "Everlook",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 2810,
-     "max": 3000
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 110,
+     "max": 6000
     },
     {
      "name": "Gadgetzan",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 2810,
-     "max": 3000
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 110,
+     "max": 6000
     },
     {
      "name": "Powderfuse",
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 60,
+     "max": 6000
+    },
+    {
+     "name": "Earthen Ring",
      "standing": "Neutral",
      "tier": 3,
-     "value": 2810,
+     "value": 600,
      "max": 3000
     },
     {
@@ -427,13 +426,6 @@
      "standing": "Neutral",
      "tier": 3,
      "value": 400,
-     "max": 3000
-    },
-    {
-     "name": "Earthen Ring",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 300,
      "max": 3000
     },
     {
@@ -514,6 +506,12 @@
      "tier": "Experienced Spelunker"
     },
     {
+     "name": "The Drowned City",
+     "kills": 1,
+     "bosses": [],
+     "tier": "Experienced Spelunker"
+    },
+    {
      "name": "Scarlet Monastery: Library",
      "kills": 1,
      "bosses": [],
@@ -540,7 +538,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 6,
+     "done": 7,
      "total": 10
     },
     {
@@ -595,7 +593,7 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 8,
+     "v": 9,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -603,20 +601,16 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 530,
+     "v": 546,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 313,
+     "v": 314,
      "g": "Consumables"
     },
     "Healthstones": {
      "v": 1,
      "g": "Consumables"
-    },
-    "Vanity pets owned": {
-     "v": 1,
-     "g": "Other"
     },
     "Killed by players": {
      "v": 2,
@@ -627,7 +621,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 19,
+     "v": 20,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -639,15 +633,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4696,
+     "v": 4924,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4589,
+     "v": 4799,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 103,
+     "v": 121,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -655,15 +649,15 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2280,
+     "v": 2332,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 43,
+     "v": 44,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 6,
+     "v": 7,
      "g": "Deaths"
     },
     "Deaths from drowning": {
@@ -683,19 +677,19 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 289,
+     "v": 294,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 116,
+     "v": 119,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 62,
+     "v": 63,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 29,
+     "v": 31,
      "g": "Travel"
     },
     "LOLs": {
@@ -711,99 +705,99 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1437,
+     "v": 1527,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2331,
+     "v": 2406,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 29,
+     "v": 28,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 33,
+     "v": 32,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 76,
+     "v": 82,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 120,
+     "v": 125,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 117,
+     "v": 115,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 443,
+     "v": 445,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 19,
+     "v": 18,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 65,
+     "v": 69,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1437,
-    "power": 2331,
+    "health": 1527,
+    "power": 2406,
     "powerType": "Mana",
     "strength": {
      "base": 28,
-     "value": 29
+     "value": 28
     },
     "agility": {
      "base": 25,
-     "value": 33
+     "value": 32
     },
     "stamina": {
      "base": 35,
-     "value": 76
+     "value": 82
     },
     "intellect": {
      "base": 75,
-     "value": 120
+     "value": 125
     },
     "spirit": {
      "base": 78,
-     "value": 117
+     "value": 115
     },
-    "attackPower": 19,
-    "mhMin": 38.9,
-    "mhMax": 56.9,
+    "attackPower": 18,
+    "mhMin": 38.7,
+    "mhMax": 56.7,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
     "meleeCrit": 1.1,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5,
-    "spellPower": 65,
-    "healing": 72,
-    "spellCrit": 3.7,
+    "rangedCrit": 5.2,
+    "spellPower": 69,
+    "healing": 76,
+    "spellCrit": 3.8,
     "spellHit": 0,
-    "manaRegen": 104,
-    "armor": 443,
-    "defense": 176,
-    "dodge": 4.8,
+    "manaRegen": 103,
+    "armor": 445,
+    "defense": 177,
+    "dodge": 4.7,
     "parry": 0,
     "block": 0,
     "res": {
-     "Fire": 1,
-     "Frost": 1,
-     "Nature": 1,
-     "Shadow": 1,
-     "Arcane": 1
+     "Fire": 0,
+     "Frost": 0,
+     "Nature": 0,
+     "Shadow": 0,
+     "Arcane": 0
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T22:30:37.093Z",
+   "fetched": "2026-12-28T11:30:41.453Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -886,6 +880,10 @@
     {
      "t": 1797805366000,
      "lv": 38.001
+    },
+    {
+     "t": 1798456592000,
+     "lv": 38.89
     }
    ]
   },
@@ -1510,7 +1508,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T22:30:37.586Z",
+   "fetched": "2026-12-28T11:30:41.968Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2375,7 +2373,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T22:30:38.143Z",
+   "fetched": "2026-12-28T11:30:42.466Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3255,7 +3253,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T22:30:38.824Z",
+   "fetched": "2026-12-28T11:30:43.168Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4287,7 +4285,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-27T22:30:40.123Z",
+   "fetched": "2026-12-28T11:30:44.513Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4491,6 +4489,7 @@
   "10406": 32,
   "10764": 44,
   "11969": 29,
+  "12040": 38,
   "12054": 24,
   "12998": 25,
   "13024": 29,
@@ -4607,6 +4606,7 @@
   "10406": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg",
   "10764": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
   "11969": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
+  "12040": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg",
   "12054": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
   "12998": "https://render.worldofwarcraft.com/forever-eu/icons/56/135044.jpg",
   "13024": "https://render.worldofwarcraft.com/forever-eu/icons/56/133041.jpg",
@@ -4647,11 +4647,42 @@
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "279843": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "279845": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+  "279883": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "279885": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
   "279930": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798456592000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "The Drowned City",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1798456592000,
+   "slug": "pitrix-ashmaker",
+   "type": "rep",
+   "name": "Everlook",
+   "standing": "Friendly"
+  },
+  {
+   "t": 1798456592000,
+   "slug": "pitrix-ashmaker",
+   "type": "rep",
+   "name": "Gadgetzan",
+   "standing": "Friendly"
+  },
+  {
+   "t": 1798456592000,
+   "slug": "pitrix-ashmaker",
+   "type": "rep",
+   "name": "Powderfuse",
+   "standing": "Friendly"
+  },
   {
    "t": 1798391008000,
    "slug": "happy-todothat",
