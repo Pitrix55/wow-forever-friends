@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:30:50.055Z",
+ "updated": "2026-12-28T22:30:43.178Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:30:47.057Z",
+   "fetched": "2026-12-28T22:30:38.071Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1534,7 +1534,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:30:47.547Z",
+   "fetched": "2026-12-28T22:30:38.880Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2399,7 +2399,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:30:48.082Z",
+   "fetched": "2026-12-28T22:30:39.687Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3279,7 +3279,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:30:48.754Z",
+   "fetched": "2026-12-28T22:30:40.875Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3425,7 +3425,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 42,
-   "xp": 60025,
+   "xp": 83006,
    "xpMax": 101000,
    "race": "Orc",
    "cls": "Shaman",
@@ -3446,7 +3446,7 @@
    "ilvl": 34.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798489122000,
+   "lastLogin": 1798496221000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3885,17 +3885,17 @@
      "max": 3000
     },
     {
+     "name": "Bolder'ok Clan",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 401,
+     "max": 3000
+    },
+    {
      "name": "Windshapers",
      "standing": "Neutral",
      "tier": 3,
      "value": 300,
-     "max": 3000
-    },
-    {
-     "name": "Bolder'ok Clan",
-     "standing": "Neutral",
-     "tier": 3,
-     "value": 101,
      "max": 3000
     },
     {
@@ -4110,7 +4110,7 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 22,
+     "v": 23,
      "g": "Consumables"
     },
     "Mana potions": {
@@ -4118,7 +4118,7 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 286,
+     "v": 289,
      "g": "Consumables"
     },
     "Food eaten": {
@@ -4150,11 +4150,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 6001,
+     "v": 6057,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5896,
+     "v": 5952,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4166,7 +4166,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2760,
+     "v": 2806,
      "g": "Combat"
     },
     "Deaths": {
@@ -4186,7 +4186,7 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 353,
+     "v": 358,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4218,7 +4218,7 @@
      "g": "Fun"
     },
     "Waves": {
-     "v": 35,
+     "v": 36,
      "g": "Fun"
     },
     "Dungeon bosses killed": {
@@ -4305,7 +4305,7 @@
     "spellHit": 2,
     "manaRegen": 103,
     "armor": 860,
-    "defense": 204,
+    "defense": 205,
     "dodge": 4.1,
     "parry": 4.8,
     "block": 4.8,
@@ -4318,7 +4318,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:30:50.055Z",
+   "fetched": "2026-12-28T22:30:43.177Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4441,6 +4441,10 @@
     {
      "t": 1798489122000,
      "lv": 42.594
+    },
+    {
+     "t": 1798496221000,
+     "lv": 42.822
     }
    ]
   }
