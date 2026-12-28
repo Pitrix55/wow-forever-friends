@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-28T14:30:42.495Z",
+ "updated": "2026-12-28T20:01:14.889Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
   {
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
-   "level": 39,
-   "xp": 27269,
-   "xpMax": 85700,
+   "level": 40,
+   "xp": 27620,
+   "xpMax": 90700,
    "race": "Orc",
    "cls": "Mage",
    "spec": "Fire",
    "talents": [
     {
      "name": "Fire",
-     "points": 29
+     "points": 30
     },
     {
      "name": "Arcane",
@@ -28,7 +28,7 @@
    "ilvl": 34.8,
    "hk": 4,
    "achievements": null,
-   "lastLogin": 1798467860000,
+   "lastLogin": 1798487647000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -229,6 +229,25 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
+     "name": "Purified Ring",
+     "quality": "RARE",
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+     "id": 270081,
+     "type": "Miscellaneous · Finger",
+     "armor": null,
+     "weapon": null,
+     "stats": [
+      "+12 Intellect",
+      "+5 Spell Power"
+     ],
+     "spells": [],
+     "enchant": [],
+     "req": null
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
      "name": "Snake Hoop",
      "quality": "UNCOMMON",
      "ilvl": 31,
@@ -240,26 +259,6 @@
      "stats": [
       "+5 Intellect",
       "+6 Spell Power"
-     ],
-     "spells": [],
-     "enchant": [],
-     "req": null
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
-     "name": "Solid Gold Band",
-     "quality": "UNCOMMON",
-     "ilvl": null,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
-     "id": 279845,
-     "type": "Miscellaneous · Finger",
-     "armor": null,
-     "weapon": null,
-     "stats": [
-      "+4 Spell Damage",
-      "+11 Spell Healing",
-      "+5 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -355,70 +354,70 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 6997,
+     "value": 7072,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3346,
+     "value": 3421,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1073,
+     "value": 1261,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3001,
+     "value": 3188,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2427,
+     "value": 2442,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
      "tier": 4,
-     "value": 552,
+     "value": 582,
      "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
      "tier": 4,
-     "value": 110,
+     "value": 125,
      "max": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
      "tier": 4,
-     "value": 110,
+     "value": 125,
      "max": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
      "tier": 4,
-     "value": 60,
+     "value": 75,
      "max": 6000
     },
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
      "tier": 3,
-     "value": 600,
+     "value": 900,
      "max": 3000
     },
     {
@@ -432,7 +431,7 @@
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
-     "value": 32125,
+     "value": 31975,
      "max": 36000
     }
    ],
@@ -459,6 +458,17 @@
       }
      ],
      "tier": "Novice Spelunker"
+    },
+    {
+     "name": "Razorfen Downs",
+     "kills": 2,
+     "bosses": [
+      {
+       "boss": "Amnennar the Coldbringer",
+       "kills": 2
+      }
+     ],
+     "tier": "Master Spelunker"
     },
     {
      "name": "Shadowfang Keep",
@@ -527,17 +537,6 @@
       }
      ],
      "tier": "Experienced Spelunker"
-    },
-    {
-     "name": "Razorfen Downs",
-     "kills": 1,
-     "bosses": [
-      {
-       "boss": "Amnennar the Coldbringer",
-       "kills": 1
-      }
-     ],
-     "tier": "Master Spelunker"
     }
    ],
    "dungeonSrc": "ach",
@@ -561,7 +560,7 @@
    "professions": [
     {
      "name": "Skinning",
-     "skill": 245,
+     "skill": 254,
      "max": 300,
      "primary": true
     },
@@ -600,11 +599,11 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 40,
+     "v": 43,
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 9,
+     "v": 13,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -612,11 +611,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 564,
+     "v": 586,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 322,
+     "v": 336,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -632,7 +631,7 @@
      "g": "PvP"
     },
     "Dungeons entered": {
-     "v": 21,
+     "v": 22,
      "g": "Dungeons"
     },
     "Shade of the Archmage Kills (City of Dalaran)": {
@@ -644,15 +643,15 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5216,
+     "v": 5586,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5068,
+     "v": 5418,
      "g": "Combat"
     },
     "Critters killed": {
-     "v": 144,
+     "v": 164,
      "g": "Combat"
     },
     "Honorable kills": {
@@ -660,7 +659,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2416,
+     "v": 2552,
      "g": "Combat"
     },
     "Deaths": {
@@ -688,19 +687,19 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 296,
+     "v": 301,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 122,
+     "v": 124,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 66,
+     "v": 67,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 31,
+     "v": 33,
      "g": "Travel"
     },
     "LOLs": {
@@ -712,15 +711,15 @@
      "g": "Fun"
     },
     "Dungeon bosses killed": {
-     "v": 9,
+     "v": 10,
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1563,
+     "v": 1595,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 2457,
+     "v": 2673,
      "g": "Attributes"
     },
     "Strength": {
@@ -728,7 +727,7 @@
      "g": "Attributes"
     },
     "Agility": {
-     "v": 32,
+     "v": 33,
      "g": "Attributes"
     },
     "Stamina": {
@@ -736,15 +735,15 @@
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 127,
+     "v": 140,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 116,
+     "v": 113,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 445,
+     "v": 447,
      "g": "Attributes"
     },
     "Attack power": {
@@ -752,50 +751,50 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 69,
+     "v": 70,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1563,
-    "power": 2457,
+    "health": 1595,
+    "power": 2673,
     "powerType": "Mana",
     "strength": {
      "base": 29,
      "value": 29
     },
     "agility": {
-     "base": 25,
-     "value": 32
+     "base": 26,
+     "value": 33
     },
     "stamina": {
      "base": 36,
      "value": 83
     },
     "intellect": {
-     "base": 77,
-     "value": 127
+     "base": 78,
+     "value": 140
     },
     "spirit": {
-     "base": 79,
-     "value": 116
+     "base": 81,
+     "value": 113
     },
     "attackPower": 19,
     "mhMin": 38.9,
     "mhMax": 56.9,
     "mhSpeed": 2.9,
     "mhDps": 16.5,
-    "meleeCrit": 0.9,
+    "meleeCrit": 0.7,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 5.1,
-    "spellPower": 69,
-    "healing": 76,
-    "spellCrit": 3.8,
+    "rangedCrit": 5.2,
+    "spellPower": 70,
+    "healing": 70,
+    "spellCrit": 4.1,
     "spellHit": 0,
-    "manaRegen": 103,
-    "armor": 445,
-    "defense": 177,
+    "manaRegen": 101,
+    "armor": 447,
+    "defense": 181,
     "dodge": 4.5,
     "parry": 0,
     "block": 0,
@@ -808,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T14:30:38.617Z",
+   "fetched": "2026-12-28T20:01:09.810Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -837,6 +836,10 @@
     {
      "d": "2026-12-28",
      "level": 39
+    },
+    {
+     "d": "2026-12-28",
+     "level": 40
     }
    ],
    "milestones": [
@@ -903,6 +906,10 @@
     {
      "t": 1798467860000,
      "lv": 39.318
+    },
+    {
+     "t": 1798487647000,
+     "lv": 40.305
     }
    ]
   },
@@ -1527,7 +1534,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T14:30:39.313Z",
+   "fetched": "2026-12-28T20:01:10.642Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2392,7 +2399,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T14:30:39.914Z",
+   "fetched": "2026-12-28T20:01:11.475Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3272,7 +3279,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T14:30:40.816Z",
+   "fetched": "2026-12-28T20:01:12.631Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4304,7 +4311,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T14:30:42.494Z",
+   "fetched": "2026-12-28T20:01:14.889Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4672,6 +4679,51 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798487647000,
+   "slug": "pitrix-ashmaker",
+   "type": "level",
+   "level": 40
+  },
+  {
+   "t": 1798487647000,
+   "slug": "pitrix-ashmaker",
+   "type": "dungeon",
+   "name": "Razorfen Downs",
+   "n": 1,
+   "total": 2,
+   "first": false
+  },
+  {
+   "t": 1798487647000,
+   "slug": "pitrix-ashmaker",
+   "type": "item",
+   "name": "Purified Ring",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+   "slot": "Ring 1",
+   "ilvl": null,
+   "id": 270081,
+   "itype": "Miscellaneous · Finger",
+   "armor": null,
+   "weapon": null,
+   "stats": [
+    "+12 Intellect",
+    "+5 Spell Power"
+   ],
+   "spells": [],
+   "enchant": [],
+   "req": null
+  },
+  {
+   "t": 1798487647000,
+   "slug": "pitrix-ashmaker",
+   "type": "prof",
+   "name": "Skinning",
+   "skill": 254,
+   "max": 300,
+   "capped": false
+  },
   {
    "t": 1798467860000,
    "slug": "pitrix-ashmaker",
