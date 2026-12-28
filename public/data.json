@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:01:14.889Z",
+ "updated": "2026-12-28T20:30:50.055Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:01:09.810Z",
+   "fetched": "2026-12-28T20:30:47.057Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1534,7 +1534,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:01:10.642Z",
+   "fetched": "2026-12-28T20:30:47.547Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2399,7 +2399,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:01:11.475Z",
+   "fetched": "2026-12-28T20:30:48.082Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3279,7 +3279,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:01:12.631Z",
+   "fetched": "2026-12-28T20:30:48.754Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3425,7 +3425,7 @@
    "slug": "happy-todothat",
    "name": "Happy Todothat",
    "level": 42,
-   "xp": 33706,
+   "xp": 60025,
    "xpMax": 101000,
    "race": "Orc",
    "cls": "Shaman",
@@ -3446,7 +3446,7 @@
    "ilvl": 34.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798464215000,
+   "lastLogin": 1798489122000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3892,6 +3892,13 @@
      "max": 3000
     },
     {
+     "name": "Bolder'ok Clan",
+     "standing": "Neutral",
+     "tier": 3,
+     "value": 101,
+     "max": 3000
+    },
+    {
      "name": "Darkmoon Faire",
      "standing": "Neutral",
      "tier": 3,
@@ -4070,7 +4077,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 249,
+     "skill": 253,
      "max": 300,
      "primary": true
     },
@@ -4111,11 +4118,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 284,
+     "v": 286,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 30,
+     "v": 31,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -4143,11 +4150,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5951,
+     "v": 6001,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5846,
+     "v": 5896,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4159,7 +4166,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2710,
+     "v": 2760,
      "g": "Combat"
     },
     "Deaths": {
@@ -4179,7 +4186,7 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 348,
+     "v": 353,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4288,7 +4295,7 @@
     "mhMax": 271.1,
     "mhSpeed": 3.6,
     "mhDps": 67.8,
-    "meleeCrit": 9.1,
+    "meleeCrit": 9.2,
     "meleeHit": 2,
     "rangedAttackPower": 68,
     "rangedCrit": 5,
@@ -4298,10 +4305,10 @@
     "spellHit": 2,
     "manaRegen": 103,
     "armor": 860,
-    "defense": 202,
-    "dodge": 4,
-    "parry": 4.7,
-    "block": 4.7,
+    "defense": 204,
+    "dodge": 4.1,
+    "parry": 4.8,
+    "block": 4.8,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4311,7 +4318,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T20:01:14.889Z",
+   "fetched": "2026-12-28T20:30:50.055Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4430,6 +4437,10 @@
     {
      "t": 1798410149000,
      "lv": 42.334
+    },
+    {
+     "t": 1798489122000,
+     "lv": 42.594
     }
    ]
   }
@@ -4679,6 +4690,15 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798489122000,
+   "slug": "happy-todothat",
+   "type": "prof",
+   "name": "Skinning",
+   "skill": 253,
+   "max": 300,
+   "capped": false
+  },
   {
    "t": 1798487647000,
    "slug": "pitrix-ashmaker",
