@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:30:43.178Z",
+ "updated": "2026-12-29T01:00:57.229Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 40,
-   "xp": 27620,
+   "xp": 60529,
    "xpMax": 90700,
    "race": "Orc",
    "cls": "Mage",
@@ -28,7 +28,7 @@
    "ilvl": 34.8,
    "hk": 4,
    "achievements": null,
-   "lastLogin": 1798487647000,
+   "lastLogin": 1798505454000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -354,63 +354,63 @@
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 7072,
+     "value": 7197,
      "max": 12000
     },
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
      "tier": 5,
-     "value": 3421,
+     "value": 3546,
      "max": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
      "tier": 5,
-     "value": 1261,
+     "value": 1311,
      "max": 12000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
      "tier": 4,
-     "value": 3188,
+     "value": 3238,
      "max": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2442,
+     "value": 2450,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
      "tier": 4,
-     "value": 582,
+     "value": 597,
      "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
      "tier": 4,
-     "value": 125,
+     "value": 132,
      "max": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
      "tier": 4,
-     "value": 125,
+     "value": 132,
      "max": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
      "tier": 4,
-     "value": 75,
+     "value": 82,
      "max": 6000
     },
     {
@@ -599,11 +599,11 @@
      "g": "Consumables"
     },
     "Health potions": {
-     "v": 43,
+     "v": 44,
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 13,
+     "v": 15,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -611,11 +611,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 586,
+     "v": 625,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 336,
+     "v": 367,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -643,11 +643,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5586,
+     "v": 5703,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5418,
+     "v": 5535,
      "g": "Combat"
     },
     "Critters killed": {
@@ -659,11 +659,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2552,
+     "v": 2625,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 44,
+     "v": 47,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -687,11 +687,11 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 301,
+     "v": 303,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 124,
+     "v": 126,
      "g": "Questing"
     },
     "Flight paths taken": {
@@ -699,7 +699,7 @@
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 33,
+     "v": 34,
      "g": "Travel"
     },
     "LOLs": {
@@ -794,8 +794,8 @@
     "spellHit": 0,
     "manaRegen": 101,
     "armor": 447,
-    "defense": 181,
-    "dodge": 4.5,
+    "defense": 186,
+    "dodge": 4.7,
     "parry": 0,
     "block": 0,
     "res": {
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T22:30:38.071Z",
+   "fetched": "2026-12-29T01:00:54.183Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -910,6 +910,10 @@
     {
      "t": 1798487647000,
      "lv": 40.305
+    },
+    {
+     "t": 1798505454000,
+     "lv": 40.667
     }
    ]
   },
@@ -1534,7 +1538,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T22:30:38.880Z",
+   "fetched": "2026-12-29T01:00:54.738Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2399,7 +2403,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T22:30:39.687Z",
+   "fetched": "2026-12-29T01:00:55.258Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3279,7 +3283,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T22:30:40.875Z",
+   "fetched": "2026-12-29T01:00:55.940Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4318,7 +4322,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-28T22:30:43.177Z",
+   "fetched": "2026-12-29T01:00:57.229Z",
    "history": [
     {
      "d": "2026-12-08",
