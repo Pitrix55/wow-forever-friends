@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:30:47.686Z",
+ "updated": "2026-12-29T21:31:07.468Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T13:30:42.935Z",
+   "fetched": "2026-12-29T21:31:02.443Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1542,7 +1542,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T13:30:43.782Z",
+   "fetched": "2026-12-29T21:31:03.165Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2407,7 +2407,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T13:30:44.618Z",
+   "fetched": "2026-12-29T21:31:04.029Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2492,16 +2492,16 @@
   {
    "slug": "dadaron-khum",
    "name": "Dadaron Khum",
-   "level": 37,
-   "xp": 75600,
-   "xpMax": 76100,
+   "level": 38,
+   "xp": 5238,
+   "xpMax": 80800,
    "race": "Undead",
    "cls": "Mage",
    "spec": "Frost",
    "talents": [
     {
      "name": "Frost",
-     "points": 26
+     "points": 27
     },
     {
      "name": "Arcane",
@@ -2511,10 +2511,10 @@
    "guild": null,
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 36.2,
+   "ilvl": 36.7,
    "hk": 0,
    "achievements": null,
-   "lastLogin": 1798050341000,
+   "lastLogin": 1798579300000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/174/12490670-main-raw.png",
    "gear": [
@@ -2831,24 +2831,24 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "name": "Greater Mystic Wand",
+     "name": "Twisted Nether Wand",
      "quality": "UNCOMMON",
-     "ilvl": 35,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-     "id": 217287,
+     "ilvl": 42,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135465.jpg",
+     "id": 249144,
      "type": "Wand · Ranged",
      "armor": null,
      "weapon": {
-      "damage": "40 - 76 Arcane Damage",
-      "speed": "Speed 2.00",
-      "dps": "(29 damage per second)"
+      "damage": "35 - 67 Shadow Damage",
+      "speed": "Speed 1.50",
+      "dps": "(34.0 damage per second)"
      },
      "stats": [
-      "+5 Spell Power"
+      "+6 Spell Power"
      ],
      "spells": [],
      "enchant": [],
-     "req": 30
+     "req": 37
     }
    ],
    "reps": [
@@ -2856,15 +2856,22 @@
      "name": "Undercity",
      "standing": "Honored",
      "tier": 5,
-     "value": 6463,
+     "value": 6620,
      "max": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
      "tier": 5,
-     "value": 526,
+     "value": 645,
      "max": 12000
+    },
+    {
+     "name": "Thunder Bluff",
+     "standing": "Friendly",
+     "tier": 4,
+     "value": 5972,
+     "max": 6000
     },
     {
      "name": "Gelkis Clan Centaur",
@@ -2874,17 +2881,10 @@
      "max": 6000
     },
     {
-     "name": "Thunder Bluff",
-     "standing": "Friendly",
-     "tier": 4,
-     "value": 5535,
-     "max": 6000
-    },
-    {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
      "tier": 4,
-     "value": 4201,
+     "value": 4320,
      "max": 6000
     },
     {
@@ -3111,11 +3111,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 689,
+     "v": 692,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 411,
+     "v": 413,
      "g": "Consumables"
     },
     "Killed by players": {
@@ -3135,11 +3135,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 4102,
+     "v": 4110,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 4048,
+     "v": 4056,
      "g": "Combat"
     },
     "Critters killed": {
@@ -3147,11 +3147,11 @@
      "g": "Combat"
     },
     "Killing blows": {
-     "v": 2530,
+     "v": 2536,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 91,
+     "v": 92,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -3159,11 +3159,11 @@
      "g": "Deaths"
     },
     "Deaths from falling": {
-     "v": 5,
+     "v": 6,
      "g": "Deaths"
     },
     "Quests completed": {
-     "v": 346,
+     "v": 353,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -3175,7 +3175,7 @@
      "g": "Fun"
     },
     "Flight paths taken": {
-     "v": 94,
+     "v": 96,
      "g": "Travel"
     },
     "Summons accepted": {
@@ -3195,11 +3195,11 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 1122,
+     "v": 1152,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 1620,
+     "v": 1671,
      "g": "Attributes"
     },
     "Strength": {
@@ -3215,15 +3215,15 @@
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 74,
+     "v": 76,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 111,
+     "v": 113,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 465,
+     "v": 466,
      "g": "Attributes"
     },
     "Attack power": {
@@ -3231,13 +3231,13 @@
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 116,
+     "v": 117,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 1122,
-    "power": 1620,
+    "health": 1152,
+    "power": 1671,
     "powerType": "Mana",
     "strength": {
      "base": 24,
@@ -3252,30 +3252,30 @@
      "value": 57
     },
     "intellect": {
-     "base": 74,
-     "value": 74
+     "base": 76,
+     "value": 76
     },
     "spirit": {
-     "base": 78,
-     "value": 111
+     "base": 80,
+     "value": 113
     },
     "attackPower": 14,
     "mhMin": 41.8,
     "mhMax": 62.8,
     "mhSpeed": 2.8,
     "mhDps": 18.7,
-    "meleeCrit": 0.7,
+    "meleeCrit": 0.5,
     "meleeHit": 0,
     "rangedAttackPower": 0,
-    "rangedCrit": 4.6,
-    "spellPower": 116,
-    "healing": 152,
+    "rangedCrit": 4.4,
+    "spellPower": 117,
+    "healing": 153,
     "spellCrit": 2.4,
     "spellHit": 6,
-    "manaRegen": 100,
-    "armor": 465,
+    "manaRegen": 101,
+    "armor": 466,
     "defense": 172,
-    "dodge": 4.4,
+    "dodge": 4.2,
     "parry": 0,
     "block": 0,
     "res": {
@@ -3287,7 +3287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T13:30:45.661Z",
+   "fetched": "2026-12-29T21:31:05.451Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3320,6 +3320,10 @@
     {
      "d": "2026-12-22",
      "level": 37
+    },
+    {
+     "d": "2026-12-29",
+     "level": 38
     }
    ],
    "milestones": [
@@ -3426,6 +3430,10 @@
     {
      "t": 1798050341000,
      "lv": 37.993
+    },
+    {
+     "t": 1798579300000,
+     "lv": 38.065
     }
    ]
   },
@@ -4326,7 +4334,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T13:30:47.685Z",
+   "fetched": "2026-12-29T21:31:07.467Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4565,6 +4573,7 @@
   "16975": 27,
   "19508": 41,
   "217287": 35,
+  "249144": 42,
   "263412": 10,
   "270028": 27,
   "271719": 33,
@@ -4682,6 +4691,7 @@
   "16975": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg",
   "19508": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "217287": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
+  "249144": "https://render.worldofwarcraft.com/forever-eu/icons/56/135465.jpg",
   "263412": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
   "270028": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "270043": "https://render.worldofwarcraft.com/forever-eu/icons/56/132716.jpg",
@@ -4702,6 +4712,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798579300000,
+   "slug": "dadaron-khum",
+   "type": "level",
+   "level": 38
+  },
   {
    "t": 1798489122000,
    "slug": "happy-todothat",
