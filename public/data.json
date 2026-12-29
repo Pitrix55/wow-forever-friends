@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:00:57.229Z",
+ "updated": "2026-12-29T13:30:47.686Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -7,7 +7,7 @@
    "slug": "pitrix-ashmaker",
    "name": "Pitrix Ashmaker",
    "level": 40,
-   "xp": 60529,
+   "xp": 81923,
    "xpMax": 90700,
    "race": "Orc",
    "cls": "Mage",
@@ -28,7 +28,7 @@
    "ilvl": 34.8,
    "hk": 4,
    "achievements": null,
-   "lastLogin": 1798505454000,
+   "lastLogin": 1798550798000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6937/173/14698413-main-raw.png",
    "gear": [
@@ -382,35 +382,35 @@
      "name": "Ratchet",
      "standing": "Friendly",
      "tier": 4,
-     "value": 2450,
+     "value": 2667,
      "max": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
      "tier": 4,
-     "value": 597,
+     "value": 1032,
      "max": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
      "tier": 4,
-     "value": 132,
+     "value": 350,
      "max": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
      "tier": 4,
-     "value": 132,
+     "value": 350,
      "max": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
      "tier": 4,
-     "value": 82,
+     "value": 300,
      "max": 6000
     },
     {
@@ -431,7 +431,7 @@
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "tier": 0,
-     "value": 31975,
+     "value": 29975,
      "max": 36000
     }
    ],
@@ -603,7 +603,7 @@
      "g": "Consumables"
     },
     "Mana potions": {
-     "v": 15,
+     "v": 16,
      "g": "Consumables"
     },
     "Elixirs": {
@@ -611,11 +611,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 625,
+     "v": 636,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 367,
+     "v": 377,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -643,11 +643,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 5703,
+     "v": 5742,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5535,
+     "v": 5574,
      "g": "Combat"
     },
     "Critters killed": {
@@ -659,11 +659,11 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2625,
+     "v": 2640,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 47,
+     "v": 51,
      "g": "Deaths"
     },
     "Dungeon deaths": {
@@ -687,19 +687,19 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 303,
+     "v": 307,
      "g": "Questing"
     },
     "Quests abandoned": {
-     "v": 126,
+     "v": 128,
      "g": "Questing"
     },
     "Flight paths taken": {
-     "v": 67,
+     "v": 68,
      "g": "Travel"
     },
     "Hearthstones used": {
-     "v": 34,
+     "v": 35,
      "g": "Travel"
     },
     "LOLs": {
@@ -794,7 +794,7 @@
     "spellHit": 0,
     "manaRegen": 101,
     "armor": 447,
-    "defense": 186,
+    "defense": 187,
     "dodge": 4.7,
     "parry": 0,
     "block": 0,
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T01:00:54.183Z",
+   "fetched": "2026-12-29T13:30:42.935Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -914,6 +914,10 @@
     {
      "t": 1798505454000,
      "lv": 40.667
+    },
+    {
+     "t": 1798550798000,
+     "lv": 40.903
     }
    ]
   },
@@ -1538,7 +1542,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T01:00:54.738Z",
+   "fetched": "2026-12-29T13:30:43.782Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2403,7 +2407,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T01:00:55.258Z",
+   "fetched": "2026-12-29T13:30:44.618Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3283,7 +3287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T01:00:55.940Z",
+   "fetched": "2026-12-29T13:30:45.661Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4322,7 +4326,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T01:00:57.229Z",
+   "fetched": "2026-12-29T13:30:47.685Z",
    "history": [
     {
      "d": "2026-12-08",
