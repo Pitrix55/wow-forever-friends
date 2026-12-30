@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:31:07.468Z",
+ "updated": "2026-12-30T18:30:45.279Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T21:31:02.443Z",
+   "fetched": "2026-12-30T18:30:40.906Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1542,7 +1542,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T21:31:03.165Z",
+   "fetched": "2026-12-30T18:30:41.593Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2407,7 +2407,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T21:31:04.029Z",
+   "fetched": "2026-12-30T18:30:42.277Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3287,7 +3287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T21:31:05.451Z",
+   "fetched": "2026-12-30T18:30:43.293Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3440,9 +3440,9 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 42,
-   "xp": 83006,
-   "xpMax": 101000,
+   "level": 43,
+   "xp": 774,
+   "xpMax": 106300,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
@@ -3462,7 +3462,7 @@
    "ilvl": 34.4,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798496221000,
+   "lastLogin": 1798654963000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3904,7 +3904,7 @@
      "name": "Bolder'ok Clan",
      "standing": "Neutral",
      "tier": 3,
-     "value": 401,
+     "value": 611,
      "max": 3000
     },
     {
@@ -4166,11 +4166,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 6057,
+     "v": 6090,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 5952,
+     "v": 5985,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4182,7 +4182,7 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2806,
+     "v": 2828,
      "g": "Combat"
     },
     "Deaths": {
@@ -4202,7 +4202,7 @@
      "g": "Other"
     },
     "Quests completed": {
-     "v": 358,
+     "v": 362,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4242,15 +4242,15 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 2115,
+     "v": 2169,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 3088,
+     "v": 3152,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 70,
+     "v": 71,
      "g": "Attributes"
     },
     "Agility": {
@@ -4258,15 +4258,15 @@
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 118,
+     "v": 120,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 156,
+     "v": 158,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 116,
+     "v": 117,
      "g": "Attributes"
     },
     "Armor": {
@@ -4274,57 +4274,57 @@
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 428,
+     "v": 434,
      "g": "Attributes"
     },
     "Spell power": {
-     "v": 86,
+     "v": 87,
      "g": "Attributes"
     }
    },
    "sheet": {
-    "health": 2115,
-    "power": 3088,
+    "health": 2169,
+    "power": 3152,
     "powerType": "Mana",
     "strength": {
-     "base": 65,
-     "value": 70
+     "base": 66,
+     "value": 71
     },
     "agility": {
      "base": 37,
      "value": 37
     },
     "stamina": {
-     "base": 68,
-     "value": 118
+     "base": 70,
+     "value": 120
     },
     "intellect": {
-     "base": 58,
-     "value": 156
+     "base": 60,
+     "value": 158
     },
     "spirit": {
-     "base": 73,
-     "value": 116
+     "base": 74,
+     "value": 117
     },
-    "attackPower": 428,
-    "mhMin": 217.1,
-    "mhMax": 271.1,
+    "attackPower": 434,
+    "mhMin": 218.6,
+    "mhMax": 272.6,
     "mhSpeed": 3.6,
-    "mhDps": 67.8,
-    "meleeCrit": 9.2,
+    "mhDps": 68.2,
+    "meleeCrit": 9,
     "meleeHit": 2,
     "rangedAttackPower": 68,
     "rangedCrit": 5,
-    "spellPower": 86,
-    "healing": 123,
+    "spellPower": 87,
+    "healing": 124,
     "spellCrit": 11.2,
     "spellHit": 2,
-    "manaRegen": 103,
+    "manaRegen": 104,
     "armor": 860,
-    "defense": 205,
-    "dodge": 4.1,
-    "parry": 4.8,
-    "block": 4.8,
+    "defense": 206,
+    "dodge": 3.9,
+    "parry": 4.6,
+    "block": 4.6,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4334,7 +4334,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-29T21:31:07.467Z",
+   "fetched": "2026-12-30T18:30:45.278Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4367,6 +4367,10 @@
     {
      "d": "2026-12-27",
      "level": 42
+    },
+    {
+     "d": "2026-12-30",
+     "level": 43
     }
    ],
    "milestones": [
@@ -4461,6 +4465,10 @@
     {
      "t": 1798496221000,
      "lv": 42.822
+    },
+    {
+     "t": 1798654963000,
+     "lv": 43.007
     }
    ]
   }
@@ -4712,6 +4720,12 @@
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798654963000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 43
+  },
   {
    "t": 1798579300000,
    "slug": "dadaron-khum",
