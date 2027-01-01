@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:15:32.441Z",
+ "updated": "2027-01-01T22:30:59.204Z",
  "source": "blizzard",
  "region": "eu",
  "characters": [
@@ -807,7 +807,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-30T21:15:29.402Z",
+   "fetched": "2027-01-01T22:30:56.041Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -1542,7 +1542,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-30T21:15:29.893Z",
+   "fetched": "2027-01-01T22:30:56.520Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -2407,7 +2407,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-30T21:15:30.404Z",
+   "fetched": "2027-01-01T22:30:57.033Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3287,7 +3287,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-30T21:15:31.085Z",
+   "fetched": "2027-01-01T22:30:57.728Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -3440,9 +3440,9 @@
   {
    "slug": "happy-todothat",
    "name": "Happy Todothat",
-   "level": 43,
-   "xp": 84874,
-   "xpMax": 106300,
+   "level": 44,
+   "xp": 36088,
+   "xpMax": 111800,
    "race": "Orc",
    "cls": "Shaman",
    "spec": "Enhancement",
@@ -3453,16 +3453,16 @@
     },
     {
      "name": "Restoration",
-     "points": 3
+     "points": 4
     }
    ],
    "guild": "Group of People",
    "faction": "Horde",
    "ruleset": "Normal",
-   "ilvl": 35.3,
+   "ilvl": 34.7,
    "hk": 1,
    "achievements": null,
-   "lastLogin": 1798664655000,
+   "lastLogin": 1798841844000,
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-avatar.jpg",
    "render": "https://render.worldofwarcraft.com/forever-eu/character/6841/221/14389725-main-raw.png",
    "gear": [
@@ -3489,17 +3489,18 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "name": "Kodobone Necklace",
+     "name": "Indoctrinated Choker",
      "quality": "UNCOMMON",
-     "ilvl": 41,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
-     "id": 15690,
+     "ilvl": null,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
+     "id": 279859,
      "type": "Miscellaneous · Neck",
      "armor": null,
      "weapon": null,
      "stats": [
-      "+7 Stamina",
-      "+4 Spirit"
+      "+5 Stamina",
+      "+8 Attack Power",
+      "+6 Spirit"
      ],
      "spells": [],
      "enchant": [],
@@ -3766,24 +3767,24 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "name": "Ceremonial Mallet",
+     "name": "Bigger Rock on Bigger Stick",
      "quality": "RARE",
      "ilvl": null,
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-     "id": 279885,
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg",
+     "id": 279480,
      "type": "Mace · Two-Hand",
      "armor": null,
      "weapon": {
-      "damage": "107 - 161 Damage",
-      "speed": "Speed 3.60",
-      "dps": "(37.2 damage per second)"
+      "damage": "112 - 168 Damage",
+      "speed": "Speed 3.40",
+      "dps": "(41.2 damage per second)"
      },
      "stats": [
-      "+15 Stamina",
-      "+22 Attack Power",
-      "+33 Attack Power Vs Undead"
+      "+14 Strength"
      ],
-     "spells": [],
+     "spells": [
+      "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec."
+     ],
      "enchant": [
       "Windfury 2"
      ],
@@ -3969,12 +3970,6 @@
      "tier": "Novice Spelunker"
     },
     {
-     "name": "Scarlet Monastery: Graveyard",
-     "kills": 2,
-     "bosses": [],
-     "tier": "Experienced Spelunker"
-    },
-    {
      "name": "Scarlet Monastery: Cathedral",
      "kills": 2,
      "bosses": [],
@@ -4037,19 +4032,7 @@
      "tier": "Experienced Spelunker"
     },
     {
-     "name": "The Drowned City",
-     "kills": 1,
-     "bosses": [],
-     "tier": "Experienced Spelunker"
-    },
-    {
-     "name": "Scarlet Monastery: Library",
-     "kills": 1,
-     "bosses": [],
-     "tier": "Experienced Spelunker"
-    },
-    {
-     "name": "Scarlet Monastery: Armory",
+     "name": "Krol'dok Stronghold",
      "kills": 1,
      "bosses": [],
      "tier": "Experienced Spelunker"
@@ -4075,7 +4058,7 @@
     },
     {
      "name": "Experienced Spelunker",
-     "done": 9,
+     "done": 6,
      "total": 10
     },
     {
@@ -4118,7 +4101,7 @@
    ],
    "stats": {
     "Times camped": {
-     "v": 40,
+     "v": 42,
      "g": "Fun"
     },
     "Bandages used": {
@@ -4134,11 +4117,11 @@
      "g": "Consumables"
     },
     "Drinks": {
-     "v": 297,
+     "v": 309,
      "g": "Consumables"
     },
     "Food eaten": {
-     "v": 32,
+     "v": 33,
      "g": "Consumables"
     },
     "Healthstones": {
@@ -4165,6 +4148,10 @@
      "v": 24,
      "g": "Dungeons"
     },
+    "Total 10-player raids entered": {
+     "v": 1,
+     "g": "Other"
+    },
     "Shade of the Archmage Kills (City of Dalaran)": {
      "v": 1,
      "g": "Other"
@@ -4174,11 +4161,11 @@
      "g": "Other"
     },
     "Total kills": {
-     "v": 6152,
+     "v": 6294,
      "g": "Combat"
     },
     "Creatures killed": {
-     "v": 6047,
+     "v": 6189,
      "g": "Combat"
     },
     "Critters killed": {
@@ -4190,27 +4177,35 @@
      "g": "PvP"
     },
     "Killing blows": {
-     "v": 2876,
+     "v": 2918,
      "g": "Combat"
     },
     "Deaths": {
-     "v": 29,
+     "v": 30,
      "g": "Deaths"
     },
     "Dungeon deaths": {
-     "v": 8,
+     "v": 9,
      "g": "Deaths"
     },
+    "Total deaths in 10-player raids": {
+     "v": 1,
+     "g": "Other"
+    },
     "Deaths from falling": {
-     "v": 2,
+     "v": 3,
      "g": "Deaths"
+    },
+    "Spirit returned to body by shamans": {
+     "v": 1,
+     "g": "Other"
     },
     "Redeemed by paladins": {
      "v": 2,
      "g": "Other"
     },
     "Quests completed": {
-     "v": 387,
+     "v": 390,
      "g": "Questing"
     },
     "Quests abandoned": {
@@ -4250,39 +4245,39 @@
      "g": "Dungeons"
     },
     "Health": {
-     "v": 2274,
+     "v": 2069,
      "g": "Attributes"
     },
     "Mana": {
-     "v": 3257,
+     "v": 3306,
      "g": "Attributes"
     },
     "Strength": {
-     "v": 71,
+     "v": 87,
      "g": "Attributes"
     },
     "Agility": {
-     "v": 37,
+     "v": 38,
      "g": "Attributes"
     },
     "Stamina": {
-     "v": 127,
+     "v": 111,
      "g": "Attributes"
     },
     "Intellect": {
-     "v": 165,
+     "v": 166,
      "g": "Attributes"
     },
     "Spirit": {
-     "v": 112,
+     "v": 116,
      "g": "Attributes"
     },
     "Armor": {
-     "v": 860,
+     "v": 862,
      "g": "Attributes"
     },
     "Attack power": {
-     "v": 441,
+     "v": 462,
      "g": "Attributes"
     },
     "Spell power": {
@@ -4291,48 +4286,48 @@
     }
    },
    "sheet": {
-    "health": 2274,
-    "power": 3257,
+    "health": 2069,
+    "power": 3306,
     "powerType": "Mana",
     "strength": {
-     "base": 66,
-     "value": 71
+     "base": 68,
+     "value": 87
     },
     "agility": {
-     "base": 37,
-     "value": 37
+     "base": 38,
+     "value": 38
     },
     "stamina": {
-     "base": 70,
-     "value": 127
+     "base": 71,
+     "value": 111
     },
     "intellect": {
-     "base": 60,
-     "value": 165
+     "base": 61,
+     "value": 166
     },
     "spirit": {
-     "base": 74,
-     "value": 112
+     "base": 76,
+     "value": 116
     },
-    "attackPower": 441,
-    "mhMin": 220.4,
-    "mhMax": 274.4,
-    "mhSpeed": 3.6,
-    "mhDps": 68.7,
+    "attackPower": 462,
+    "mhMin": 224.2,
+    "mhMax": 280.2,
+    "mhSpeed": 3.4,
+    "mhDps": 74.2,
     "meleeCrit": 9.1,
-    "meleeHit": 3,
-    "rangedAttackPower": 68,
+    "meleeHit": 4,
+    "rangedAttackPower": 54,
     "rangedCrit": 5,
     "spellPower": 94,
     "healing": 124,
     "spellCrit": 11.3,
-    "spellHit": 3,
-    "manaRegen": 101,
-    "armor": 860,
-    "defense": 210,
-    "dodge": 4,
-    "parry": 4.8,
-    "block": 4.8,
+    "spellHit": 4,
+    "manaRegen": 103,
+    "armor": 862,
+    "defense": 211,
+    "dodge": 3.9,
+    "parry": 4.6,
+    "block": 4.6,
     "res": {
      "Fire": 0,
      "Frost": 0,
@@ -4342,7 +4337,7 @@
     }
    },
    "status": "ok",
-   "fetched": "2026-12-30T21:15:32.440Z",
+   "fetched": "2027-01-01T22:30:59.203Z",
    "history": [
     {
      "d": "2026-12-08",
@@ -4379,6 +4374,10 @@
     {
      "d": "2026-12-30",
      "level": 43
+    },
+    {
+     "d": "2027-01-01",
+     "level": 44
     }
    ],
    "milestones": [
@@ -4481,6 +4480,10 @@
     {
      "t": 1798664655000,
      "lv": 43.798
+    },
+    {
+     "t": 1798841844000,
+     "lv": 44.323
     }
    ]
   }
@@ -4726,14 +4729,59 @@
   "275043": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
   "276895": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg",
   "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
+  "279480": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg",
   "279843": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "279845": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+  "279859": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "279883": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "279885": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
   "279930": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
   "280766": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
  },
  "chronicle": [
+  {
+   "t": 1798841844000,
+   "slug": "happy-todothat",
+   "type": "level",
+   "level": 44
+  },
+  {
+   "t": 1798841844000,
+   "slug": "happy-todothat",
+   "type": "dungeon",
+   "name": "Krol'dok Stronghold",
+   "n": 1,
+   "total": 1,
+   "first": true
+  },
+  {
+   "t": 1798841844000,
+   "slug": "happy-todothat",
+   "type": "item",
+   "name": "Bigger Rock on Bigger Stick",
+   "quality": "RARE",
+   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg",
+   "slot": "Main Hand",
+   "ilvl": null,
+   "id": 279480,
+   "itype": "Mace · Two-Hand",
+   "armor": null,
+   "weapon": {
+    "damage": "112 - 168 Damage",
+    "speed": "Speed 3.40",
+    "dps": "(41.2 damage per second)"
+   },
+   "stats": [
+    "+14 Strength"
+   ],
+   "spells": [
+    "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec."
+   ],
+   "enchant": [
+    "Windfury 2"
+   ],
+   "req": null
+  },
   {
    "t": 1798664655000,
    "slug": "happy-todothat",
